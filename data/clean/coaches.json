@@ -1,0 +1,482 @@
+[
+  {
+    "season": 2024,
+    "teamId": 57,
+    "coachId": 179744,
+    "name": "Mikel Arteta",
+    "dateOfBirth": "1982-03-26",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2024,
+    "teamId": 58,
+    "coachId": 11616,
+    "name": "Unai Emery",
+    "dateOfBirth": "1971-11-03",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2024,
+    "teamId": 61,
+    "coachId": 180279,
+    "name": "Xabi Alonso",
+    "dateOfBirth": "1981-11-25",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2024,
+    "teamId": 62,
+    "coachId": 11734,
+    "name": "David Moyes",
+    "dateOfBirth": "1963-04-25",
+    "nationality": "Scotland"
+  },
+  {
+    "season": 2024,
+    "teamId": 63,
+    "coachId": 155925,
+    "name": "Arbeloa",
+    "dateOfBirth": "1983-01-17",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2024,
+    "teamId": 64,
+    "coachId": 206352,
+    "name": "Andoni Iraola",
+    "dateOfBirth": "1982-06-22",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2024,
+    "teamId": 65,
+    "coachId": 172279,
+    "name": "Enzo Maresca",
+    "dateOfBirth": "1980-02-10",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2024,
+    "teamId": 66,
+    "coachId": 7903,
+    "name": "Michael Carrick",
+    "dateOfBirth": "1980-12-29",
+    "nationality": "England"
+  },
+  {
+    "season": 2024,
+    "teamId": 67,
+    "coachId": 160894,
+    "name": "Matthias Jaissle",
+    "dateOfBirth": "1988-04-05",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2024,
+    "teamId": 73,
+    "coachId": 11109,
+    "name": "Roberto De Zerbi",
+    "dateOfBirth": "1979-06-06",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2024,
+    "teamId": 76,
+    "coachId": 114276,
+    "name": "César Peixoto",
+    "dateOfBirth": "1980-05-12",
+    "nationality": "Portugal"
+  },
+  {
+    "season": 2024,
+    "teamId": 338,
+    "coachId": 11321,
+    "name": "Russell Martin",
+    "dateOfBirth": "1986-01-04",
+    "nationality": "Scotland"
+  },
+  {
+    "season": 2024,
+    "teamId": 340,
+    "coachId": 179549,
+    "name": "Tonda Eckert",
+    "dateOfBirth": "1993-01-31",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2024,
+    "teamId": 349,
+    "coachId": 4402,
+    "name": "Gary O'Neil",
+    "dateOfBirth": "1983-05-18",
+    "nationality": "England"
+  },
+  {
+    "season": 2024,
+    "teamId": 351,
+    "coachId": 10727,
+    "name": "Oliver Glasner",
+    "dateOfBirth": "1974-08-28",
+    "nationality": "Austria"
+  },
+  {
+    "season": 2024,
+    "teamId": 354,
+    "coachId": 244768,
+    "name": "Pierre Sage",
+    "dateOfBirth": "1979-05-05",
+    "nationality": "France"
+  },
+  {
+    "season": 2024,
+    "teamId": 397,
+    "coachId": 65145,
+    "name": "Fabian Hürzeler",
+    "dateOfBirth": "1993-02-26",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2024,
+    "teamId": 402,
+    "coachId": 193328,
+    "name": "Keith Andrews",
+    "dateOfBirth": "1980-09-13",
+    "nationality": "Ireland"
+  },
+  {
+    "season": 2024,
+    "teamId": 563,
+    "coachId": 11315,
+    "name": "Nuno Espírito Santo",
+    "dateOfBirth": "1974-01-25",
+    "nationality": "Portugal"
+  },
+  {
+    "season": 2024,
+    "teamId": 1044,
+    "coachId": 15111,
+    "name": "Marco Rose",
+    "dateOfBirth": "1976-09-11",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2025,
+    "teamId": 57,
+    "coachId": 179744,
+    "name": "Mikel Arteta",
+    "dateOfBirth": "1982-03-26",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2025,
+    "teamId": 58,
+    "coachId": 11616,
+    "name": "Unai Emery",
+    "dateOfBirth": "1971-11-03",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2025,
+    "teamId": 61,
+    "coachId": 180279,
+    "name": "Xabi Alonso",
+    "dateOfBirth": "1981-11-25",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2025,
+    "teamId": 62,
+    "coachId": 11734,
+    "name": "David Moyes",
+    "dateOfBirth": "1963-04-25",
+    "nationality": "Scotland"
+  },
+  {
+    "season": 2025,
+    "teamId": 63,
+    "coachId": 155925,
+    "name": "Arbeloa",
+    "dateOfBirth": "1983-01-17",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2025,
+    "teamId": 64,
+    "coachId": 206352,
+    "name": "Andoni Iraola",
+    "dateOfBirth": "1982-06-22",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2025,
+    "teamId": 65,
+    "coachId": 172279,
+    "name": "Enzo Maresca",
+    "dateOfBirth": "1980-02-10",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2025,
+    "teamId": 66,
+    "coachId": 7903,
+    "name": "Michael Carrick",
+    "dateOfBirth": "1980-12-29",
+    "nationality": "England"
+  },
+  {
+    "season": 2025,
+    "teamId": 67,
+    "coachId": 160894,
+    "name": "Matthias Jaissle",
+    "dateOfBirth": "1988-04-05",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2025,
+    "teamId": 71,
+    "coachId": 185195,
+    "name": "Regis Le Bris",
+    "dateOfBirth": "1975-12-06",
+    "nationality": "France"
+  },
+  {
+    "season": 2025,
+    "teamId": 73,
+    "coachId": 11109,
+    "name": "Roberto De Zerbi",
+    "dateOfBirth": "1979-06-06",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2025,
+    "teamId": 76,
+    "coachId": 114276,
+    "name": "César Peixoto",
+    "dateOfBirth": "1980-05-12",
+    "nationality": "Portugal"
+  },
+  {
+    "season": 2025,
+    "teamId": 328,
+    "coachId": 78938,
+    "name": "Nicky Hayen",
+    "dateOfBirth": "1980-08-16",
+    "nationality": "Belgium"
+  },
+  {
+    "season": 2025,
+    "teamId": 341,
+    "coachId": 11323,
+    "name": "Daniel Farke",
+    "dateOfBirth": "1976-10-30",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2025,
+    "teamId": 351,
+    "coachId": 10727,
+    "name": "Oliver Glasner",
+    "dateOfBirth": "1974-08-28",
+    "nationality": "Austria"
+  },
+  {
+    "season": 2025,
+    "teamId": 354,
+    "coachId": 244768,
+    "name": "Pierre Sage",
+    "dateOfBirth": "1979-05-05",
+    "nationality": "France"
+  },
+  {
+    "season": 2025,
+    "teamId": 397,
+    "coachId": 65145,
+    "name": "Fabian Hürzeler",
+    "dateOfBirth": "1993-02-26",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2025,
+    "teamId": 402,
+    "coachId": 193328,
+    "name": "Keith Andrews",
+    "dateOfBirth": "1980-09-13",
+    "nationality": "Ireland"
+  },
+  {
+    "season": 2025,
+    "teamId": 563,
+    "coachId": 11315,
+    "name": "Nuno Espírito Santo",
+    "dateOfBirth": "1974-01-25",
+    "nationality": "Portugal"
+  },
+  {
+    "season": 2025,
+    "teamId": 1044,
+    "coachId": 15111,
+    "name": "Marco Rose",
+    "dateOfBirth": "1976-09-11",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2026,
+    "teamId": 57,
+    "coachId": 179744,
+    "name": "Mikel Arteta",
+    "dateOfBirth": "1982-03-26",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2026,
+    "teamId": 58,
+    "coachId": 11616,
+    "name": "Unai Emery",
+    "dateOfBirth": "1971-11-03",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2026,
+    "teamId": 61,
+    "coachId": 180279,
+    "name": "Xabi Alonso",
+    "dateOfBirth": "1981-11-25",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2026,
+    "teamId": 62,
+    "coachId": 11734,
+    "name": "David Moyes",
+    "dateOfBirth": "1963-04-25",
+    "nationality": "Scotland"
+  },
+  {
+    "season": 2026,
+    "teamId": 63,
+    "coachId": 155925,
+    "name": "Arbeloa",
+    "dateOfBirth": "1983-01-17",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2026,
+    "teamId": 64,
+    "coachId": 206352,
+    "name": "Andoni Iraola",
+    "dateOfBirth": "1982-06-22",
+    "nationality": "Spain"
+  },
+  {
+    "season": 2026,
+    "teamId": 65,
+    "coachId": 172279,
+    "name": "Enzo Maresca",
+    "dateOfBirth": "1980-02-10",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2026,
+    "teamId": 66,
+    "coachId": 7903,
+    "name": "Michael Carrick",
+    "dateOfBirth": "1980-12-29",
+    "nationality": "England"
+  },
+  {
+    "season": 2026,
+    "teamId": 67,
+    "coachId": 160894,
+    "name": "Matthias Jaissle",
+    "dateOfBirth": "1988-04-05",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2026,
+    "teamId": 71,
+    "coachId": 185195,
+    "name": "Regis Le Bris",
+    "dateOfBirth": "1975-12-06",
+    "nationality": "France"
+  },
+  {
+    "season": 2026,
+    "teamId": 73,
+    "coachId": 11109,
+    "name": "Roberto De Zerbi",
+    "dateOfBirth": "1979-06-06",
+    "nationality": "Italy"
+  },
+  {
+    "season": 2026,
+    "teamId": 322,
+    "coachId": 75139,
+    "name": "Sergej Jakirović",
+    "dateOfBirth": "1976-12-23",
+    "nationality": "Bosnia-Herzegovina"
+  },
+  {
+    "season": 2026,
+    "teamId": 341,
+    "coachId": 11323,
+    "name": "Daniel Farke",
+    "dateOfBirth": "1976-10-30",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2026,
+    "teamId": 349,
+    "coachId": 4402,
+    "name": "Gary O'Neil",
+    "dateOfBirth": "1983-05-18",
+    "nationality": "England"
+  },
+  {
+    "season": 2026,
+    "teamId": 351,
+    "coachId": 10727,
+    "name": "Oliver Glasner",
+    "dateOfBirth": "1974-08-28",
+    "nationality": "Austria"
+  },
+  {
+    "season": 2026,
+    "teamId": 354,
+    "coachId": 244768,
+    "name": "Pierre Sage",
+    "dateOfBirth": "1979-05-05",
+    "nationality": "France"
+  },
+  {
+    "season": 2026,
+    "teamId": 397,
+    "coachId": 65145,
+    "name": "Fabian Hürzeler",
+    "dateOfBirth": "1993-02-26",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2026,
+    "teamId": 402,
+    "coachId": 193328,
+    "name": "Keith Andrews",
+    "dateOfBirth": "1980-09-13",
+    "nationality": "Ireland"
+  },
+  {
+    "season": 2026,
+    "teamId": 1044,
+    "coachId": 15111,
+    "name": "Marco Rose",
+    "dateOfBirth": "1976-09-11",
+    "nationality": "Germany"
+  },
+  {
+    "season": 2026,
+    "teamId": 1076,
+    "coachId": 25598,
+    "name": "Frank Lampard",
+    "dateOfBirth": "1978-06-20",
+    "nationality": "England"
+  }
+]

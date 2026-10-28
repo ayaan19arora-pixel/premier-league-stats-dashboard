@@ -1,0 +1,14 @@
+# Sensitive data
+.env
+.env.*
+*.pem
+*.key
+
+# Massive dependency folders
+node_modules/
+.npm/
+
+# Build outputs and system noise
+dist/
+build/
+.DS_Store
