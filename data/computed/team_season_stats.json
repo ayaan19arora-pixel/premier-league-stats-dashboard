@@ -1,0 +1,4442 @@
+[
+  {
+    "season": 2024,
+    "teamId": 1044,
+    "played": 38,
+    "won": 15,
+    "drawn": 11,
+    "lost": 12,
+    "points": 56,
+    "pointsPerGame": 1.47,
+    "gf": 58,
+    "ga": 46,
+    "gd": 12,
+    "goalsForPerGame": 1.53,
+    "goalsAgainstPerGame": 1.21,
+    "cleanSheets": 9,
+    "failedToScore": 8,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 21,
+    "home": {
+      "played": 19,
+      "won": 8,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 23,
+      "ga": 16,
+      "points": 28
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 35,
+      "ga": 30,
+      "points": 28
+    },
+    "homePointsPerGame": 1.47,
+    "awayPointsPerGame": 1.47,
+    "firstHalf": {
+      "gf": 21,
+      "ga": 21
+    },
+    "secondHalf": {
+      "gf": 37,
+      "ga": 25
+    },
+    "atHalfTime": {
+      "leading": 13,
+      "leadingWon": 9,
+      "leadingDrew": 4,
+      "leadingLost": 0,
+      "drawing": 11,
+      "drawingWon": 4,
+      "trailing": 14,
+      "trailingDrew": 3,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 9,
+    "pointsDroppedFromLeadingAtHalfTime": 8,
+    "biggestWin": {
+      "matchId": 497635,
+      "opponentId": 351,
+      "home": true,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497455,
+      "opponentId": 64,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 57,
+    "played": 38,
+    "won": 20,
+    "drawn": 14,
+    "lost": 4,
+    "points": 74,
+    "pointsPerGame": 1.95,
+    "gf": 69,
+    "ga": 34,
+    "gd": 35,
+    "goalsForPerGame": 1.82,
+    "goalsAgainstPerGame": 0.89,
+    "cleanSheets": 13,
+    "failedToScore": 5,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 17,
+    "home": {
+      "played": 19,
+      "won": 11,
+      "drawn": 6,
+      "lost": 2,
+      "gf": 35,
+      "ga": 17,
+      "points": 39
+    },
+    "away": {
+      "played": 19,
+      "won": 9,
+      "drawn": 8,
+      "lost": 2,
+      "gf": 34,
+      "ga": 17,
+      "points": 35
+    },
+    "homePointsPerGame": 2.05,
+    "awayPointsPerGame": 1.84,
+    "firstHalf": {
+      "gf": 33,
+      "ga": 14
+    },
+    "secondHalf": {
+      "gf": 36,
+      "ga": 20
+    },
+    "atHalfTime": {
+      "leading": 20,
+      "leadingWon": 12,
+      "leadingDrew": 7,
+      "leadingLost": 1,
+      "drawing": 13,
+      "drawingWon": 8,
+      "trailing": 5,
+      "trailingDrew": 3,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 17,
+    "biggestWin": {
+      "matchId": 497572,
+      "opponentId": 354,
+      "home": false,
+      "gf": 5,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497480,
+      "opponentId": 1044,
+      "home": false,
+      "gf": 0,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 58,
+    "played": 38,
+    "won": 19,
+    "drawn": 9,
+    "lost": 10,
+    "points": 66,
+    "pointsPerGame": 1.74,
+    "gf": 58,
+    "ga": 51,
+    "gd": 7,
+    "goalsForPerGame": 1.53,
+    "goalsAgainstPerGame": 1.34,
+    "cleanSheets": 9,
+    "failedToScore": 7,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 11,
+      "drawn": 7,
+      "lost": 1,
+      "gf": 34,
+      "ga": 20,
+      "points": 40
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 2,
+      "lost": 9,
+      "gf": 24,
+      "ga": 31,
+      "points": 26
+    },
+    "homePointsPerGame": 2.11,
+    "awayPointsPerGame": 1.37,
+    "firstHalf": {
+      "gf": 23,
+      "ga": 20
+    },
+    "secondHalf": {
+      "gf": 35,
+      "ga": 31
+    },
+    "atHalfTime": {
+      "leading": 11,
+      "leadingWon": 7,
+      "leadingDrew": 3,
+      "leadingLost": 1,
+      "drawing": 17,
+      "drawingWon": 9,
+      "trailing": 10,
+      "trailingDrew": 2,
+      "trailingWon": 3
+    },
+    "pointsFromTrailingAtHalfTime": 11,
+    "pointsDroppedFromLeadingAtHalfTime": 9,
+    "biggestWin": {
+      "matchId": 497730,
+      "opponentId": 67,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497508,
+      "opponentId": 73,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 402,
+    "played": 38,
+    "won": 16,
+    "drawn": 8,
+    "lost": 14,
+    "points": 56,
+    "pointsPerGame": 1.47,
+    "gf": 66,
+    "ga": 57,
+    "gd": 9,
+    "goalsForPerGame": 1.74,
+    "goalsAgainstPerGame": 1.5,
+    "cleanSheets": 8,
+    "failedToScore": 8,
+    "bothTeamsScored": 25,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 9,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 40,
+      "ga": 35,
+      "points": 31
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 4,
+      "lost": 8,
+      "gf": 26,
+      "ga": 22,
+      "points": 25
+    },
+    "homePointsPerGame": 1.63,
+    "awayPointsPerGame": 1.32,
+    "firstHalf": {
+      "gf": 35,
+      "ga": 25
+    },
+    "secondHalf": {
+      "gf": 31,
+      "ga": 32
+    },
+    "atHalfTime": {
+      "leading": 16,
+      "leadingWon": 10,
+      "leadingDrew": 3,
+      "leadingLost": 3,
+      "drawing": 14,
+      "drawingWon": 6,
+      "trailing": 8,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 15,
+    "biggestWin": {
+      "matchId": 497601,
+      "opponentId": 340,
+      "home": false,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497458,
+      "opponentId": 73,
+      "home": false,
+      "gf": 1,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 397,
+    "played": 38,
+    "won": 16,
+    "drawn": 13,
+    "lost": 9,
+    "points": 61,
+    "pointsPerGame": 1.61,
+    "gf": 66,
+    "ga": 59,
+    "gd": 7,
+    "goalsForPerGame": 1.74,
+    "goalsAgainstPerGame": 1.55,
+    "cleanSheets": 8,
+    "failedToScore": 5,
+    "bothTeamsScored": 27,
+    "over2_5Goals": 27,
+    "home": {
+      "played": 19,
+      "won": 8,
+      "drawn": 8,
+      "lost": 3,
+      "gf": 30,
+      "ga": 26,
+      "points": 32
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 36,
+      "ga": 33,
+      "points": 29
+    },
+    "homePointsPerGame": 1.68,
+    "awayPointsPerGame": 1.53,
+    "firstHalf": {
+      "gf": 27,
+      "ga": 28
+    },
+    "secondHalf": {
+      "gf": 39,
+      "ga": 31
+    },
+    "atHalfTime": {
+      "leading": 15,
+      "leadingWon": 9,
+      "leadingDrew": 5,
+      "leadingLost": 1,
+      "drawing": 11,
+      "drawingWon": 3,
+      "trailing": 12,
+      "trailingDrew": 3,
+      "trailingWon": 4
+    },
+    "pointsFromTrailingAtHalfTime": 15,
+    "pointsDroppedFromLeadingAtHalfTime": 13,
+    "biggestWin": {
+      "matchId": 497661,
+      "opponentId": 340,
+      "home": false,
+      "gf": 4,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497641,
+      "opponentId": 351,
+      "home": false,
+      "gf": 0,
+      "ga": 7
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 61,
+    "played": 38,
+    "won": 20,
+    "drawn": 9,
+    "lost": 9,
+    "points": 69,
+    "pointsPerGame": 1.82,
+    "gf": 64,
+    "ga": 43,
+    "gd": 21,
+    "goalsForPerGame": 1.68,
+    "goalsAgainstPerGame": 1.13,
+    "cleanSheets": 11,
+    "failedToScore": 7,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 21,
+    "home": {
+      "played": 19,
+      "won": 12,
+      "drawn": 5,
+      "lost": 2,
+      "gf": 35,
+      "ga": 18,
+      "points": 41
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 29,
+      "ga": 25,
+      "points": 28
+    },
+    "homePointsPerGame": 2.16,
+    "awayPointsPerGame": 1.47,
+    "firstHalf": {
+      "gf": 29,
+      "ga": 21
+    },
+    "secondHalf": {
+      "gf": 35,
+      "ga": 22
+    },
+    "atHalfTime": {
+      "leading": 14,
+      "leadingWon": 9,
+      "leadingDrew": 3,
+      "leadingLost": 2,
+      "drawing": 14,
+      "drawingWon": 8,
+      "trailing": 10,
+      "trailingDrew": 1,
+      "trailingWon": 3
+    },
+    "pointsFromTrailingAtHalfTime": 10,
+    "pointsDroppedFromLeadingAtHalfTime": 12,
+    "biggestWin": {
+      "matchId": 497429,
+      "opponentId": 76,
+      "home": false,
+      "gf": 6,
+      "ga": 2
+    },
+    "biggestDefeat": {
+      "matchId": 497653,
+      "opponentId": 397,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 354,
+    "played": 38,
+    "won": 13,
+    "drawn": 14,
+    "lost": 11,
+    "points": 53,
+    "pointsPerGame": 1.39,
+    "gf": 51,
+    "ga": 51,
+    "gd": 0,
+    "goalsForPerGame": 1.34,
+    "goalsAgainstPerGame": 1.34,
+    "cleanSheets": 11,
+    "failedToScore": 8,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 17,
+    "home": {
+      "played": 19,
+      "won": 6,
+      "drawn": 7,
+      "lost": 6,
+      "gf": 24,
+      "ga": 26,
+      "points": 25
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 27,
+      "ga": 25,
+      "points": 28
+    },
+    "homePointsPerGame": 1.32,
+    "awayPointsPerGame": 1.47,
+    "firstHalf": {
+      "gf": 19,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 32,
+      "ga": 27
+    },
+    "atHalfTime": {
+      "leading": 9,
+      "leadingWon": 6,
+      "leadingDrew": 2,
+      "leadingLost": 1,
+      "drawing": 18,
+      "drawingWon": 7,
+      "trailing": 11,
+      "trailingDrew": 5,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 5,
+    "pointsDroppedFromLeadingAtHalfTime": 7,
+    "biggestWin": {
+      "matchId": 497672,
+      "opponentId": 58,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497698,
+      "opponentId": 67,
+      "home": false,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 62,
+    "played": 38,
+    "won": 11,
+    "drawn": 15,
+    "lost": 12,
+    "points": 48,
+    "pointsPerGame": 1.26,
+    "gf": 42,
+    "ga": 44,
+    "gd": -2,
+    "goalsForPerGame": 1.11,
+    "goalsAgainstPerGame": 1.16,
+    "cleanSheets": 12,
+    "failedToScore": 15,
+    "bothTeamsScored": 16,
+    "over2_5Goals": 14,
+    "home": {
+      "played": 19,
+      "won": 5,
+      "drawn": 9,
+      "lost": 5,
+      "gf": 26,
+      "ga": 23,
+      "points": 24
+    },
+    "away": {
+      "played": 19,
+      "won": 6,
+      "drawn": 6,
+      "lost": 7,
+      "gf": 16,
+      "ga": 21,
+      "points": 24
+    },
+    "homePointsPerGame": 1.26,
+    "awayPointsPerGame": 1.26,
+    "firstHalf": {
+      "gf": 25,
+      "ga": 16
+    },
+    "secondHalf": {
+      "gf": 17,
+      "ga": 28
+    },
+    "atHalfTime": {
+      "leading": 11,
+      "leadingWon": 7,
+      "leadingDrew": 3,
+      "leadingLost": 1,
+      "drawing": 19,
+      "drawingWon": 3,
+      "trailing": 8,
+      "trailingDrew": 2,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 5,
+    "pointsDroppedFromLeadingAtHalfTime": 9,
+    "biggestWin": {
+      "matchId": 497543,
+      "opponentId": 76,
+      "home": true,
+      "gf": 4,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497428,
+      "opponentId": 73,
+      "home": false,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 63,
+    "played": 38,
+    "won": 15,
+    "drawn": 9,
+    "lost": 14,
+    "points": 54,
+    "pointsPerGame": 1.42,
+    "gf": 54,
+    "ga": 54,
+    "gd": 0,
+    "goalsForPerGame": 1.42,
+    "goalsAgainstPerGame": 1.42,
+    "cleanSheets": 5,
+    "failedToScore": 7,
+    "bothTeamsScored": 27,
+    "over2_5Goals": 22,
+    "home": {
+      "played": 19,
+      "won": 7,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 27,
+      "ga": 30,
+      "points": 26
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 27,
+      "ga": 24,
+      "points": 28
+    },
+    "homePointsPerGame": 1.37,
+    "awayPointsPerGame": 1.47,
+    "firstHalf": {
+      "gf": 22,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 32,
+      "ga": 30
+    },
+    "atHalfTime": {
+      "leading": 9,
+      "leadingWon": 4,
+      "leadingDrew": 4,
+      "leadingLost": 1,
+      "drawing": 17,
+      "drawingWon": 6,
+      "trailing": 12,
+      "trailingDrew": 1,
+      "trailingWon": 5
+    },
+    "pointsFromTrailingAtHalfTime": 16,
+    "pointsDroppedFromLeadingAtHalfTime": 11,
+    "biggestWin": {
+      "matchId": 497453,
+      "opponentId": 67,
+      "home": true,
+      "gf": 3,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497524,
+      "opponentId": 76,
+      "home": true,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 349,
+    "played": 38,
+    "won": 4,
+    "drawn": 10,
+    "lost": 24,
+    "points": 22,
+    "pointsPerGame": 0.58,
+    "gf": 36,
+    "ga": 82,
+    "gd": -46,
+    "goalsForPerGame": 0.95,
+    "goalsAgainstPerGame": 2.16,
+    "cleanSheets": 2,
+    "failedToScore": 14,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 22,
+    "home": {
+      "played": 19,
+      "won": 1,
+      "drawn": 4,
+      "lost": 14,
+      "gf": 14,
+      "ga": 44,
+      "points": 7
+    },
+    "away": {
+      "played": 19,
+      "won": 3,
+      "drawn": 6,
+      "lost": 10,
+      "gf": 22,
+      "ga": 38,
+      "points": 15
+    },
+    "homePointsPerGame": 0.37,
+    "awayPointsPerGame": 0.79,
+    "firstHalf": {
+      "gf": 22,
+      "ga": 40
+    },
+    "secondHalf": {
+      "gf": 14,
+      "ga": 42
+    },
+    "atHalfTime": {
+      "leading": 8,
+      "leadingWon": 4,
+      "leadingDrew": 2,
+      "leadingLost": 2,
+      "drawing": 13,
+      "drawingWon": 0,
+      "trailing": 17,
+      "trailingDrew": 3,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 10,
+    "biggestWin": {
+      "matchId": 497595,
+      "opponentId": 61,
+      "home": true,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497626,
+      "opponentId": 65,
+      "home": true,
+      "gf": 0,
+      "ga": 6
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 338,
+    "played": 38,
+    "won": 6,
+    "drawn": 7,
+    "lost": 25,
+    "points": 25,
+    "pointsPerGame": 0.66,
+    "gf": 33,
+    "ga": 80,
+    "gd": -47,
+    "goalsForPerGame": 0.87,
+    "goalsAgainstPerGame": 2.11,
+    "cleanSheets": 3,
+    "failedToScore": 17,
+    "bothTeamsScored": 18,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 4,
+      "drawn": 3,
+      "lost": 12,
+      "gf": 15,
+      "ga": 34,
+      "points": 15
+    },
+    "away": {
+      "played": 19,
+      "won": 2,
+      "drawn": 4,
+      "lost": 13,
+      "gf": 18,
+      "ga": 46,
+      "points": 10
+    },
+    "homePointsPerGame": 0.79,
+    "awayPointsPerGame": 0.53,
+    "firstHalf": {
+      "gf": 12,
+      "ga": 40
+    },
+    "secondHalf": {
+      "gf": 21,
+      "ga": 40
+    },
+    "atHalfTime": {
+      "leading": 5,
+      "leadingWon": 4,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 13,
+      "drawingWon": 0,
+      "trailing": 20,
+      "trailingDrew": 3,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 9,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 497546,
+      "opponentId": 563,
+      "home": true,
+      "gf": 3,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497566,
+      "opponentId": 67,
+      "home": false,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 64,
+    "played": 38,
+    "won": 25,
+    "drawn": 9,
+    "lost": 4,
+    "points": 84,
+    "pointsPerGame": 2.21,
+    "gf": 86,
+    "ga": 41,
+    "gd": 45,
+    "goalsForPerGame": 2.26,
+    "goalsAgainstPerGame": 1.08,
+    "cleanSheets": 14,
+    "failedToScore": 1,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 14,
+      "drawn": 4,
+      "lost": 1,
+      "gf": 42,
+      "ga": 16,
+      "points": 46
+    },
+    "away": {
+      "played": 19,
+      "won": 11,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 44,
+      "ga": 25,
+      "points": 38
+    },
+    "homePointsPerGame": 2.42,
+    "awayPointsPerGame": 2,
+    "firstHalf": {
+      "gf": 40,
+      "ga": 20
+    },
+    "secondHalf": {
+      "gf": 46,
+      "ga": 21
+    },
+    "atHalfTime": {
+      "leading": 19,
+      "leadingWon": 17,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 9,
+      "drawingWon": 6,
+      "trailing": 10,
+      "trailingDrew": 6,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 12,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 497599,
+      "opponentId": 563,
+      "home": false,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497754,
+      "opponentId": 61,
+      "home": false,
+      "gf": 1,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 65,
+    "played": 38,
+    "won": 21,
+    "drawn": 8,
+    "lost": 9,
+    "points": 71,
+    "pointsPerGame": 1.87,
+    "gf": 72,
+    "ga": 44,
+    "gd": 28,
+    "goalsForPerGame": 1.89,
+    "goalsAgainstPerGame": 1.16,
+    "cleanSheets": 13,
+    "failedToScore": 6,
+    "bothTeamsScored": 21,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 13,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 43,
+      "ga": 23,
+      "points": 42
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 29,
+      "ga": 21,
+      "points": 29
+    },
+    "homePointsPerGame": 2.21,
+    "awayPointsPerGame": 1.53,
+    "firstHalf": {
+      "gf": 41,
+      "ga": 22
+    },
+    "secondHalf": {
+      "gf": 31,
+      "ga": 22
+    },
+    "atHalfTime": {
+      "leading": 19,
+      "leadingWon": 15,
+      "leadingDrew": 2,
+      "leadingLost": 2,
+      "drawing": 12,
+      "drawingWon": 6,
+      "trailing": 7,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 10,
+    "biggestWin": {
+      "matchId": 497626,
+      "opponentId": 349,
+      "home": false,
+      "gf": 6,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497646,
+      "opponentId": 57,
+      "home": false,
+      "gf": 1,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 66,
+    "played": 38,
+    "won": 11,
+    "drawn": 9,
+    "lost": 18,
+    "points": 42,
+    "pointsPerGame": 1.11,
+    "gf": 44,
+    "ga": 54,
+    "gd": -10,
+    "goalsForPerGame": 1.16,
+    "goalsAgainstPerGame": 1.42,
+    "cleanSheets": 10,
+    "failedToScore": 15,
+    "bothTeamsScored": 16,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 7,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 23,
+      "ga": 28,
+      "points": 24
+    },
+    "away": {
+      "played": 19,
+      "won": 4,
+      "drawn": 6,
+      "lost": 9,
+      "gf": 21,
+      "ga": 26,
+      "points": 18
+    },
+    "homePointsPerGame": 1.26,
+    "awayPointsPerGame": 0.95,
+    "firstHalf": {
+      "gf": 15,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 30
+    },
+    "atHalfTime": {
+      "leading": 5,
+      "leadingWon": 4,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 19,
+      "drawingWon": 4,
+      "trailing": 14,
+      "trailingDrew": 2,
+      "trailingWon": 3
+    },
+    "pointsFromTrailingAtHalfTime": 11,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 497535,
+      "opponentId": 62,
+      "home": true,
+      "gf": 4,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497726,
+      "opponentId": 67,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 67,
+    "played": 38,
+    "won": 20,
+    "drawn": 6,
+    "lost": 12,
+    "points": 66,
+    "pointsPerGame": 1.74,
+    "gf": 68,
+    "ga": 47,
+    "gd": 21,
+    "goalsForPerGame": 1.79,
+    "goalsAgainstPerGame": 1.24,
+    "cleanSheets": 13,
+    "failedToScore": 7,
+    "bothTeamsScored": 19,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 12,
+      "drawn": 2,
+      "lost": 5,
+      "gf": 40,
+      "ga": 20,
+      "points": 38
+    },
+    "away": {
+      "played": 19,
+      "won": 8,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 28,
+      "ga": 27,
+      "points": 28
+    },
+    "homePointsPerGame": 2,
+    "awayPointsPerGame": 1.47,
+    "firstHalf": {
+      "gf": 37,
+      "ga": 23
+    },
+    "secondHalf": {
+      "gf": 31,
+      "ga": 24
+    },
+    "atHalfTime": {
+      "leading": 18,
+      "leadingWon": 16,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 9,
+      "drawingWon": 2,
+      "trailing": 11,
+      "trailingDrew": 3,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 9,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 497698,
+      "opponentId": 354,
+      "home": true,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497657,
+      "opponentId": 65,
+      "home": false,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 351,
+    "played": 38,
+    "won": 19,
+    "drawn": 8,
+    "lost": 11,
+    "points": 65,
+    "pointsPerGame": 1.71,
+    "gf": 58,
+    "ga": 46,
+    "gd": 12,
+    "goalsForPerGame": 1.53,
+    "goalsAgainstPerGame": 1.21,
+    "cleanSheets": 13,
+    "failedToScore": 8,
+    "bothTeamsScored": 18,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 9,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 26,
+      "ga": 16,
+      "points": 32
+    },
+    "away": {
+      "played": 19,
+      "won": 10,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 32,
+      "ga": 30,
+      "points": 33
+    },
+    "homePointsPerGame": 1.68,
+    "awayPointsPerGame": 1.74,
+    "firstHalf": {
+      "gf": 29,
+      "ga": 18
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 28
+    },
+    "atHalfTime": {
+      "leading": 14,
+      "leadingWon": 11,
+      "leadingDrew": 2,
+      "leadingLost": 1,
+      "drawing": 17,
+      "drawingWon": 8,
+      "trailing": 7,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 7,
+    "biggestWin": {
+      "matchId": 497641,
+      "opponentId": 397,
+      "home": true,
+      "gf": 7,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497635,
+      "opponentId": 1044,
+      "home": false,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 340,
+    "played": 38,
+    "won": 2,
+    "drawn": 6,
+    "lost": 30,
+    "points": 12,
+    "pointsPerGame": 0.32,
+    "gf": 26,
+    "ga": 86,
+    "gd": -60,
+    "goalsForPerGame": 0.68,
+    "goalsAgainstPerGame": 2.26,
+    "cleanSheets": 3,
+    "failedToScore": 16,
+    "bothTeamsScored": 21,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 1,
+      "drawn": 3,
+      "lost": 15,
+      "gf": 13,
+      "ga": 47,
+      "points": 6
+    },
+    "away": {
+      "played": 19,
+      "won": 1,
+      "drawn": 3,
+      "lost": 15,
+      "gf": 13,
+      "ga": 39,
+      "points": 6
+    },
+    "homePointsPerGame": 0.32,
+    "awayPointsPerGame": 0.32,
+    "firstHalf": {
+      "gf": 12,
+      "ga": 42
+    },
+    "secondHalf": {
+      "gf": 14,
+      "ga": 44
+    },
+    "atHalfTime": {
+      "leading": 6,
+      "leadingWon": 0,
+      "leadingDrew": 2,
+      "leadingLost": 4,
+      "drawing": 11,
+      "drawingWon": 2,
+      "trailing": 21,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 16,
+    "biggestWin": {
+      "matchId": 497647,
+      "opponentId": 349,
+      "home": false,
+      "gf": 2,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497568,
+      "opponentId": 73,
+      "home": true,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 73,
+    "played": 38,
+    "won": 11,
+    "drawn": 5,
+    "lost": 22,
+    "points": 38,
+    "pointsPerGame": 1,
+    "gf": 64,
+    "ga": 65,
+    "gd": -1,
+    "goalsForPerGame": 1.68,
+    "goalsAgainstPerGame": 1.71,
+    "cleanSheets": 6,
+    "failedToScore": 9,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 6,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 35,
+      "ga": 35,
+      "points": 21
+    },
+    "away": {
+      "played": 19,
+      "won": 5,
+      "drawn": 2,
+      "lost": 12,
+      "gf": 29,
+      "ga": 30,
+      "points": 17
+    },
+    "homePointsPerGame": 1.11,
+    "awayPointsPerGame": 0.89,
+    "firstHalf": {
+      "gf": 33,
+      "ga": 33
+    },
+    "secondHalf": {
+      "gf": 31,
+      "ga": 32
+    },
+    "atHalfTime": {
+      "leading": 15,
+      "leadingWon": 9,
+      "leadingDrew": 2,
+      "leadingLost": 4,
+      "drawing": 7,
+      "drawingWon": 1,
+      "trailing": 16,
+      "trailingDrew": 1,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 16,
+    "biggestWin": {
+      "matchId": 497568,
+      "opponentId": 340,
+      "home": false,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 497744,
+      "opponentId": 64,
+      "home": false,
+      "gf": 1,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 563,
+    "played": 38,
+    "won": 11,
+    "drawn": 10,
+    "lost": 17,
+    "points": 43,
+    "pointsPerGame": 1.13,
+    "gf": 46,
+    "ga": 62,
+    "gd": -16,
+    "goalsForPerGame": 1.21,
+    "goalsAgainstPerGame": 1.63,
+    "cleanSheets": 7,
+    "failedToScore": 8,
+    "bothTeamsScored": 24,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 5,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 23,
+      "ga": 34,
+      "points": 20
+    },
+    "away": {
+      "played": 19,
+      "won": 6,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 23,
+      "ga": 28,
+      "points": 23
+    },
+    "homePointsPerGame": 1.05,
+    "awayPointsPerGame": 1.21,
+    "firstHalf": {
+      "gf": 17,
+      "ga": 29
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 33
+    },
+    "atHalfTime": {
+      "leading": 8,
+      "leadingWon": 7,
+      "leadingDrew": 0,
+      "leadingLost": 1,
+      "drawing": 14,
+      "drawingWon": 4,
+      "trailing": 16,
+      "trailingDrew": 4,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 3,
+    "biggestWin": {
+      "matchId": 497479,
+      "opponentId": 349,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497599,
+      "opponentId": 64,
+      "home": true,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2024,
+    "teamId": 76,
+    "played": 38,
+    "won": 12,
+    "drawn": 6,
+    "lost": 20,
+    "points": 42,
+    "pointsPerGame": 1.11,
+    "gf": 54,
+    "ga": 69,
+    "gd": -15,
+    "goalsForPerGame": 1.42,
+    "goalsAgainstPerGame": 1.82,
+    "cleanSheets": 8,
+    "failedToScore": 7,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 25,
+    "home": {
+      "played": 19,
+      "won": 6,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 27,
+      "ga": 32,
+      "points": 21
+    },
+    "away": {
+      "played": 19,
+      "won": 6,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 27,
+      "ga": 37,
+      "points": 21
+    },
+    "homePointsPerGame": 1.11,
+    "awayPointsPerGame": 1.11,
+    "firstHalf": {
+      "gf": 26,
+      "ga": 34
+    },
+    "secondHalf": {
+      "gf": 28,
+      "ga": 35
+    },
+    "atHalfTime": {
+      "leading": 10,
+      "leadingWon": 8,
+      "leadingDrew": 0,
+      "leadingLost": 2,
+      "drawing": 12,
+      "drawingWon": 3,
+      "trailing": 16,
+      "trailingDrew": 3,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 6,
+    "pointsDroppedFromLeadingAtHalfTime": 6,
+    "biggestWin": {
+      "matchId": 497524,
+      "opponentId": 63,
+      "home": false,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 497429,
+      "opponentId": 61,
+      "home": true,
+      "gf": 2,
+      "ga": 6
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 1044,
+    "played": 38,
+    "won": 13,
+    "drawn": 18,
+    "lost": 7,
+    "points": 57,
+    "pointsPerGame": 1.5,
+    "gf": 58,
+    "ga": 54,
+    "gd": 4,
+    "goalsForPerGame": 1.53,
+    "goalsAgainstPerGame": 1.42,
+    "cleanSheets": 11,
+    "failedToScore": 7,
+    "bothTeamsScored": 25,
+    "over2_5Goals": 21,
+    "home": {
+      "played": 19,
+      "won": 7,
+      "drawn": 10,
+      "lost": 2,
+      "gf": 29,
+      "ga": 20,
+      "points": 31
+    },
+    "away": {
+      "played": 19,
+      "won": 6,
+      "drawn": 8,
+      "lost": 5,
+      "gf": 29,
+      "ga": 34,
+      "points": 26
+    },
+    "homePointsPerGame": 1.63,
+    "awayPointsPerGame": 1.37,
+    "firstHalf": {
+      "gf": 26,
+      "ga": 23
+    },
+    "secondHalf": {
+      "gf": 32,
+      "ga": 31
+    },
+    "atHalfTime": {
+      "leading": 13,
+      "leadingWon": 9,
+      "leadingDrew": 3,
+      "leadingLost": 1,
+      "drawing": 15,
+      "drawingWon": 3,
+      "trailing": 10,
+      "trailingDrew": 5,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 8,
+    "pointsDroppedFromLeadingAtHalfTime": 9,
+    "biggestWin": {
+      "matchId": 538125,
+      "opponentId": 354,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537886,
+      "opponentId": 58,
+      "home": false,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 57,
+    "played": 38,
+    "won": 26,
+    "drawn": 7,
+    "lost": 5,
+    "points": 85,
+    "pointsPerGame": 2.24,
+    "gf": 71,
+    "ga": 27,
+    "gd": 44,
+    "goalsForPerGame": 1.87,
+    "goalsAgainstPerGame": 0.71,
+    "cleanSheets": 19,
+    "failedToScore": 3,
+    "bothTeamsScored": 18,
+    "over2_5Goals": 20,
+    "home": {
+      "played": 19,
+      "won": 15,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 41,
+      "ga": 11,
+      "points": 47
+    },
+    "away": {
+      "played": 19,
+      "won": 11,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 30,
+      "ga": 16,
+      "points": 38
+    },
+    "homePointsPerGame": 2.47,
+    "awayPointsPerGame": 2,
+    "firstHalf": {
+      "gf": 30,
+      "ga": 10
+    },
+    "secondHalf": {
+      "gf": 41,
+      "ga": 17
+    },
+    "atHalfTime": {
+      "leading": 18,
+      "leadingWon": 17,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 16,
+      "drawingWon": 8,
+      "trailing": 4,
+      "trailingDrew": 2,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 5,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 537797,
+      "opponentId": 341,
+      "home": true,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 538007,
+      "opponentId": 66,
+      "home": true,
+      "gf": 2,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 58,
+    "played": 38,
+    "won": 19,
+    "drawn": 8,
+    "lost": 11,
+    "points": 65,
+    "pointsPerGame": 1.71,
+    "gf": 56,
+    "ga": 49,
+    "gd": 7,
+    "goalsForPerGame": 1.47,
+    "goalsAgainstPerGame": 1.29,
+    "cleanSheets": 9,
+    "failedToScore": 10,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 20,
+    "home": {
+      "played": 19,
+      "won": 12,
+      "drawn": 2,
+      "lost": 5,
+      "gf": 32,
+      "ga": 22,
+      "points": 38
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 6,
+      "lost": 6,
+      "gf": 24,
+      "ga": 27,
+      "points": 27
+    },
+    "homePointsPerGame": 2,
+    "awayPointsPerGame": 1.42,
+    "firstHalf": {
+      "gf": 21,
+      "ga": 23
+    },
+    "secondHalf": {
+      "gf": 35,
+      "ga": 26
+    },
+    "atHalfTime": {
+      "leading": 10,
+      "leadingWon": 9,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 16,
+      "drawingWon": 6,
+      "trailing": 12,
+      "trailingDrew": 1,
+      "trailingWon": 4
+    },
+    "pointsFromTrailingAtHalfTime": 13,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 537886,
+      "opponentId": 1044,
+      "home": true,
+      "gf": 4,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537967,
+      "opponentId": 57,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 402,
+    "played": 38,
+    "won": 14,
+    "drawn": 11,
+    "lost": 13,
+    "points": 53,
+    "pointsPerGame": 1.39,
+    "gf": 55,
+    "ga": 52,
+    "gd": 3,
+    "goalsForPerGame": 1.45,
+    "goalsAgainstPerGame": 1.37,
+    "cleanSheets": 10,
+    "failedToScore": 12,
+    "bothTeamsScored": 20,
+    "over2_5Goals": 20,
+    "home": {
+      "played": 19,
+      "won": 8,
+      "drawn": 8,
+      "lost": 3,
+      "gf": 33,
+      "ga": 21,
+      "points": 32
+    },
+    "away": {
+      "played": 19,
+      "won": 6,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 22,
+      "ga": 31,
+      "points": 21
+    },
+    "homePointsPerGame": 1.68,
+    "awayPointsPerGame": 1.11,
+    "firstHalf": {
+      "gf": 24,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 31,
+      "ga": 28
+    },
+    "atHalfTime": {
+      "leading": 14,
+      "leadingWon": 11,
+      "leadingDrew": 2,
+      "leadingLost": 1,
+      "drawing": 13,
+      "drawingWon": 2,
+      "trailing": 11,
+      "trailingDrew": 0,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 7,
+    "biggestWin": {
+      "matchId": 537958,
+      "opponentId": 1044,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 538141,
+      "opponentId": 65,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 397,
+    "played": 38,
+    "won": 14,
+    "drawn": 11,
+    "lost": 13,
+    "points": 53,
+    "pointsPerGame": 1.39,
+    "gf": 52,
+    "ga": 46,
+    "gd": 6,
+    "goalsForPerGame": 1.37,
+    "goalsAgainstPerGame": 1.21,
+    "cleanSheets": 10,
+    "failedToScore": 9,
+    "bothTeamsScored": 21,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 30,
+      "ga": 20,
+      "points": 33
+    },
+    "away": {
+      "played": 19,
+      "won": 5,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 22,
+      "ga": 26,
+      "points": 20
+    },
+    "homePointsPerGame": 1.74,
+    "awayPointsPerGame": 1.05,
+    "firstHalf": {
+      "gf": 20,
+      "ga": 25
+    },
+    "secondHalf": {
+      "gf": 32,
+      "ga": 21
+    },
+    "atHalfTime": {
+      "leading": 11,
+      "leadingWon": 9,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 12,
+      "drawingWon": 2,
+      "trailing": 15,
+      "trailingDrew": 4,
+      "trailingWon": 3
+    },
+    "pointsFromTrailingAtHalfTime": 13,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 537876,
+      "opponentId": 341,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 538156,
+      "opponentId": 66,
+      "home": true,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 328,
+    "played": 38,
+    "won": 4,
+    "drawn": 10,
+    "lost": 24,
+    "points": 22,
+    "pointsPerGame": 0.58,
+    "gf": 38,
+    "ga": 75,
+    "gd": -37,
+    "goalsForPerGame": 1,
+    "goalsAgainstPerGame": 1.97,
+    "cleanSheets": 4,
+    "failedToScore": 14,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 2,
+      "drawn": 7,
+      "lost": 10,
+      "gf": 18,
+      "ga": 29,
+      "points": 13
+    },
+    "away": {
+      "played": 19,
+      "won": 2,
+      "drawn": 3,
+      "lost": 14,
+      "gf": 20,
+      "ga": 46,
+      "points": 9
+    },
+    "homePointsPerGame": 0.68,
+    "awayPointsPerGame": 0.47,
+    "firstHalf": {
+      "gf": 16,
+      "ga": 38
+    },
+    "secondHalf": {
+      "gf": 22,
+      "ga": 37
+    },
+    "atHalfTime": {
+      "leading": 4,
+      "leadingWon": 2,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 13,
+      "drawingWon": 2,
+      "trailing": 21,
+      "trailingDrew": 3,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 537799,
+      "opponentId": 71,
+      "home": true,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537841,
+      "opponentId": 65,
+      "home": false,
+      "gf": 1,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 61,
+    "played": 38,
+    "won": 14,
+    "drawn": 10,
+    "lost": 14,
+    "points": 52,
+    "pointsPerGame": 1.37,
+    "gf": 58,
+    "ga": 52,
+    "gd": 6,
+    "goalsForPerGame": 1.53,
+    "goalsAgainstPerGame": 1.37,
+    "cleanSheets": 9,
+    "failedToScore": 7,
+    "bothTeamsScored": 24,
+    "over2_5Goals": 25,
+    "home": {
+      "played": 19,
+      "won": 7,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 26,
+      "ga": 25,
+      "points": 26
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 32,
+      "ga": 27,
+      "points": 26
+    },
+    "homePointsPerGame": 1.37,
+    "awayPointsPerGame": 1.37,
+    "firstHalf": {
+      "gf": 26,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 32,
+      "ga": 28
+    },
+    "atHalfTime": {
+      "leading": 15,
+      "leadingWon": 11,
+      "leadingDrew": 2,
+      "leadingLost": 2,
+      "drawing": 11,
+      "drawingWon": 2,
+      "trailing": 12,
+      "trailingDrew": 3,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 6,
+    "pointsDroppedFromLeadingAtHalfTime": 10,
+    "biggestWin": {
+      "matchId": 537804,
+      "opponentId": 563,
+      "home": false,
+      "gf": 5,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 538088,
+      "opponentId": 62,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 354,
+    "played": 38,
+    "won": 11,
+    "drawn": 12,
+    "lost": 15,
+    "points": 45,
+    "pointsPerGame": 1.18,
+    "gf": 41,
+    "ga": 51,
+    "gd": -10,
+    "goalsForPerGame": 1.08,
+    "goalsAgainstPerGame": 1.34,
+    "cleanSheets": 12,
+    "failedToScore": 12,
+    "bothTeamsScored": 20,
+    "over2_5Goals": 21,
+    "home": {
+      "played": 19,
+      "won": 4,
+      "drawn": 9,
+      "lost": 6,
+      "gf": 19,
+      "ga": 23,
+      "points": 21
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 22,
+      "ga": 28,
+      "points": 24
+    },
+    "homePointsPerGame": 1.11,
+    "awayPointsPerGame": 1.26,
+    "firstHalf": {
+      "gf": 20,
+      "ga": 25
+    },
+    "secondHalf": {
+      "gf": 21,
+      "ga": 26
+    },
+    "atHalfTime": {
+      "leading": 11,
+      "leadingWon": 6,
+      "leadingDrew": 2,
+      "leadingLost": 3,
+      "drawing": 15,
+      "drawingWon": 4,
+      "trailing": 12,
+      "trailingDrew": 1,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 13,
+    "biggestWin": {
+      "matchId": 537806,
+      "opponentId": 58,
+      "home": false,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537950,
+      "opponentId": 341,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 62,
+    "played": 38,
+    "won": 13,
+    "drawn": 10,
+    "lost": 15,
+    "points": 49,
+    "pointsPerGame": 1.29,
+    "gf": 47,
+    "ga": 50,
+    "gd": -3,
+    "goalsForPerGame": 1.24,
+    "goalsAgainstPerGame": 1.32,
+    "cleanSheets": 11,
+    "failedToScore": 10,
+    "bothTeamsScored": 19,
+    "over2_5Goals": 17,
+    "home": {
+      "played": 19,
+      "won": 6,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 26,
+      "ga": 27,
+      "points": 23
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 21,
+      "ga": 23,
+      "points": 26
+    },
+    "homePointsPerGame": 1.21,
+    "awayPointsPerGame": 1.37,
+    "firstHalf": {
+      "gf": 19,
+      "ga": 21
+    },
+    "secondHalf": {
+      "gf": 28,
+      "ga": 29
+    },
+    "atHalfTime": {
+      "leading": 14,
+      "leadingWon": 9,
+      "leadingDrew": 3,
+      "leadingLost": 2,
+      "drawing": 12,
+      "drawingWon": 2,
+      "trailing": 12,
+      "trailingDrew": 2,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 8,
+    "pointsDroppedFromLeadingAtHalfTime": 12,
+    "biggestWin": {
+      "matchId": 537928,
+      "opponentId": 351,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537910,
+      "opponentId": 67,
+      "home": true,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 63,
+    "played": 38,
+    "won": 15,
+    "drawn": 7,
+    "lost": 16,
+    "points": 52,
+    "pointsPerGame": 1.37,
+    "gf": 47,
+    "ga": 51,
+    "gd": -4,
+    "goalsForPerGame": 1.24,
+    "goalsAgainstPerGame": 1.34,
+    "cleanSheets": 9,
+    "failedToScore": 11,
+    "bothTeamsScored": 20,
+    "over2_5Goals": 19,
+    "home": {
+      "played": 19,
+      "won": 11,
+      "drawn": 2,
+      "lost": 6,
+      "gf": 30,
+      "ga": 20,
+      "points": 35
+    },
+    "away": {
+      "played": 19,
+      "won": 4,
+      "drawn": 5,
+      "lost": 10,
+      "gf": 17,
+      "ga": 31,
+      "points": 17
+    },
+    "homePointsPerGame": 1.84,
+    "awayPointsPerGame": 0.89,
+    "firstHalf": {
+      "gf": 18,
+      "ga": 22
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 29
+    },
+    "atHalfTime": {
+      "leading": 10,
+      "leadingWon": 8,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 18,
+      "drawingWon": 6,
+      "trailing": 10,
+      "trailingDrew": 1,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 537879,
+      "opponentId": 76,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 538041,
+      "opponentId": 65,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 341,
+    "played": 38,
+    "won": 11,
+    "drawn": 14,
+    "lost": 13,
+    "points": 47,
+    "pointsPerGame": 1.24,
+    "gf": 49,
+    "ga": 56,
+    "gd": -7,
+    "goalsForPerGame": 1.29,
+    "goalsAgainstPerGame": 1.47,
+    "cleanSheets": 8,
+    "failedToScore": 12,
+    "bothTeamsScored": 22,
+    "over2_5Goals": 21,
+    "home": {
+      "played": 19,
+      "won": 9,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 29,
+      "ga": 21,
+      "points": 32
+    },
+    "away": {
+      "played": 19,
+      "won": 2,
+      "drawn": 9,
+      "lost": 8,
+      "gf": 20,
+      "ga": 35,
+      "points": 15
+    },
+    "homePointsPerGame": 1.68,
+    "awayPointsPerGame": 0.79,
+    "firstHalf": {
+      "gf": 24,
+      "ga": 16
+    },
+    "secondHalf": {
+      "gf": 25,
+      "ga": 40
+    },
+    "atHalfTime": {
+      "leading": 12,
+      "leadingWon": 8,
+      "leadingDrew": 2,
+      "leadingLost": 2,
+      "drawing": 18,
+      "drawingWon": 3,
+      "trailing": 8,
+      "trailingDrew": 2,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 2,
+    "pointsDroppedFromLeadingAtHalfTime": 10,
+    "biggestWin": {
+      "matchId": 537950,
+      "opponentId": 354,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 537797,
+      "opponentId": 57,
+      "home": false,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 64,
+    "played": 38,
+    "won": 17,
+    "drawn": 9,
+    "lost": 12,
+    "points": 60,
+    "pointsPerGame": 1.58,
+    "gf": 63,
+    "ga": 53,
+    "gd": 10,
+    "goalsForPerGame": 1.66,
+    "goalsAgainstPerGame": 1.39,
+    "cleanSheets": 10,
+    "failedToScore": 4,
+    "bothTeamsScored": 26,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 10,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 34,
+      "ga": 20,
+      "points": 36
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 29,
+      "ga": 33,
+      "points": 24
+    },
+    "homePointsPerGame": 1.89,
+    "awayPointsPerGame": 1.26,
+    "firstHalf": {
+      "gf": 24,
+      "ga": 17
+    },
+    "secondHalf": {
+      "gf": 39,
+      "ga": 36
+    },
+    "atHalfTime": {
+      "leading": 13,
+      "leadingWon": 11,
+      "leadingDrew": 2,
+      "leadingLost": 0,
+      "drawing": 15,
+      "drawingWon": 6,
+      "trailing": 10,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 4,
+    "biggestWin": {
+      "matchId": 538060,
+      "opponentId": 563,
+      "home": true,
+      "gf": 5,
+      "ga": 2
+    },
+    "biggestDefeat": {
+      "matchId": 537891,
+      "opponentId": 65,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 65,
+    "played": 38,
+    "won": 23,
+    "drawn": 9,
+    "lost": 6,
+    "points": 78,
+    "pointsPerGame": 2.05,
+    "gf": 77,
+    "ga": 35,
+    "gd": 42,
+    "goalsForPerGame": 2.03,
+    "goalsAgainstPerGame": 0.92,
+    "cleanSheets": 16,
+    "failedToScore": 4,
+    "bothTeamsScored": 19,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 14,
+      "drawn": 3,
+      "lost": 2,
+      "gf": 45,
+      "ga": 14,
+      "points": 45
+    },
+    "away": {
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 32,
+      "ga": 21,
+      "points": 33
+    },
+    "homePointsPerGame": 2.37,
+    "awayPointsPerGame": 1.74,
+    "firstHalf": {
+      "gf": 41,
+      "ga": 10
+    },
+    "secondHalf": {
+      "gf": 36,
+      "ga": 25
+    },
+    "atHalfTime": {
+      "leading": 24,
+      "leadingWon": 16,
+      "leadingDrew": 6,
+      "leadingLost": 2,
+      "drawing": 11,
+      "drawingWon": 7,
+      "trailing": 3,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 18,
+    "biggestWin": {
+      "matchId": 537841,
+      "opponentId": 328,
+      "home": true,
+      "gf": 5,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 537802,
+      "opponentId": 73,
+      "home": true,
+      "gf": 0,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 66,
+    "played": 38,
+    "won": 20,
+    "drawn": 11,
+    "lost": 7,
+    "points": 71,
+    "pointsPerGame": 1.87,
+    "gf": 69,
+    "ga": 50,
+    "gd": 19,
+    "goalsForPerGame": 1.82,
+    "goalsAgainstPerGame": 1.32,
+    "cleanSheets": 8,
+    "failedToScore": 4,
+    "bothTeamsScored": 27,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 13,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 39,
+      "ga": 24,
+      "points": 42
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 8,
+      "lost": 4,
+      "gf": 30,
+      "ga": 26,
+      "points": 29
+    },
+    "homePointsPerGame": 2.21,
+    "awayPointsPerGame": 1.53,
+    "firstHalf": {
+      "gf": 29,
+      "ga": 16
+    },
+    "secondHalf": {
+      "gf": 40,
+      "ga": 34
+    },
+    "atHalfTime": {
+      "leading": 16,
+      "leadingWon": 13,
+      "leadingDrew": 3,
+      "leadingLost": 0,
+      "drawing": 14,
+      "drawingWon": 5,
+      "trailing": 8,
+      "trailingDrew": 1,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 7,
+    "pointsDroppedFromLeadingAtHalfTime": 6,
+    "biggestWin": {
+      "matchId": 537934,
+      "opponentId": 76,
+      "home": false,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 537822,
+      "opponentId": 65,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 67,
+    "played": 38,
+    "won": 14,
+    "drawn": 7,
+    "lost": 17,
+    "points": 49,
+    "pointsPerGame": 1.29,
+    "gf": 53,
+    "ga": 55,
+    "gd": -2,
+    "goalsForPerGame": 1.39,
+    "goalsAgainstPerGame": 1.45,
+    "cleanSheets": 8,
+    "failedToScore": 9,
+    "bothTeamsScored": 25,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 10,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 36,
+      "ga": 30,
+      "points": 32
+    },
+    "away": {
+      "played": 19,
+      "won": 4,
+      "drawn": 5,
+      "lost": 10,
+      "gf": 17,
+      "ga": 25,
+      "points": 17
+    },
+    "homePointsPerGame": 1.68,
+    "awayPointsPerGame": 0.89,
+    "firstHalf": {
+      "gf": 28,
+      "ga": 21
+    },
+    "secondHalf": {
+      "gf": 25,
+      "ga": 34
+    },
+    "atHalfTime": {
+      "leading": 14,
+      "leadingWon": 9,
+      "leadingDrew": 1,
+      "leadingLost": 4,
+      "drawing": 11,
+      "drawingWon": 4,
+      "trailing": 13,
+      "trailingDrew": 0,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 14,
+    "biggestWin": {
+      "matchId": 537910,
+      "opponentId": 62,
+      "home": false,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 538019,
+      "opponentId": 64,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 351,
+    "played": 38,
+    "won": 11,
+    "drawn": 11,
+    "lost": 16,
+    "points": 44,
+    "pointsPerGame": 1.16,
+    "gf": 48,
+    "ga": 51,
+    "gd": -3,
+    "goalsForPerGame": 1.26,
+    "goalsAgainstPerGame": 1.34,
+    "cleanSheets": 9,
+    "failedToScore": 14,
+    "bothTeamsScored": 18,
+    "over2_5Goals": 20,
+    "home": {
+      "played": 19,
+      "won": 4,
+      "drawn": 8,
+      "lost": 7,
+      "gf": 20,
+      "ga": 23,
+      "points": 20
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 28,
+      "ga": 28,
+      "points": 24
+    },
+    "homePointsPerGame": 1.05,
+    "awayPointsPerGame": 1.26,
+    "firstHalf": {
+      "gf": 19,
+      "ga": 24
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 27
+    },
+    "atHalfTime": {
+      "leading": 8,
+      "leadingWon": 7,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 14,
+      "drawingWon": 2,
+      "trailing": 16,
+      "trailingDrew": 3,
+      "trailingWon": 2
+    },
+    "pointsFromTrailingAtHalfTime": 9,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 538116,
+      "opponentId": 71,
+      "home": false,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537812,
+      "opponentId": 563,
+      "home": true,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 71,
+    "played": 38,
+    "won": 14,
+    "drawn": 12,
+    "lost": 12,
+    "points": 54,
+    "pointsPerGame": 1.42,
+    "gf": 42,
+    "ga": 48,
+    "gd": -6,
+    "goalsForPerGame": 1.11,
+    "goalsAgainstPerGame": 1.26,
+    "cleanSheets": 11,
+    "failedToScore": 13,
+    "bothTeamsScored": 18,
+    "over2_5Goals": 17,
+    "home": {
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 25,
+      "ga": 20,
+      "points": 33
+    },
+    "away": {
+      "played": 19,
+      "won": 5,
+      "drawn": 6,
+      "lost": 8,
+      "gf": 17,
+      "ga": 28,
+      "points": 21
+    },
+    "homePointsPerGame": 1.74,
+    "awayPointsPerGame": 1.11,
+    "firstHalf": {
+      "gf": 13,
+      "ga": 23
+    },
+    "secondHalf": {
+      "gf": 29,
+      "ga": 25
+    },
+    "atHalfTime": {
+      "leading": 8,
+      "leadingWon": 4,
+      "leadingDrew": 4,
+      "leadingLost": 0,
+      "drawing": 18,
+      "drawingWon": 7,
+      "trailing": 12,
+      "trailingDrew": 2,
+      "trailingWon": 3
+    },
+    "pointsFromTrailingAtHalfTime": 11,
+    "pointsDroppedFromLeadingAtHalfTime": 8,
+    "biggestWin": {
+      "matchId": 537789,
+      "opponentId": 563,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 538116,
+      "opponentId": 351,
+      "home": true,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 73,
+    "played": 38,
+    "won": 10,
+    "drawn": 11,
+    "lost": 17,
+    "points": 41,
+    "pointsPerGame": 1.08,
+    "gf": 48,
+    "ga": 57,
+    "gd": -9,
+    "goalsForPerGame": 1.26,
+    "goalsAgainstPerGame": 1.5,
+    "cleanSheets": 9,
+    "failedToScore": 7,
+    "bothTeamsScored": 23,
+    "over2_5Goals": 24,
+    "home": {
+      "played": 19,
+      "won": 3,
+      "drawn": 6,
+      "lost": 10,
+      "gf": 22,
+      "ga": 31,
+      "points": 15
+    },
+    "away": {
+      "played": 19,
+      "won": 7,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 26,
+      "ga": 26,
+      "points": 26
+    },
+    "homePointsPerGame": 0.79,
+    "awayPointsPerGame": 1.37,
+    "firstHalf": {
+      "gf": 20,
+      "ga": 30
+    },
+    "secondHalf": {
+      "gf": 28,
+      "ga": 27
+    },
+    "atHalfTime": {
+      "leading": 8,
+      "leadingWon": 7,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 13,
+      "drawingWon": 3,
+      "trailing": 17,
+      "trailingDrew": 4,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 537790,
+      "opponentId": 328,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537897,
+      "opponentId": 57,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 563,
+    "played": 38,
+    "won": 10,
+    "drawn": 9,
+    "lost": 19,
+    "points": 39,
+    "pointsPerGame": 1.03,
+    "gf": 46,
+    "ga": 65,
+    "gd": -19,
+    "goalsForPerGame": 1.21,
+    "goalsAgainstPerGame": 1.71,
+    "cleanSheets": 7,
+    "failedToScore": 13,
+    "bothTeamsScored": 20,
+    "over2_5Goals": 23,
+    "home": {
+      "played": 19,
+      "won": 6,
+      "drawn": 4,
+      "lost": 9,
+      "gf": 27,
+      "ga": 30,
+      "points": 22
+    },
+    "away": {
+      "played": 19,
+      "won": 4,
+      "drawn": 5,
+      "lost": 10,
+      "gf": 19,
+      "ga": 35,
+      "points": 17
+    },
+    "homePointsPerGame": 1.16,
+    "awayPointsPerGame": 0.89,
+    "firstHalf": {
+      "gf": 21,
+      "ga": 26
+    },
+    "secondHalf": {
+      "gf": 25,
+      "ga": 39
+    },
+    "atHalfTime": {
+      "leading": 10,
+      "leadingWon": 5,
+      "leadingDrew": 2,
+      "leadingLost": 3,
+      "drawing": 16,
+      "drawingWon": 5,
+      "trailing": 12,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 13,
+    "biggestWin": {
+      "matchId": 538104,
+      "opponentId": 76,
+      "home": true,
+      "gf": 4,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537804,
+      "opponentId": 61,
+      "home": true,
+      "gf": 1,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2025,
+    "teamId": 76,
+    "played": 38,
+    "won": 3,
+    "drawn": 11,
+    "lost": 24,
+    "points": 20,
+    "pointsPerGame": 0.53,
+    "gf": 27,
+    "ga": 68,
+    "gd": -41,
+    "goalsForPerGame": 0.71,
+    "goalsAgainstPerGame": 1.79,
+    "cleanSheets": 4,
+    "failedToScore": 19,
+    "bothTeamsScored": 17,
+    "over2_5Goals": 17,
+    "home": {
+      "played": 19,
+      "won": 3,
+      "drawn": 5,
+      "lost": 11,
+      "gf": 19,
+      "ga": 34,
+      "points": 14
+    },
+    "away": {
+      "played": 19,
+      "won": 0,
+      "drawn": 6,
+      "lost": 13,
+      "gf": 8,
+      "ga": 34,
+      "points": 6
+    },
+    "homePointsPerGame": 0.74,
+    "awayPointsPerGame": 0.32,
+    "firstHalf": {
+      "gf": 13,
+      "ga": 34
+    },
+    "secondHalf": {
+      "gf": 14,
+      "ga": 34
+    },
+    "atHalfTime": {
+      "leading": 3,
+      "leadingWon": 1,
+      "leadingDrew": 2,
+      "leadingLost": 0,
+      "drawing": 17,
+      "drawingWon": 2,
+      "trailing": 18,
+      "trailingDrew": 4,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 4,
+    "pointsDroppedFromLeadingAtHalfTime": 4,
+    "biggestWin": {
+      "matchId": 537984,
+      "opponentId": 563,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 537791,
+      "opponentId": 65,
+      "home": true,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 1044,
+    "played": 8,
+    "won": 2,
+    "drawn": 3,
+    "lost": 3,
+    "points": 9,
+    "pointsPerGame": 1.13,
+    "gf": 12,
+    "ga": 13,
+    "gd": -1,
+    "goalsForPerGame": 1.5,
+    "goalsAgainstPerGame": 1.63,
+    "cleanSheets": 2,
+    "failedToScore": 1,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 5,
+      "ga": 4,
+      "points": 5
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 7,
+      "ga": 9,
+      "points": 4
+    },
+    "homePointsPerGame": 1.25,
+    "awayPointsPerGame": 1,
+    "firstHalf": {
+      "gf": 8,
+      "ga": 4
+    },
+    "secondHalf": {
+      "gf": 4,
+      "ga": 9
+    },
+    "atHalfTime": {
+      "leading": 5,
+      "leadingWon": 2,
+      "leadingDrew": 2,
+      "leadingLost": 1,
+      "drawing": 2,
+      "drawingWon": 0,
+      "trailing": 1,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 7,
+    "biggestWin": {
+      "matchId": 560615,
+      "opponentId": 66,
+      "home": false,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560595,
+      "opponentId": 61,
+      "home": false,
+      "gf": 1,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 57,
+    "played": 8,
+    "won": 7,
+    "drawn": 0,
+    "lost": 1,
+    "points": 21,
+    "pointsPerGame": 2.63,
+    "gf": 13,
+    "ga": 5,
+    "gd": 8,
+    "goalsForPerGame": 1.63,
+    "goalsAgainstPerGame": 0.63,
+    "cleanSheets": 5,
+    "failedToScore": 1,
+    "bothTeamsScored": 2,
+    "over2_5Goals": 4,
+    "home": {
+      "played": 4,
+      "won": 4,
+      "drawn": 0,
+      "lost": 0,
+      "gf": 9,
+      "ga": 2,
+      "points": 12
+    },
+    "away": {
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 4,
+      "ga": 3,
+      "points": 9
+    },
+    "homePointsPerGame": 3,
+    "awayPointsPerGame": 2.25,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 9,
+      "ga": 2
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 2,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 5,
+      "drawingWon": 5,
+      "trailing": 1,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560542,
+      "opponentId": 1076,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560586,
+      "opponentId": 397,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 58,
+    "played": 8,
+    "won": 3,
+    "drawn": 2,
+    "lost": 3,
+    "points": 11,
+    "pointsPerGame": 1.38,
+    "gf": 9,
+    "ga": 12,
+    "gd": -3,
+    "goalsForPerGame": 1.13,
+    "goalsAgainstPerGame": 1.5,
+    "cleanSheets": 2,
+    "failedToScore": 3,
+    "bothTeamsScored": 4,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 5,
+      "ga": 6,
+      "points": 4
+    },
+    "away": {
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 4,
+      "ga": 6,
+      "points": 7
+    },
+    "homePointsPerGame": 1,
+    "awayPointsPerGame": 1.75,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 5,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 3,
+      "leadingWon": 3,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 4,
+      "drawingWon": 0,
+      "trailing": 1,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560587,
+      "opponentId": 73,
+      "home": false,
+      "gf": 3,
+      "ga": 2
+    },
+    "biggestDefeat": {
+      "matchId": 560549,
+      "opponentId": 397,
+      "home": false,
+      "gf": 0,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 402,
+    "played": 8,
+    "won": 2,
+    "drawn": 5,
+    "lost": 1,
+    "points": 11,
+    "pointsPerGame": 1.38,
+    "gf": 14,
+    "ga": 9,
+    "gd": 5,
+    "goalsForPerGame": 1.75,
+    "goalsAgainstPerGame": 1.13,
+    "cleanSheets": 2,
+    "failedToScore": 0,
+    "bothTeamsScored": 6,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 8,
+      "ga": 3,
+      "points": 7
+    },
+    "away": {
+      "played": 4,
+      "won": 0,
+      "drawn": 4,
+      "lost": 0,
+      "gf": 6,
+      "ga": 6,
+      "points": 4
+    },
+    "homePointsPerGame": 1.75,
+    "awayPointsPerGame": 1,
+    "firstHalf": {
+      "gf": 6,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 8,
+      "ga": 6
+    },
+    "atHalfTime": {
+      "leading": 3,
+      "leadingWon": 1,
+      "leadingDrew": 1,
+      "leadingLost": 1,
+      "drawing": 4,
+      "drawingWon": 1,
+      "trailing": 1,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 5,
+    "biggestWin": {
+      "matchId": 560547,
+      "opponentId": 73,
+      "home": true,
+      "gf": 3,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560611,
+      "opponentId": 64,
+      "home": true,
+      "gf": 1,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 397,
+    "played": 8,
+    "won": 5,
+    "drawn": 1,
+    "lost": 2,
+    "points": 16,
+    "pointsPerGame": 2,
+    "gf": 23,
+    "ga": 7,
+    "gd": 16,
+    "goalsForPerGame": 2.88,
+    "goalsAgainstPerGame": 0.88,
+    "cleanSheets": 5,
+    "failedToScore": 1,
+    "bothTeamsScored": 2,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 3,
+      "drawn": 1,
+      "lost": 0,
+      "gf": 13,
+      "ga": 1,
+      "points": 10
+    },
+    "away": {
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 10,
+      "ga": 6,
+      "points": 6
+    },
+    "homePointsPerGame": 2.5,
+    "awayPointsPerGame": 1.5,
+    "firstHalf": {
+      "gf": 11,
+      "ga": 6
+    },
+    "secondHalf": {
+      "gf": 12,
+      "ga": 1
+    },
+    "atHalfTime": {
+      "leading": 4,
+      "leadingWon": 4,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 1,
+      "drawingWon": 1,
+      "trailing": 3,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560578,
+      "opponentId": 1076,
+      "home": false,
+      "gf": 5,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560612,
+      "opponentId": 64,
+      "home": false,
+      "gf": 0,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 61,
+    "played": 8,
+    "won": 4,
+    "drawn": 1,
+    "lost": 3,
+    "points": 13,
+    "pointsPerGame": 1.63,
+    "gf": 17,
+    "ga": 15,
+    "gd": 2,
+    "goalsForPerGame": 2.13,
+    "goalsAgainstPerGame": 1.88,
+    "cleanSheets": 1,
+    "failedToScore": 2,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 6,
+    "home": {
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 11,
+      "ga": 8,
+      "points": 7
+    },
+    "away": {
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 6,
+      "ga": 7,
+      "points": 6
+    },
+    "homePointsPerGame": 1.75,
+    "awayPointsPerGame": 1.5,
+    "firstHalf": {
+      "gf": 9,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 8,
+      "ga": 10
+    },
+    "atHalfTime": {
+      "leading": 3,
+      "leadingWon": 3,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 4,
+      "drawingWon": 1,
+      "trailing": 1,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560595,
+      "opponentId": 1044,
+      "home": true,
+      "gf": 5,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560591,
+      "opponentId": 402,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 1076,
+    "played": 8,
+    "won": 2,
+    "drawn": 0,
+    "lost": 6,
+    "points": 6,
+    "pointsPerGame": 0.75,
+    "gf": 6,
+    "ga": 15,
+    "gd": -9,
+    "goalsForPerGame": 0.75,
+    "goalsAgainstPerGame": 1.88,
+    "cleanSheets": 1,
+    "failedToScore": 5,
+    "bothTeamsScored": 2,
+    "over2_5Goals": 4,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 4,
+      "ga": 8,
+      "points": 3
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 2,
+      "ga": 7,
+      "points": 3
+    },
+    "homePointsPerGame": 0.75,
+    "awayPointsPerGame": 0.75,
+    "firstHalf": {
+      "gf": 1,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 5,
+      "ga": 10
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 1,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 3,
+      "drawingWon": 1,
+      "trailing": 4,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560597,
+      "opponentId": 67,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560578,
+      "opponentId": 397,
+      "home": true,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 354,
+    "played": 8,
+    "won": 2,
+    "drawn": 1,
+    "lost": 5,
+    "points": 7,
+    "pointsPerGame": 0.88,
+    "gf": 9,
+    "ga": 19,
+    "gd": -10,
+    "goalsForPerGame": 1.13,
+    "goalsAgainstPerGame": 2.38,
+    "cleanSheets": 1,
+    "failedToScore": 4,
+    "bothTeamsScored": 4,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 6,
+      "ga": 10,
+      "points": 3
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 3,
+      "ga": 9,
+      "points": 4
+    },
+    "homePointsPerGame": 0.75,
+    "awayPointsPerGame": 1,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 10
+    },
+    "secondHalf": {
+      "gf": 5,
+      "ga": 9
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 1,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 2,
+      "drawingWon": 0,
+      "trailing": 5,
+      "trailingDrew": 0,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560596,
+      "opponentId": 351,
+      "home": true,
+      "gf": 3,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560609,
+      "opponentId": 397,
+      "home": false,
+      "gf": 0,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 62,
+    "played": 8,
+    "won": 2,
+    "drawn": 4,
+    "lost": 2,
+    "points": 10,
+    "pointsPerGame": 1.25,
+    "gf": 8,
+    "ga": 9,
+    "gd": -1,
+    "goalsForPerGame": 1,
+    "goalsAgainstPerGame": 1.13,
+    "cleanSheets": 3,
+    "failedToScore": 3,
+    "bothTeamsScored": 3,
+    "over2_5Goals": 2,
+    "home": {
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 5,
+      "ga": 4,
+      "points": 7
+    },
+    "away": {
+      "played": 4,
+      "won": 0,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 3,
+      "ga": 5,
+      "points": 3
+    },
+    "homePointsPerGame": 1.75,
+    "awayPointsPerGame": 0.75,
+    "firstHalf": {
+      "gf": 2,
+      "ga": 2
+    },
+    "secondHalf": {
+      "gf": 6,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 2,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 4,
+      "drawingWon": 0,
+      "trailing": 2,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560546,
+      "opponentId": 354,
+      "home": true,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560603,
+      "opponentId": 61,
+      "home": true,
+      "gf": 0,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 63,
+    "played": 8,
+    "won": 2,
+    "drawn": 2,
+    "lost": 4,
+    "points": 8,
+    "pointsPerGame": 1,
+    "gf": 8,
+    "ga": 10,
+    "gd": -2,
+    "goalsForPerGame": 1,
+    "goalsAgainstPerGame": 1.25,
+    "cleanSheets": 3,
+    "failedToScore": 2,
+    "bothTeamsScored": 4,
+    "over2_5Goals": 3,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 6,
+      "ga": 7,
+      "points": 4
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 2,
+      "ga": 3,
+      "points": 4
+    },
+    "homePointsPerGame": 1,
+    "awayPointsPerGame": 1,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 4,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 1,
+      "leadingDrew": 0,
+      "leadingLost": 1,
+      "drawing": 5,
+      "drawingWon": 1,
+      "trailing": 1,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 3,
+    "biggestWin": {
+      "matchId": 560602,
+      "opponentId": 322,
+      "home": true,
+      "gf": 1,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560551,
+      "opponentId": 61,
+      "home": true,
+      "gf": 2,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 322,
+    "played": 8,
+    "won": 2,
+    "drawn": 4,
+    "lost": 2,
+    "points": 10,
+    "pointsPerGame": 1.25,
+    "gf": 9,
+    "ga": 8,
+    "gd": 1,
+    "goalsForPerGame": 1.13,
+    "goalsAgainstPerGame": 1,
+    "cleanSheets": 3,
+    "failedToScore": 2,
+    "bothTeamsScored": 4,
+    "over2_5Goals": 3,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 3,
+      "lost": 0,
+      "gf": 5,
+      "ga": 3,
+      "points": 6
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 4,
+      "ga": 5,
+      "points": 4
+    },
+    "homePointsPerGame": 1.5,
+    "awayPointsPerGame": 1,
+    "firstHalf": {
+      "gf": 5,
+      "ga": 4
+    },
+    "secondHalf": {
+      "gf": 4,
+      "ga": 4
+    },
+    "atHalfTime": {
+      "leading": 3,
+      "leadingWon": 1,
+      "leadingDrew": 2,
+      "leadingLost": 0,
+      "drawing": 3,
+      "drawingWon": 1,
+      "trailing": 2,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 4,
+    "biggestWin": {
+      "matchId": 560543,
+      "opponentId": 66,
+      "home": true,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560588,
+      "opponentId": 67,
+      "home": false,
+      "gf": 1,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 349,
+    "played": 8,
+    "won": 3,
+    "drawn": 1,
+    "lost": 4,
+    "points": 10,
+    "pointsPerGame": 1.25,
+    "gf": 12,
+    "ga": 16,
+    "gd": -4,
+    "goalsForPerGame": 1.5,
+    "goalsAgainstPerGame": 2,
+    "cleanSheets": 0,
+    "failedToScore": 2,
+    "bothTeamsScored": 6,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 5,
+      "ga": 5,
+      "points": 7
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 7,
+      "ga": 11,
+      "points": 3
+    },
+    "homePointsPerGame": 1.75,
+    "awayPointsPerGame": 0.75,
+    "firstHalf": {
+      "gf": 6,
+      "ga": 9
+    },
+    "secondHalf": {
+      "gf": 6,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 1,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 4,
+      "drawingWon": 2,
+      "trailing": 3,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560572,
+      "opponentId": 354,
+      "home": false,
+      "gf": 3,
+      "ga": 2
+    },
+    "biggestDefeat": {
+      "matchId": 560553,
+      "opponentId": 66,
+      "home": false,
+      "gf": 2,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 341,
+    "played": 8,
+    "won": 2,
+    "drawn": 5,
+    "lost": 1,
+    "points": 11,
+    "pointsPerGame": 1.38,
+    "gf": 9,
+    "ga": 6,
+    "gd": 3,
+    "goalsForPerGame": 1.13,
+    "goalsAgainstPerGame": 0.75,
+    "cleanSheets": 3,
+    "failedToScore": 2,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 2,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 3,
+      "lost": 0,
+      "gf": 6,
+      "ga": 3,
+      "points": 6
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 3,
+      "ga": 3,
+      "points": 5
+    },
+    "homePointsPerGame": 1.5,
+    "awayPointsPerGame": 1.25,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 2
+    },
+    "secondHalf": {
+      "gf": 5,
+      "ga": 4
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 1,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 4,
+      "drawingWon": 1,
+      "trailing": 2,
+      "trailingDrew": 2,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 2,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 560579,
+      "opponentId": 67,
+      "home": true,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560593,
+      "opponentId": 57,
+      "home": false,
+      "gf": 1,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 64,
+    "played": 8,
+    "won": 4,
+    "drawn": 3,
+    "lost": 1,
+    "points": 15,
+    "pointsPerGame": 1.88,
+    "gf": 11,
+    "ga": 8,
+    "gd": 3,
+    "goalsForPerGame": 1.38,
+    "goalsAgainstPerGame": 1,
+    "cleanSheets": 4,
+    "failedToScore": 2,
+    "bothTeamsScored": 3,
+    "over2_5Goals": 4,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 4,
+      "ga": 5,
+      "points": 5
+    },
+    "away": {
+      "played": 4,
+      "won": 3,
+      "drawn": 1,
+      "lost": 0,
+      "gf": 7,
+      "ga": 3,
+      "points": 10
+    },
+    "homePointsPerGame": 1.25,
+    "awayPointsPerGame": 2.5,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 7,
+      "ga": 5
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 2,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 3,
+      "drawingWon": 1,
+      "trailing": 3,
+      "trailingDrew": 2,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 5,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560566,
+      "opponentId": 349,
+      "home": false,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560598,
+      "opponentId": 65,
+      "home": true,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 65,
+    "played": 8,
+    "won": 7,
+    "drawn": 0,
+    "lost": 1,
+    "points": 21,
+    "pointsPerGame": 2.63,
+    "gf": 20,
+    "ga": 9,
+    "gd": 11,
+    "goalsForPerGame": 2.5,
+    "goalsAgainstPerGame": 1.13,
+    "cleanSheets": 3,
+    "failedToScore": 0,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 6,
+    "home": {
+      "played": 4,
+      "won": 4,
+      "drawn": 0,
+      "lost": 0,
+      "gf": 11,
+      "ga": 6,
+      "points": 12
+    },
+    "away": {
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 9,
+      "ga": 3,
+      "points": 9
+    },
+    "homePointsPerGame": 3,
+    "awayPointsPerGame": 2.25,
+    "firstHalf": {
+      "gf": 7,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 13,
+      "ga": 4
+    },
+    "atHalfTime": {
+      "leading": 4,
+      "leadingWon": 4,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 2,
+      "drawingWon": 2,
+      "trailing": 2,
+      "trailingDrew": 0,
+      "trailingWon": 1
+    },
+    "pointsFromTrailingAtHalfTime": 3,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560555,
+      "opponentId": 354,
+      "home": false,
+      "gf": 4,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560614,
+      "opponentId": 58,
+      "home": false,
+      "gf": 1,
+      "ga": 2
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 66,
+    "played": 8,
+    "won": 1,
+    "drawn": 4,
+    "lost": 3,
+    "points": 7,
+    "pointsPerGame": 0.88,
+    "gf": 10,
+    "ga": 13,
+    "gd": -3,
+    "goalsForPerGame": 1.25,
+    "goalsAgainstPerGame": 1.63,
+    "cleanSheets": 0,
+    "failedToScore": 3,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 3,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 6,
+      "ga": 7,
+      "points": 4
+    },
+    "away": {
+      "played": 4,
+      "won": 0,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 4,
+      "ga": 6,
+      "points": 3
+    },
+    "homePointsPerGame": 1,
+    "awayPointsPerGame": 0.75,
+    "firstHalf": {
+      "gf": 2,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 8,
+      "ga": 8
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 0,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 5,
+      "drawingWon": 1,
+      "trailing": 2,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 560553,
+      "opponentId": 349,
+      "home": true,
+      "gf": 5,
+      "ga": 2
+    },
+    "biggestDefeat": {
+      "matchId": 560615,
+      "opponentId": 1044,
+      "home": true,
+      "gf": 0,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 67,
+    "played": 8,
+    "won": 3,
+    "drawn": 2,
+    "lost": 3,
+    "points": 11,
+    "pointsPerGame": 1.38,
+    "gf": 12,
+    "ga": 14,
+    "gd": -2,
+    "goalsForPerGame": 1.5,
+    "goalsAgainstPerGame": 1.75,
+    "cleanSheets": 2,
+    "failedToScore": 1,
+    "bothTeamsScored": 5,
+    "over2_5Goals": 5,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 6,
+      "ga": 6,
+      "points": 5
+    },
+    "away": {
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 6,
+      "ga": 8,
+      "points": 6
+    },
+    "homePointsPerGame": 1.25,
+    "awayPointsPerGame": 1.5,
+    "firstHalf": {
+      "gf": 4,
+      "ga": 7
+    },
+    "secondHalf": {
+      "gf": 8,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 2,
+      "leadingWon": 1,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 2,
+      "drawingWon": 2,
+      "trailing": 4,
+      "trailingDrew": 1,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 1,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 560558,
+      "opponentId": 73,
+      "home": false,
+      "gf": 2,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560579,
+      "opponentId": 341,
+      "home": false,
+      "gf": 1,
+      "ga": 4
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 351,
+    "played": 8,
+    "won": 1,
+    "drawn": 3,
+    "lost": 4,
+    "points": 6,
+    "pointsPerGame": 0.75,
+    "gf": 6,
+    "ga": 10,
+    "gd": -4,
+    "goalsForPerGame": 0.75,
+    "goalsAgainstPerGame": 1.25,
+    "cleanSheets": 1,
+    "failedToScore": 4,
+    "bothTeamsScored": 4,
+    "over2_5Goals": 3,
+    "home": {
+      "played": 4,
+      "won": 0,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 0,
+      "ga": 3,
+      "points": 1
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 6,
+      "ga": 7,
+      "points": 5
+    },
+    "homePointsPerGame": 0.25,
+    "awayPointsPerGame": 1.25,
+    "firstHalf": {
+      "gf": 3,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 3,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 0,
+      "leadingDrew": 1,
+      "leadingLost": 0,
+      "drawing": 6,
+      "drawingWon": 1,
+      "trailing": 1,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 2,
+    "biggestWin": {
+      "matchId": 560574,
+      "opponentId": 58,
+      "home": false,
+      "gf": 2,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560596,
+      "opponentId": 354,
+      "home": false,
+      "gf": 1,
+      "ga": 3
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 71,
+    "played": 8,
+    "won": 1,
+    "drawn": 2,
+    "lost": 5,
+    "points": 5,
+    "pointsPerGame": 0.63,
+    "gf": 6,
+    "ga": 14,
+    "gd": -8,
+    "goalsForPerGame": 0.75,
+    "goalsAgainstPerGame": 1.75,
+    "cleanSheets": 2,
+    "failedToScore": 4,
+    "bothTeamsScored": 3,
+    "over2_5Goals": 2,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 1,
+      "ga": 4,
+      "points": 4
+    },
+    "away": {
+      "played": 4,
+      "won": 0,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 5,
+      "ga": 10,
+      "points": 1
+    },
+    "homePointsPerGame": 1,
+    "awayPointsPerGame": 0.25,
+    "firstHalf": {
+      "gf": 3,
+      "ga": 5
+    },
+    "secondHalf": {
+      "gf": 3,
+      "ga": 9
+    },
+    "atHalfTime": {
+      "leading": 0,
+      "leadingWon": 0,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 6,
+      "drawingWon": 1,
+      "trailing": 2,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560554,
+      "opponentId": 63,
+      "home": true,
+      "gf": 1,
+      "ga": 0
+    },
+    "biggestDefeat": {
+      "matchId": 560590,
+      "opponentId": 65,
+      "home": false,
+      "gf": 3,
+      "ga": 5
+    }
+  },
+  {
+    "season": 2026,
+    "teamId": 73,
+    "played": 8,
+    "won": 2,
+    "drawn": 3,
+    "lost": 3,
+    "points": 9,
+    "pointsPerGame": 1.13,
+    "gf": 8,
+    "ga": 10,
+    "gd": -2,
+    "goalsForPerGame": 1,
+    "goalsAgainstPerGame": 1.25,
+    "cleanSheets": 3,
+    "failedToScore": 4,
+    "bothTeamsScored": 3,
+    "over2_5Goals": 3,
+    "home": {
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 5,
+      "ga": 6,
+      "points": 4
+    },
+    "away": {
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 3,
+      "ga": 4,
+      "points": 5
+    },
+    "homePointsPerGame": 1,
+    "awayPointsPerGame": 1.25,
+    "firstHalf": {
+      "gf": 1,
+      "ga": 3
+    },
+    "secondHalf": {
+      "gf": 7,
+      "ga": 7
+    },
+    "atHalfTime": {
+      "leading": 1,
+      "leadingWon": 1,
+      "leadingDrew": 0,
+      "leadingLost": 0,
+      "drawing": 5,
+      "drawingWon": 1,
+      "trailing": 2,
+      "trailingDrew": 0,
+      "trailingWon": 0
+    },
+    "pointsFromTrailingAtHalfTime": 0,
+    "pointsDroppedFromLeadingAtHalfTime": 0,
+    "biggestWin": {
+      "matchId": 560606,
+      "opponentId": 1076,
+      "home": true,
+      "gf": 3,
+      "ga": 1
+    },
+    "biggestDefeat": {
+      "matchId": 560547,
+      "opponentId": 402,
+      "home": false,
+      "gf": 0,
+      "ga": 3
+    }
+  }
+]

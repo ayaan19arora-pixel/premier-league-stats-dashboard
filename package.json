@@ -7,8 +7,13 @@
     "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
     "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "fetch": "node --env-file=.env scripts/fetch.js",
-    "clean": "node scripts/clean.js",
-    "validate": "node scripts/validate.js"
+    "clean": "node scripts/clean.js && node scripts/clean-players.js && node scripts/clean-fixtures.js",
+    "validate": "node scripts/validate.js",
+    "fetch:fpl": "node scripts/fetch-fpl.js",
+    "clean:players": "node scripts/clean-players.js",
+    "clean:fixtures": "node scripts/clean-fixtures.js",
+    "compute": "node scripts/compute.js",
+    "update": "npm run fetch && npm run fetch:fpl && npm run clean && npm run compute && npm run validate"
   },
   "keywords": [],
   "author": "",

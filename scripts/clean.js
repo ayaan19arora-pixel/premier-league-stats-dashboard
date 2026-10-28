@@ -218,7 +218,7 @@ async function main() {
   await writeClean("teams", cleanTeams(raw.teams));
   await writeClean("matches", cleanMatches(raw.matches));
   await writeClean("standings", cleanStandings(raw.standings));
-  await writeClean("top_scorers", cleanScorers(raw.scorers));
+  await writeClean("scorers_footballdata", cleanScorers(raw.scorers));
   await writeClean("squads", cleanSquads(raw.teams));
   await writeClean("coaches", cleanCoaches(raw.teams));
   await writeClean("referees", cleanReferees(raw.matches));
