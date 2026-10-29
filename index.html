@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" class="bg-neutral-950 text-neutral-100">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Premier League Stats</title>
+  <link rel="stylesheet" href="/dist/output.css">
+  <script src="/vendor/apexcharts/apexcharts.min.js"></script>
+</head>
+<body class="min-h-screen p-6">
+  <!-- Temporary setup check. Replaced once we design the Home page. -->
+  <h1 class="text-2xl font-semibold">Setup check</h1>
+  <p id="status" class="mt-2 text-neutral-400">Loading data…</p>
+  <div id="chart" class="mt-6 max-w-3xl"></div>
+
+  <script type="module">
+    const [teams, standings] = await Promise.all([
+      fetch('/data/clean/teams.json').then(r => r.json()),
+      fetch('/data/clean/standings.json').then(r => r.json()),
+    ]);
+    const names = Object.fromEntries(teams.map(t => [t.id, t.shortName]));
+    const table = standings
+      .filter(s => s.season === 2026 && s.type === 'total')
+      .sort((a, b) => a.position - b.position);
+
+    document.getElementById('status').textContent =
+      `Loaded ${teams.length} teams. ApexCharts ${ApexCharts ? 'ready' : 'missing'}.`;
+
+    new ApexCharts(document.getElementById('chart'), {
+      chart: { type: 'bar', height: 420, background: 'transparent', toolbar: { show: false } },
+      theme: { mode: 'dark' },
+      title: { text: '2026/27 points so far' },
+      plotOptions: { bar: { horizontal: true } },
+      series: [{ name: 'Points', data: table.map(s => s.points) }],
+      xaxis: { categories: table.map(s => names[s.teamId]) },
+    }).render();
+  </script>
+</body>
+</html>

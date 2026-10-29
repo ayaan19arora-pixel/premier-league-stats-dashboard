@@ -15,7 +15,8 @@ The user is practising building with AI: they describe what they want and Claude
 
 ## Commands
 
-- `npm run dev` watches and rebuilds the Tailwind CSS.
+- `npm run dev` watches the Tailwind CSS and starts the local server at http://localhost:3000.
+- `npm run serve` starts only the server (`scripts/serve.js`). It serves just the pages, `dist/`, `js/`, `assets/`, `data/clean/`, `data/computed/` and chart libraries under `/vendor/`. Never widen it to serve `.env`, `data/raw/` or `scripts/`.
 - `npm run build` makes the minified CSS.
 - `npm run update` re-fetches everything, cleans, computes and validates. Run it after each matchday. It takes a few minutes.
 - `npm run validate` checks all the data. It should always end with "All checks passed".
@@ -32,13 +33,18 @@ The user is practising building with AI: they describe what they want and Claude
 - Form lists are newest result first.
 - Not available (don't design for these): shots, possession, goal minutes, lineups, substitutions, injury news.
 
-## Tech (suggested, confirm with the user)
+## Decisions so far
 
-- Plain HTML, Tailwind CSS 4 (installed via the CLI) and vanilla JavaScript, no framework.
-- Chart.js for charts (position over time, form, etc.).
-- Browsers can't read local JSON files from a `file://` page, so the dashboard needs a small local web server. None is set up yet.
-- Suggested pages: Home (table, form, next fixtures), Teams, Players, Matches, Head-to-head, Scorers and stats. Build one page at a time and check each in the browser before moving on.
-- Free HTML-based Tailwind component libraries, if wanted for building blocks: HyperUI, Flowbite, Preline UI, DaisyUI.
+- Tech: plain HTML, Tailwind CSS 4 and vanilla JavaScript. No framework.
+- Charts: ApexCharts is the main library (`/vendor/apexcharts/apexcharts.min.js`). Chart.js is installed as a backup (`/vendor/chartjs/chart.umd.min.js`).
+- Pages: Home, Teams, Players, Matches, Head-to-head, Scorers and stats (streaks live here), Season comparison. Multi-page (one `.html` file per page at the top level) with CSS view transitions between pages.
+- Look: dark theme, premium feel. Main reference: a set of Dribbble-style football club dashboards (user's screenshots): a narrow black icon rail on the far left, big rounded corners (cards inside cards), lots of space, large confident headings with small muted labels, two accent colours (green and blue) used as data pairs, rounded chart bars and dark pill tooltips, and a full-bleed player photo "hero" page. Make it mostly dark rather than the light panels in the reference.
+- Liked ideas from other sites: FotMob's card format (but more premium); Sofascore's show/hide toggles and picking a specific matchday (round selector) and a team of the week. Avoid cluttered layouts (Opta Analyst) and spreadsheet looks (FBref).
+- Colours, fonts, density and Home page content are still to be decided.
+- Components: don't build from scratch. For each UI piece, suggest what to look for in DaisyUI, Flowbite or HyperUI; the user picks the exact component.
+- Data: one global season switcher (defaults to the current season). Show a "partial season" note for 2026/27. Teams, players and matches link through to their pages.
+- Responsive: designed for desktop, must still work on a phone.
+- Working style: ask only a few questions at a time and move in small steps.
 
 ## Known data limits
 

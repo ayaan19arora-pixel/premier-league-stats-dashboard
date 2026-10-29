@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "dev": "concurrently -n css,server -c cyan,green \"npm:dev:css\" \"npm:serve\"",
     "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "fetch": "node --env-file=.env scripts/fetch.js",
     "clean": "node scripts/clean.js && node scripts/clean-players.js && node scripts/clean-fixtures.js",
@@ -13,7 +13,9 @@
     "clean:players": "node scripts/clean-players.js",
     "clean:fixtures": "node scripts/clean-fixtures.js",
     "compute": "node scripts/compute.js",
-    "update": "npm run fetch && npm run fetch:fpl && npm run clean && npm run compute && npm run validate"
+    "update": "npm run fetch && npm run fetch:fpl && npm run clean && npm run compute && npm run validate",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "serve": "node scripts/serve.js"
   },
   "keywords": [],
   "author": "",
@@ -21,7 +23,12 @@
   "description": "",
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.3",
+    "concurrently": "^9.2.5",
     "tailwindcss": "^4.3.3"
   },
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "apexcharts": "^6.6.1",
+    "chart.js": "^4.6.1"
+  }
 }

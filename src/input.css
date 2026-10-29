@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* Smooth fade between pages (multi-page view transitions) */
+@view-transition {
+  navigation: auto;
+}
