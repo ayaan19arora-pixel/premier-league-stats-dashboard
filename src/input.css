@@ -1,6 +1,766 @@
 @import "tailwindcss";
 
+/* Design tokens. Decided in CLAUDE.md; preview in design/type-and-colour.html */
+@theme {
+  --color-edge: #000000;
+  --color-card: #16191E;
+  --color-inner: #1F2329;
+  --color-line: #2A2F37;
+  --color-ink: #EDEFF2;
+  --color-muted: #8D94A0;
+  --color-accent: #86B1EA;
+  --color-silver: #C9CED6;
+  --color-win: #30D158;
+  --color-loss: #FF453A;
+  --color-draw: #8E8E93;
+  --color-on-color: #0F1216;
+
+  --font-display: "Big Shoulders Display", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+@layer base {
+  html { background: var(--color-edge); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+}
+
 /* Smooth fade between pages (multi-page view transitions) */
 @view-transition {
   navigation: auto;
+}
+
+/* The sidebar stays put while page content cross-fades */
+#sidebar { view-transition-name: sidebar; }
+
+/* ---------- Sidebar ---------- */
+/* Widths for the two states. JS animates between them with a spring. */
+:root { --sidebar-collapsed: 92px; --sidebar-expanded: 268px; }
+
+#sidebar { width: var(--sidebar-collapsed); }
+html[data-sidebar="expanded"] #sidebar { width: var(--sidebar-expanded); }
+
+#sidebar .nav-label { opacity: 0; max-width: 0; margin-left: 0; }
+html[data-sidebar="expanded"] #sidebar .nav-label { opacity: 1; max-width: 160px; margin-left: 12px; }
+
+/* Dividers: a short centred line when collapsed, full width when open */
+#sidebar .nav-divider { width: 24px; margin-inline: auto; transition: width 300ms ease; }
+html[data-sidebar="expanded"] #sidebar .nav-divider { width: calc(100% - 24px); }
+
+/* Instant press feedback (apple-design: respond on pointer-down) */
+#sidebar .nav-item:active,
+#sidebar .sidebar-toggle:active { transform: scale(0.97); }
+
+#sidebar .nav-item[aria-current="page"] {
+  background: var(--color-inner);
+  color: var(--color-accent);
+}
+
+#sidebar .sidebar-toggle svg { transition: transform 300ms ease; }
+html[data-sidebar="expanded"] #sidebar .sidebar-toggle svg { transform: scaleX(-1); }
+
+/* ---------- Season switcher (segmented control) ---------- */
+.season-thumb {
+  background: #2C323B;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.season-option { color: var(--color-muted); font-weight: 500; }
+.season-option:hover { color: var(--color-ink); }
+.season-option[aria-checked="true"] { color: var(--color-ink); font-weight: 600; }
+.season-option:active { transform: scale(0.97); }
+.season-option:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+/* ---------- Sub-page tabs (21st.dev Animated Tabs: educalvolpz + kuratlielia) ---------- */
+/* Underline tabs: muted labels, the chosen one in ink with a slate-blue line that slides under it */
+.tabs-shell { position: relative; border-bottom: 1px solid var(--color-line); }
+.tabs-viewport { overflow-x: auto; scrollbar-width: none; }
+.tabs-viewport::-webkit-scrollbar { display: none; }
+/* Faded edges only on the side that has more tabs hidden (works on any background) */
+.tabs-shell[data-left="true"] .tabs-viewport { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 56px); mask-image: linear-gradient(to right, transparent 0, #000 56px); }
+.tabs-shell[data-right="true"] .tabs-viewport { -webkit-mask-image: linear-gradient(to left, transparent 0, #000 56px); mask-image: linear-gradient(to left, transparent 0, #000 56px); }
+.tabs-shell[data-left="true"][data-right="true"] .tabs-viewport { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 56px, #000 calc(100% - 56px), transparent 100%); }
+
+.tabs-list { position: relative; display: flex; width: max-content; gap: 4px; }
+.tabs-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding-inline: 14px;
+  border-radius: 12px 12px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 200ms ease, background-color 200ms ease;
+}
+.tabs-tab:hover { color: var(--color-ink); background: rgb(255 255 255 / 0.03); }
+.tabs-tab[aria-selected="true"] { color: var(--color-ink); }
+.tabs-tab:active { transform: scale(0.97); }
+.tabs-tab:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+.tabs-tab[aria-selected="true"] svg { color: var(--color-accent); }
+
+.tabs-indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-accent);
+  box-shadow: 0 0 10px rgb(134 177 234 / 0.45);
+  pointer-events: none;
+}
+
+/* Arrows appear only when the tabs don't fit */
+.tabs-scroll {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  display: none;
+  height: 44px;
+  width: 32px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: var(--color-muted);
+  transition: color 200ms ease, opacity 200ms ease;
+}
+.tabs-scroll-left { left: 0; }
+.tabs-scroll-right { right: 0; }
+.tabs-shell[data-overflow="true"] .tabs-scroll { display: flex; }
+.tabs-scroll:hover { color: var(--color-accent); }
+.tabs-scroll:active { transform: scale(0.92); }
+.tabs-shell[data-left="false"] .tabs-scroll-left,
+.tabs-shell[data-right="false"] .tabs-scroll-right { opacity: 0; pointer-events: none; }
+
+.tabs-panels { position: relative; padding-top: 20px; }
+.tabs-panel:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; border-radius: 12px; }
+
+/* ---------- Toggle (21st.dev Switch, halaska-studio) ---------- */
+/* Off: border-grey track, muted knob. On: slate-blue track, light knob. */
+.toggle { display: inline-flex; align-items: flex-start; gap: 12px; cursor: pointer; }
+.toggle-track {
+  position: relative;
+  flex-shrink: 0;
+  width: 44px;
+  height: 24px;
+  margin-top: 1px;
+  border-radius: 12px;
+  background: var(--color-line);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.04);
+  transition: background-color 200ms ease;
+}
+.toggle-track[aria-checked="true"] { background: var(--color-accent); }
+.toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--color-muted);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.35);
+  transition: background-color 250ms ease;
+}
+.toggle-track[aria-checked="true"] .toggle-knob { background: var(--color-ink); }
+.toggle-track:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.toggle-text { display: grid; gap: 2px; }
+.toggle-label { font-size: 14px; font-weight: 600; line-height: 26px; color: var(--color-ink); }
+.toggle-description { font-size: 13px; line-height: 1.45; color: var(--color-muted); }
+.toggle:hover .toggle-track[aria-checked="false"] { background: #343A44; }
+.toggle.is-disabled { cursor: not-allowed; opacity: 0.45; }
+
+/* ---------- Profile header (21st.dev Portfolio Hero, waleedkibhen, reworked) ---------- */
+/* Editorial layout: name and numbers on the left; the photo stands on the card's bottom edge on the right
+   (the photos are cut flat at the bottom, so the card edge hides the cut instead of a fade);
+   the club crest sits behind as a giant faint watermark, partly cropped by the card. */
+.card.profile {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 24px 0;
+}
+.profile-watermark {
+  position: absolute;
+  z-index: -1;
+  right: -14%;
+  top: 50%;
+  width: 78%;
+  max-width: 620px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  transform: translateY(-50%) rotate(-10deg);
+  opacity: 0.06;
+  filter: grayscale(1) brightness(1.6);
+  pointer-events: none;
+}
+.profile-meta { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 26px; }
+.profile-name {
+  position: relative;
+  z-index: 2;
+  margin-top: 20px;
+  display: grid;
+  justify-items: start;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: min(20cqi, 180px);
+  line-height: 0.82;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  user-select: none;
+}
+.profile-line { display: block; white-space: nowrap; }
+/* With two lines, the first (first name / "Man") is smaller and quieter, the second carries the weight */
+.profile-name.has-two .profile-line:first-child { font-size: 0.42em; font-weight: 600; color: var(--color-muted); letter-spacing: 0.01em; margin-bottom: 0.08em; }
+.profile-letter { display: inline-block; }
+
+.profile-stats {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-line);
+}
+.profile-stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
+.profile-stat dt { font-size: 12px; color: var(--color-muted); }
+.profile-stat dd { font-family: var(--font-display); font-size: 40px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+
+/* Photo: no fade. Its flat bottom sits exactly on the card's bottom edge. */
+.profile-figure {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  width: min(86cqi, 340px);
+  aspect-ratio: 1;
+  margin-top: 16px;
+}
+.profile-figure::before {
+  content: "";
+  position: absolute;
+  inset: 18% 4% -10%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(134 177 234 / 0.2), transparent);
+}
+.profile-figure img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
+/* No photo: big initials in the avatar style */
+.profile-figure.is-initials { aspect-ratio: 1; }
+.profile-figure.is-initials::after {
+  content: attr(data-initials);
+  position: absolute;
+  inset: 16% 16% 10%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #4A515C, #2C323B);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: min(18cqi, 110px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08);
+}
+/* Team: the crest floats (never cropped), so it keeps some space under it */
+.profile-figure-crest { aspect-ratio: auto; display: grid; place-items: center; padding: 8px 0 28px; }
+.profile-figure-crest img { width: min(46cqi, 220px); height: auto; filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.55)); }
+.profile-figure-crest::before { inset: 0 10%; }
+
+/* Wide cards: text column on the left, photo on the right standing on the bottom edge */
+@media (min-width: 768px) { .card.profile { min-height: 460px; padding: 32px 32px 0; } }
+@container (min-width: 640px) {
+  .profile-name { margin-top: auto; padding-top: 28px; font-size: min(13cqi, 190px); max-width: 58cqi; }
+  .profile-stats {
+    display: flex;
+    gap: 0;
+    max-width: 58cqi;
+    margin-top: 28px;
+    margin-bottom: 32px;
+  }
+  .profile-stat { flex: 1; padding-inline: 20px; border-left: 1px solid var(--color-line); }
+  .profile-stat:first-child { padding-left: 0; border-left: 0; }
+  .profile-stat dd { font-size: min(5cqi, 60px); }
+  .profile-figure {
+    position: absolute;
+    right: 3%;
+    bottom: 0;
+    margin: 0;
+    width: min(44cqi, 430px); /* stays shorter than the card so the head is never cropped */
+  }
+  .profile-figure-crest { top: 0; padding: 0; width: min(40cqi, 440px); }
+  .profile-figure-crest img { width: min(24cqi, 260px); }
+  .profile-watermark { right: -8%; width: 56%; }
+}
+
+/* ---------- Match / fixture list (21st.dev Timeline, kuratlielia + Animated List, rmahammad) ---------- */
+.matchlist { --matchlist-bg: var(--color-inner); container-type: inline-size; }
+/* The scroll box never gets taller than the window allows (leaves room for the card's title and tabs) */
+.matchlist-scroller[data-scrolls] { max-height: clamp(260px, calc(100dvh - 300px), var(--matchlist-height)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+.matchlist-scroller[data-more] { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); }
+.matchlist-day + .matchlist-day { margin-top: 8px; }
+/* Day headings stay pinned while their matches scroll */
+.matchlist-heading {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px 8px 34px; /* right padding lines the count up with the arrows below */
+  border-radius: 12px;
+  /* Translucent with a blur, so the pinned heading blends with the card (and its mouse glow) */
+  background: color-mix(in oklab, var(--matchlist-bg) 72%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+/* The line carries on through each day heading, so a season reads as one line */
+.matchlist-day:not(:first-child) .matchlist-heading::before { content: ""; position: absolute; left: 9.5px; top: -8px; bottom: 0; width: 1px; background: #343A44; }
+.matchlist-count { font-size: 12px; font-weight: 500; color: var(--color-muted); }
+
+.matchlist-item { position: relative; padding-left: 34px; }
+/* Marker on the line: a dot for played games, a slate-blue ring for upcoming ones, W/D/L for one team's view */
+.matchlist-marker { position: absolute; z-index: 1; left: 5px; top: 21px; width: 10px; height: 10px; border-radius: 50%; }
+.matchlist-marker.is-played { background: #4A515C; }
+.matchlist-marker.is-upcoming { box-shadow: inset 0 0 0 2px var(--color-accent); }
+.matchlist-marker.is-result {
+  left: 0; top: 16px; width: 20px; height: 20px; border-radius: 6px;
+  display: grid; place-items: center;
+  font-size: 11px; font-weight: 700; color: var(--color-on-color);
+}
+.matchlist-marker[data-result="W"] { background: var(--color-win); }
+.matchlist-marker[data-result="D"] { background: var(--color-draw); }
+.matchlist-marker[data-result="L"] { background: var(--color-loss); }
+/* The line joining this marker to the next one; it draws downward when revealed */
+.matchlist-segment { position: absolute; left: 9.5px; top: 36px; bottom: -16px; width: 1px; background: #343A44; transform-origin: top; }
+.matchlist-item.is-pending .matchlist-marker { opacity: 0; }
+.matchlist-item.is-pending .matchlist-segment { transform: scaleY(0); }
+
+.matchlist-trigger {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr) 40px 16px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 10px;
+  border-radius: 14px;
+  text-align: left;
+  transition: background-color 200ms ease;
+}
+.matchlist-trigger:hover { background: rgb(255 255 255 / 0.03); }
+.matchlist-trigger:active { transform: scale(0.99); }
+.matchlist-trigger:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+.matchlist-side { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.matchlist-side.is-home { justify-content: flex-end; text-align: right; }
+.matchlist-team { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; font-weight: 500; color: var(--color-ink); }
+.matchlist-team.is-focus { font-weight: 700; }
+.matchlist-tla { display: none; }
+.matchlist-score { justify-self: center; font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.matchlist-dash { margin-inline: 4px; color: var(--color-muted); }
+.matchlist-kickoff { justify-self: center; padding: 4px 8px; border-radius: 8px; background: var(--color-card); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.matchlist-status { font-size: 12px; color: var(--color-muted); text-align: right; white-space: nowrap; }
+.matchlist-chevron { color: var(--color-muted); transition: transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.matchlist-trigger[aria-expanded="true"] .matchlist-chevron { transform: rotate(180deg); }
+
+.matchlist-detail-inner { padding: 4px 10px 14px; }
+.matchlist-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 20px; padding: 12px 14px; border-radius: 14px; background: var(--color-card); }
+.matchlist-facts dt { font-size: 12px; color: var(--color-muted); }
+.matchlist-facts dd { margin-top: 2px; font-size: 13px; font-weight: 500; }
+
+/* Narrow boxes: three-letter codes instead of names, and no status column */
+@container (max-width: 460px) {
+  .matchlist-item { padding-left: 28px; }
+  .matchlist-heading { padding-left: 28px; padding-right: 6px; }
+  .matchlist-trigger { grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr) 16px; gap: 6px; padding: 0 4px; }
+  .matchlist-status { display: none; }
+  .matchlist-name { display: none; }
+  .matchlist-tla { display: inline; font-weight: 600; }
+  .matchlist-side { gap: 6px; }
+}
+
+/* Very narrow boxes (side cards, phones): smaller crests and score, no arrow or match count */
+@container (max-width: 320px) {
+  .matchlist-item { padding-left: 24px; }
+  .matchlist-heading { padding-left: 24px; padding-right: 4px; }
+  .matchlist-marker.is-played, .matchlist-marker.is-upcoming { left: 3px; }
+  .matchlist-marker.is-result { width: 18px; height: 18px; top: 17px; font-size: 10px; }
+  .matchlist-segment, .matchlist-day:not(:first-child) .matchlist-heading::before { left: 8.5px; }
+  .matchlist-trigger { grid-template-columns: minmax(0, 1fr) 46px minmax(0, 1fr); gap: 4px; padding: 0 2px; }
+  .matchlist-chevron, .matchlist-count { display: none; }
+  .matchlist-side { gap: 4px; }
+  .matchlist-side img { width: 20px !important; height: 20px !important; }
+  .matchlist-team { overflow: visible; font-size: 13px; }
+  .matchlist-score { font-size: 20px; }
+  .matchlist-dash { margin-inline: 2px; }
+}
+
+/* ---------- Progress (21st.dev Progress, edwinvakayil + segmented Progress Bar, jatin-yadav05) ---------- */
+.progress { --tone: var(--color-accent); display: grid; gap: 10px; }
+.progress[data-tone="silver"] { --tone: var(--color-silver); }
+.progress[data-tone="win"] { --tone: var(--color-win); }
+.progress[data-tone="loss"] { --tone: var(--color-loss); }
+.progress[data-tone="draw"] { --tone: var(--color-draw); }
+.progress[data-tone="muted"] { --tone: var(--color-muted); }
+.progress-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.progress-label { font-size: 13px; font-weight: 600; color: var(--color-ink); }
+.progress-helper { margin-top: 2px; font-size: 12px; line-height: 1.45; color: var(--color-muted); }
+.progress-value { flex-shrink: 0; font-size: 13px; font-weight: 600; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+
+/* Bar */
+.progress-track { position: relative; overflow: hidden; border-radius: 999px; background: rgb(255 255 255 / 0.07); }
+.progress-track.is-sm { height: 6px; }
+.progress-track.is-md { height: 10px; }
+.progress-track.is-lg { height: 16px; }
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--tone);
+  transform-origin: left;
+  box-shadow: 0 0 12px color-mix(in oklab, var(--tone) 45%, transparent);
+  will-change: transform;
+  transition: background-color 300ms ease;
+}
+
+/* Ring: fill and track are two arcs with a small gap between them */
+.progress-ring-wrap { justify-items: center; gap: 8px; }
+.progress-ring { position: relative; display: grid; place-items: center; }
+.progress-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.progress-ring circle { fill: none; stroke-width: 9; stroke-linecap: round; }
+.progress-ring-track { stroke: color-mix(in oklab, var(--tone) 16%, transparent); }
+.progress-ring-fill { stroke: var(--tone); filter: drop-shadow(0 0 4px color-mix(in oklab, var(--tone) 45%, transparent)); }
+.progress-ring-value { position: relative; font-family: var(--font-display); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+
+/* Segments */
+.progress-segments { display: flex; gap: 4px; padding-block: 3px; }
+.progress-segment {
+  flex: 1;
+  height: 12px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.07);
+  transform-origin: center;
+  transition: background-color 450ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 450ms ease, transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.progress-inline { display: flex; align-items: center; gap: 12px; }
+.progress-inline .progress-segments { flex: 1; }
+.progress-inline .progress-value { min-width: 1ch; color: var(--color-ink); }
+.progress-segment.is-on { background: var(--tone); box-shadow: 0 0 10px color-mix(in oklab, var(--tone) 35%, transparent); }
+
+/* ---------- Pagination (21st.dev Pagination, ddoemonn + info line from anubra266) ---------- */
+/* Same family as the season switcher: a raised grey thumb slides to the current page */
+.pager { display: inline-flex; align-items: center; gap: 4px; }
+.pager[hidden] { display: none; }
+.pager-arrow {
+  display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0;
+  border-radius: 10px; color: var(--color-muted); transition: color 150ms ease, background-color 150ms ease;
+}
+.pager-arrow:hover { color: var(--color-ink); background: rgb(255 255 255 / 0.05); }
+.pager-arrow[aria-disabled="true"] { color: rgb(255 255 255 / 0.18); background: none; cursor: default; }
+.pager-track { position: relative; }
+.pager-thumb {
+  position: absolute; inset-block: 0; left: 0; border-radius: 10px;
+  background: #2C323B;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.pager-list { position: relative; display: flex; }
+.pager-page {
+  display: grid; place-items: center; width: 100%; height: 34px; border-radius: 10px;
+  font-size: 13px; font-weight: 500; color: var(--color-muted); font-variant-numeric: tabular-nums;
+  transition: color 150ms ease, background-color 150ms ease;
+}
+.pager-page:hover { color: var(--color-ink); background: rgb(255 255 255 / 0.04); }
+.pager-page[aria-current="page"] { color: var(--color-ink); font-weight: 700; background: none; }
+.pager-page span { display: inline-block; }
+.pager-page:active, .pager-arrow:active { transform: scale(0.95); }
+.pager-page:focus-visible, .pager-arrow:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+.pager-gap { display: grid; place-items: center; height: 34px; font-size: 13px; color: var(--color-muted); }
+
+.pager-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--color-line); }
+.pager-info { font-size: 13px; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.pager-info strong { font-weight: 600; color: var(--color-ink); }
+
+/* ---------- Tooltip ---------- */
+.tooltip {
+  --tip-bg: #2C323B;
+  position: fixed;
+  z-index: 60;
+  max-width: 280px;
+  pointer-events: none;
+  border-radius: 12px;
+  background: var(--tip-bg);
+  color: var(--color-ink);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 7px 11px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.45), 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+.tooltip[hidden] { display: none; }
+.tooltip-body { display: flex; align-items: center; gap: 8px; }
+.tooltip kbd {
+  font: 600 11px var(--font-sans);
+  color: var(--color-muted);
+  background: rgb(255 255 255 / 0.08);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+.tooltip.is-rich { padding: 12px 14px; }
+.tooltip.is-rich .tooltip-body { display: block; }
+.tooltip-title { font-weight: 600; }
+.tooltip-desc { margin-top: 4px; color: var(--color-muted); font-weight: 400; }
+
+.tooltip-arrow {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--tip-bg);
+  border-radius: 2px;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.tooltip-arrow[hidden] { display: none; }
+.tooltip[data-side="top"] .tooltip-arrow { top: 100% !important; }
+.tooltip[data-side="bottom"] .tooltip-arrow { top: 0 !important; }
+.tooltip[data-side="left"] .tooltip-arrow { left: 100% !important; }
+.tooltip[data-side="right"] .tooltip-arrow { left: 0 !important; }
+
+/* ---------- Cards ---------- */
+/* Everyday card with a mouse-following spotlight (21st.dev "Spotlight Card") */
+@layer components {
+  .card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--color-inner);
+    border: 1px solid rgb(255 255 255 / 0.04);
+    padding: 24px;
+  }
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 500ms ease-in-out;
+  background: radial-gradient(circle at var(--spot-x, 50%) var(--spot-y, 50%), rgb(134 177 234 / 0.11), transparent 80%);
+}
+.card:hover::before,
+.card:focus-within::before { opacity: 1; }
+
+/* Special card with a rotating silver beam on the border (21st.dev "Shine Border Stats Card") */
+.card-shine {
+  --shine: #C9CED6;
+  --shine-width: 2px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: var(--shine-width);
+  background: var(--color-line);
+}
+.card-shine::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: -1;
+  width: 300%;
+  aspect-ratio: 1;
+  background: conic-gradient(from 90deg, transparent 0%, transparent 60%, var(--shine) 100%);
+  transform: translate(-50%, -50%);
+  animation: shine-beam 3s linear infinite;
+}
+.card-shine-body {
+  position: relative;
+  height: 100%;
+  border-radius: calc(24px - var(--shine-width));
+  background: var(--color-inner);
+  padding: 24px;
+}
+@keyframes shine-beam {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Metallic silver for big highlight numbers (decided palette) */
+.text-metal {
+  background: linear-gradient(180deg, #F2F4F7 15%, #A7AFBB 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Bento layout (21st.dev "bento grid 01") ---------- */
+@layer components {
+  .bento {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: minmax(200px, auto);
+    gap: 16px;
+  }
+  @media (width >= 48rem) {
+    .bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  }
+}
+/* Cells start hidden only when JS is running (html.js), so nothing is lost if scripts fail */
+html.js .bento > * { opacity: 0; }
+.bento > a, .bento > button { transition: transform 200ms ease; }
+.bento > a:hover, .bento > button:hover { transform: scale(0.98); }
+.bento > a:active, .bento > button:active { transform: scale(0.97); }
+.card-shine > .card-shine-body { height: 100%; }
+
+/* ---------- Data table ---------- */
+.dt-sort { color: var(--color-muted); }
+.dt-sort:hover, .dt-sort.is-active { color: var(--color-ink); }
+.dt-sort:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+.dt-arrow { opacity: 0; transform: scale(0.72); }
+.dt-hover { background: rgb(255 255 255 / 0.045); }
+.dt-cell { color: var(--color-muted); transition: color 80ms; }
+.dt-cell.dt-first, .dt-row.is-active .dt-cell, .dt-row .dt-strong { color: var(--color-ink); }
+.dt-cell.is-sorted { color: var(--color-ink); font-weight: 600; }
+.dt-row { cursor: pointer; outline: none; }
+.dt-row.is-selected { background: rgb(134 177 234 / 0.10); border-radius: 12px; }
+.dt-row.is-selected .dt-cell.dt-first { color: var(--color-accent); }
+.dt-row:focus-visible { box-shadow: inset 0 0 0 2px var(--color-accent); border-radius: 12px; }
+
+/* ---------- Badges ---------- */
+/* Tinted everyday pills (21st.dev Status + Pill): soft background, faint border, coloured text */
+.badge-tone-muted  { --tone: var(--color-muted); }
+.badge-tone-accent { --tone: var(--color-accent); }
+.badge-tone-silver { --tone: var(--color-silver); }
+.badge-tone-win    { --tone: var(--color-win); }
+.badge-tone-loss   { --tone: var(--color-loss); }
+.badge-tone-draw   { --tone: var(--color-draw); }
+.badge {
+  color: var(--tone);
+  background: color-mix(in oklab, var(--tone) 12%, transparent);
+  border-color: color-mix(in oklab, var(--tone) 22%, transparent);
+}
+.badge.badge-tone-muted { color: var(--color-muted); background: rgb(255 255 255 / 0.06); border-color: rgb(255 255 255 / 0.06); }
+.badge-status { border-right: 1px solid color-mix(in oklab, var(--tone) 30%, transparent); color: var(--color-ink); }
+.badge-dot > span { background: var(--tone); }
+.badge-ping { animation: badge-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite; opacity: 0.75; }
+@keyframes badge-ping { 75%, 100% { transform: scale(2.2); opacity: 0; } }
+
+/* Solid W / D / L squares */
+.badge-solid-win  { background: var(--color-win);  color: var(--color-on-color); }
+.badge-solid-draw { background: var(--color-draw); color: var(--color-on-color); }
+.badge-solid-loss { background: var(--color-loss); color: var(--color-on-color); }
+.badge-solid-muted { background: rgb(255 255 255 / 0.08); color: var(--color-muted); }
+
+/* Special glowing pill (21st.dev Tier Badge): the glow rises in once */
+.badge-tier-curve { transform: translateX(-50%); animation: tier-rise 850ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.badge-tier-hl { transform: translateX(-50%); animation: tier-rise-soft 900ms 100ms ease-out both; }
+@keyframes tier-rise { from { transform: translate(-50%, 24px) scaleY(0.3); opacity: 0; } to { transform: translate(-50%, 0) scaleY(1); opacity: 1; } }
+@keyframes tier-rise-soft { from { transform: translate(-50%, 16px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 0.95; } }
+
+/* ---------- Avatars ---------- */
+/* Soft "faded" background behind cut-out player photos and initials */
+.avatar { background: color-mix(in oklab, var(--color-accent) 12%, var(--color-inner)); color: var(--color-accent); }
+/* In groups, a ring the colour of the card separates overlapping faces */
+.avatar-ring { box-shadow: 0 0 0 2px var(--color-inner); }
+/* No photo: Apple Contacts style in our palette. Two light initials on a slate-grey gradient
+   (lighter at the top, like light catching it), with a faint top edge highlight. */
+.avatar.avatar-initials {
+  background: linear-gradient(180deg, #46505F 0%, #2A2F37 100%);
+  color: var(--color-ink);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08);
+}
+.avatar.avatar-initials.avatar-ring { box-shadow: 0 0 0 2px var(--color-inner), inset 0 1px 0 rgb(255 255 255 / 0.08); }
+
+/* ---------- Search (⌘K) ---------- */
+@property --beam-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.search-backdrop { background: rgb(0 0 0 / 0.55); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); opacity: 0; }
+.search-bar { background: var(--color-line); padding: 1.5px; box-shadow: 0 24px 60px rgb(0 0 0 / 0.45); }
+.search-bar::after {
+  /* the bar's own surface, inset by the beam's width */
+  content: ""; position: absolute; inset: 1.5px; border-radius: inherit; background: rgb(31 35 41 / 0.96);
+}
+.search-inner { z-index: 1; }
+/* Border beam: slate blue head with a silver tail, running round the edge */
+.search-beam {
+  position: absolute; inset: 0; border-radius: inherit;
+  background: conic-gradient(from var(--beam-angle), transparent 0deg, transparent 230deg, rgb(201 206 214 / 0.55) 300deg, #86B1EA 350deg, transparent 360deg);
+}
+.search-bar.is-drawing .search-beam { animation: beam-lap 0.8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.search-bar.is-looping .search-beam { animation: beam-loop 4s linear infinite; }
+@keyframes beam-lap { from { --beam-angle: -90deg; opacity: 0.4; } to { --beam-angle: 270deg; opacity: 1; } }
+@keyframes beam-loop { from { --beam-angle: 270deg; } to { --beam-angle: 630deg; } }
+.search-results {
+  background: rgb(22 25 30 / 0.92);
+  backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+.search-option[aria-selected="true"] { background: rgb(134 177 234 / 0.12); }
+.search-option[aria-selected="true"] .search-enter { color: var(--color-accent); }
+.search-option:not([aria-selected="true"]) .search-enter { visibility: hidden; }
+.search-kbd, .search-enter { background: rgb(255 255 255 / 0.06); }
+.search-kbd { cursor: pointer; }
+html.search-open body > .flex > aside, html.search-open body > .flex > main { transform-origin: 50% 30%; }
+
+/* ---------- Combobox ---------- */
+.combo-trigger { background: var(--color-card); border: 1.5px solid transparent; transition: border-color 200ms; }
+.combo-trigger:hover { border-color: var(--color-line); }
+.combo-trigger.is-open, .combo-trigger:focus-visible { border-color: var(--color-accent); outline: none; }
+.combo-chevron { transition: transform 250ms cubic-bezier(0.2, 0, 0, 1); }
+.combo-trigger.is-open .combo-chevron { transform: rotate(180deg); }
+.combo-trigger:active { transform: scale(0.99); }
+.combo-pop {
+  background: rgb(31 35 41 / 0.95);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+.combo-pop[hidden] { display: none; }
+.combo-option { color: var(--color-ink); }
+.combo-option.is-active { background: rgb(134 177 234 / 0.12); }
+.combo-option[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; }
+
+/* ---------- KPI cards ---------- */
+.kpi-tip { background: #2C323B; box-shadow: 0 8px 24px rgb(0 0 0 / 0.45), 0 0 0 1px rgb(255 255 255 / 0.06); }
+.kpi-spark:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; border-radius: 8px; }
+
+/* ---------- Loading placeholders ---------- */
+.skeleton-bar { background: rgb(255 255 255 / 0.08); }
+
+/* ---------- Empty state (scrolling placeholder rows) ---------- */
+.empty-marquee {
+  /* Fade out at the top and bottom, and very slightly at the sides */
+  mask-image:
+    linear-gradient(to bottom, transparent, #000 40%, #000 60%, transparent),
+    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  mask-composite: intersect;
+}
+.empty-row { margin-bottom: 8px; }
+.empty-track {
+  /* Each row takes about 2s to pass, like the original. Two copies loop seamlessly. */
+  animation: empty-scroll calc(var(--rows) * 2s) linear infinite;
+}
+@keyframes empty-scroll {
+  to { transform: translateY(-50%); }
+}
+.empty-btn:active { transform: scale(0.97); }
+
+/* Phone: the open sidebar floats over the page, so dim the page behind it */
+@media (max-width: 767px) {
+  main { transition: opacity 250ms ease; }
+  html[data-sidebar="expanded"] main { opacity: 0.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  #sidebar .sidebar-toggle svg { transition: none; }
+  .empty-track { animation: none; }
+  .card-shine::before { animation: none; }
+  .badge-ping { animation: none; opacity: 0; }
+  .search-bar.is-drawing .search-beam, .search-bar.is-looping .search-beam { animation: none; --beam-angle: 300deg; }
+  .badge-tier-curve, .badge-tier-hl { animation: none; }
+  html.js .bento > * { opacity: 1; }
 }

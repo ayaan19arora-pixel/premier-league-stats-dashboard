@@ -17,6 +17,8 @@ const folders = {
   '/data/computed/': 'data/computed',
   '/vendor/apexcharts/': 'node_modules/apexcharts/dist',
   '/vendor/chartjs/': 'node_modules/chart.js/dist',
+  '/vendor/motion/': 'node_modules/motion/dist',
+  '/vendor/lucide/': 'node_modules/lucide/dist/umd',
 };
 
 const types = {

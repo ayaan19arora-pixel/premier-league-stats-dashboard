@@ -29,6 +29,8 @@
   "type": "module",
   "dependencies": {
     "apexcharts": "^6.6.1",
-    "chart.js": "^4.6.1"
+    "chart.js": "^4.6.1",
+    "lucide": "^1.64.0",
+    "motion": "^14.7.1"
   }
 }

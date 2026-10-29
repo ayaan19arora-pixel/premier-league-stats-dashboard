@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colour and type options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap">
+<style>
+  :root { --edge:#000; --card:#1C1C1E; --inner:#2C2C2E; --text:#F5F5F7; --muted:#8E8E93; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--edge); color:var(--text); font:16px/1.5 system-ui, sans-serif; padding:48px 24px 96px; }
+  main { max-width:1200px; margin:0 auto; display:grid; gap:56px; }
+  h1 { font-size:28px; font-weight:600; letter-spacing:-0.01em; }
+  h2 { font-size:20px; font-weight:600; margin-bottom:4px; }
+  .note { color:var(--muted); font-size:14px; max-width:70ch; }
+  .grid { display:grid; gap:16px; margin-top:20px; }
+  .swatches { grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); }
+  .pairs { grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); }
+  .fonts { grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); }
+  .card { background:var(--card); border-radius:24px; padding:20px; }
+  .chip { height:72px; border-radius:16px; margin-bottom:12px; }
+  .name { font-size:14px; font-weight:500; }
+  .hex { font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .group { color:var(--muted); font-size:13px; margin:28px 0 -8px; }
+  .inner { background:var(--inner); border-radius:16px; padding:16px; }
+  .bars { display:flex; align-items:flex-end; gap:6px; height:64px; margin-top:12px; }
+  .bars span { flex:1; border-radius:6px 6px 3px 3px; }
+  .row { display:grid; grid-template-columns:20px 1fr 36px 36px; gap:8px; padding:8px 0; font-variant-numeric:tabular-nums; }
+  .row + .row { border-top:1px solid #3A3A3C; }
+  .num { text-align:right; }
+  .tag { font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Colour and type options</h1>
+    <p class="note">Every sample uses the decided base: black edges, dark grey cards and rounded corners. Accent colours are for the Home page. Team pages will take their colours from each club.</p>
+  </header>
+
+  <section id="proposal" style="font-family:'Manrope',sans-serif">
+    <h2>Proposed palette, with font D</h2>
+    <p class="note">One main accent (slate blue) for everything you can click. Matte silver is saved for rare highlights, like the leader or a record. Green means a win, red a loss. All colours are brighter dark-mode versions so they stand out. The greys carry a faint slate tint so the cards match the accent.</p>
+    <div class="grid swatches" style="margin-top:20px">
+      <div class="card"><div class="chip" style="background:#000;outline:1px solid #2A2F37"></div><div class="name">Edge</div><div class="hex">#000000</div><div class="tag">Page background</div></div>
+      <div class="card"><div class="chip" style="background:#16191E;outline:1px solid #2A2F37"></div><div class="name">Card</div><div class="hex">#16191E</div><div class="tag">Main cards</div></div>
+      <div class="card"><div class="chip" style="background:#1F2329"></div><div class="name">Inner</div><div class="hex">#1F2329</div><div class="tag">Cards inside cards</div></div>
+      <div class="card"><div class="chip" style="background:#86B1EA"></div><div class="name">Slate blue</div><div class="hex">#86B1EA</div><div class="tag">Main accent</div></div>
+      <div class="card"><div class="chip" style="background:linear-gradient(180deg,#F2F4F7,#A7AFBB)"></div><div class="name">Matte silver</div><div class="hex">#C9CED6</div><div class="tag">Rare highlight</div></div>
+      <div class="card"><div class="chip" style="background:#30D158"></div><div class="name">Green</div><div class="hex">#30D158</div><div class="tag">Win</div></div>
+      <div class="card"><div class="chip" style="background:#FF453A"></div><div class="name">Red</div><div class="hex">#FF453A</div><div class="tag">Loss</div></div>
+      <div class="card"><div class="chip" style="background:#8E8E93"></div><div class="name">Grey</div><div class="hex">#8E8E93</div><div class="tag">Draw</div></div>
+      <div class="card"><div class="chip" style="background:#EDEFF2"></div><div class="name">Text</div><div class="hex">#EDEFF2</div><div class="tag">Muted text #8D94A0</div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:16px">
+      <div style="background:#16191E;border-radius:28px;padding:28px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <span style="font-size:13px;color:#8D94A0">2026/27</span>
+          <span style="font-size:12px;color:#C9CED6;background:rgba(201,206,214,.10);box-shadow:inset 0 0 0 1px rgba(201,206,214,.22);padding:4px 10px;border-radius:999px">8 of 38 matchdays played</span>
+        </div>
+        <div style="font-family:'Big Shoulders Display';font-weight:800;font-size:56px;line-height:1;letter-spacing:0;margin:10px 0 18px;color:#EDEFF2">League table</div>
+        <div style="background:#1F2329;border-radius:18px;padding:6px 16px;font-size:14px;font-variant-numeric:tabular-nums">
+          <div id="mock-rows"></div>
+        </div>
+        <button style="margin-top:18px;border:0;border-radius:999px;padding:11px 20px;font:500 14px 'Manrope';background:#86B1EA;color:#0F1216">Full table</button>
+        <a style="margin-left:14px;font-size:14px;color:#86B1EA;text-decoration:none">Compare seasons</a>
+      </div>
+
+      <div style="background:#16191E;border-radius:28px;padding:28px;display:grid;gap:14px;align-content:start">
+        <div style="background:#1F2329;border-radius:18px;padding:18px">
+          <div style="font-size:13px;color:#8D94A0">Top scorer</div>
+          <div style="font-family:'Big Shoulders Display';font-weight:800;font-size:72px;line-height:1;letter-spacing:0;background:linear-gradient(180deg,#F2F4F7 15%,#A7AFBB 95%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:6px;display:inline-block">9</div>
+          <div style="font-size:15px;color:#EDEFF2;margin-top:6px">Erling Haaland</div>
+          <div style="font-size:13px;color:#8D94A0">Man City, goals this season</div>
+        </div>
+        <div style="background:#1F2329;border-radius:18px;padding:18px">
+          <div style="font-size:13px;color:#8D94A0">Points by matchday</div>
+          <div style="display:flex;align-items:flex-end;gap:6px;height:80px;margin-top:12px" id="mock-bars"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Single accent colours</h2>
+    <p class="note">Each one is bright enough to read on the dark grey cards.</p>
+    <div id="swatches"></div>
+  </section>
+
+  <section>
+    <h2>Accent pairs</h2>
+    <p class="note">The first colour is the main accent, used for buttons, highlights and the leading chart series. The second is for comparisons, like home vs away or this season vs last.</p>
+    <div class="grid pairs" id="pairs"></div>
+  </section>
+
+  <section>
+    <h2>Font pairings</h2>
+    <p class="note">Same content in each card. The big text is the heading font, the rest is the body font. Numbers use the body font with fixed-width digits so table columns line up.</p>
+    <div class="grid fonts" id="fonts"></div>
+  </section>
+</main>
+
+<script>
+const pill = r => `<span style="display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;font-size:11px;font-weight:600;color:#0F1216;background:${{W:'#30D158',D:'#8E8E93',L:'#FF453A'}[r]}">${r}</span>`;
+document.getElementById('mock-rows').innerHTML = [[1,'Man City',21,'LWWWW'],[2,'Arsenal',21,'WWWLW'],[3,'Brighton',16,'LWWWW'],[4,'Liverpool',15,'WWLWD']].map(([p,t,pts,f]) =>
+  `<div style="display:grid;grid-template-columns:22px 1fr auto 34px;gap:10px;align-items:center;padding:10px 0;${p>1?'border-top:1px solid #2A2F37':''}">
+    <span style="color:${p===1?'#C9CED6':'#8D94A0'}">${p}</span><span style="font-weight:500;color:#EDEFF2">${t}</span>
+    <span style="display:flex;gap:3px">${[...f].map(pill).join('')}</span><span style="text-align:right;font-weight:600;color:#EDEFF2">${pts}</span></div>`).join('');
+document.getElementById('mock-bars').innerHTML = [3,6,7,10,13,16,18,21].map((v,i,a) =>
+  `<span style="flex:1;height:${v/21*100}%;border-radius:6px 6px 3px 3px;background:${i===a.length-1?'#86B1EA':'#3A4250'}"></span>`).join('');
+const swatchGroups = {
+  'Greens': [['Emerald','#10B981'],['Pitch','#22C55E'],['Mint','#6EE7B7'],['Lime','#A3E635']],
+  'Blues': [['Sky','#38BDF8'],['Electric','#3B82F6'],['Ice','#93C5FD'],['Cyan','#22D3EE']],
+  'Purples and pinks': [['Violet','#A78BFA'],['Indigo','#818CF8'],['Magenta','#F43F7A'],['Orchid','#E879F9']],
+  'Warm': [['Amber','#F5B83D'],['Coral','#FF7A59'],['Gold','#D4AF37'],['Champagne','#E8D3A2']],
+  'Quiet': [['Silver','#D1D1D6'],['Slate blue','#8FA3BF'],['Sage','#9DB8A0'],['Sand','#C8B89A']],
+};
+document.getElementById('swatches').innerHTML = Object.entries(swatchGroups).map(([group, list]) =>
+  `<p class="group">${group}</p><div class="grid swatches">` +
+  list.map(([n, h]) => `<div class="card"><div class="chip" style="background:${h}"></div><div class="name">${n}</div><div class="hex">${h}</div></div>`).join('') +
+  `</div>`).join('');
+
+const pairs = [
+  ['Emerald and sky (kept)', '#10B981', '#38BDF8'],
+  ['Electric and mint (kept)', '#3B82F6', '#6EE7B7'],
+  ['Emerald and silver', '#10B981', '#D1D1D6'],
+  ['Sky and silver', '#38BDF8', '#D1D1D6'],
+  ['Electric and silver', '#3B82F6', '#D1D1D6'],
+  ['Emerald and slate blue', '#10B981', '#8FA3BF'],
+  ['Mint and slate blue', '#6EE7B7', '#8FA3BF'],
+  ['Emerald and ice', '#10B981', '#93C5FD'],
+  ['Pitch and ice', '#22C55E', '#93C5FD'],
+  ['Sky and sage', '#38BDF8', '#9DB8A0'],
+  ['Teal and fog', '#14B8A6', '#B8C4CE'],
+  ['Seafoam and steel', '#5EC4B6', '#7A9CC6'],
+  ['Sage and slate blue', '#9DB8A0', '#8FA3BF'],
+  ['Moss and fog', '#7FA37A', '#B8C4CE'],
+  ['Sage and sand', '#9DB8A0', '#C8B89A'],
+  ['Slate blue and sand', '#8FA3BF', '#C8B89A'],
+];
+const heights = [[70,55],[45,60],[90,40],[60,75],[80,50]];
+document.getElementById('pairs').innerHTML = pairs.map(([n, a, b]) => `
+  <div class="card">
+    <div class="name">${n}</div>
+    <div class="hex">${a} · ${b}</div>
+    <div class="inner" style="margin-top:14px">
+      <div class="tag">Goals scored</div>
+      <div style="font-size:32px;font-weight:600;letter-spacing:-0.02em;color:${a}">24</div>
+      <div class="bars">${heights.map(([x, y]) => `<span style="height:${x}%;background:${a}"></span><span style="height:${y}%;background:${b}"></span>`).join('')}</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)">
+        <span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${a};margin-right:5px"></span>Home</span>
+        <span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${b};margin-right:5px"></span>Away</span>
+      </div>
+      <button style="margin-top:14px;width:100%;border:0;border-radius:999px;padding:10px;font:500 14px system-ui;background:${a};color:#000">View table</button>
+    </div>
+  </div>`).join('');
+
+const fonts = [
+  { label:'A. Swiss', why:'Clean and precise. Inspired by Ajax, who use Suisse Int\'l. Switzer is a free lookalike.', head:'Switzer', body:'Switzer', hw:700, track:'-0.035em', size:56 },
+  { label:'B. Smooth geometric', why:'Round, calm and premium. Closest to your screenshots.', head:'Plus Jakarta Sans', body:'Inter', hw:800, track:'-0.035em', size:54 },
+  { label:'C. Bold editorial', why:'Sharp, confident headings like a sports magazine.', head:'Clash Display', body:'Satoshi', hw:600, track:'-0.01em', size:58 },
+  { label:'D. Stadium signage', why:'Tall and condensed, like scoreboards and stadium signs. Big numbers look great in it.', head:'Big Shoulders Display', body:'Manrope', hw:800, track:'0', size:68 },
+  { label:'E. Characterful modern', why:'A bit of personality without being loud. Feels current.', head:'Bricolage Grotesque', body:'Instrument Sans', hw:700, track:'-0.03em', size:54 },
+];
+const table = [[1,'Man City',8,21],[2,'Arsenal',8,21],[3,'Brighton',8,16]];
+document.getElementById('fonts').innerHTML = fonts.map(f => `
+  <div class="card" style="font-family:'${f.body}',sans-serif">
+    <div class="name">${f.label}</div>
+    <div class="hex">${f.head} + ${f.body}</div>
+    <p class="tag" style="margin-top:6px;font-family:system-ui">${f.why}</p>
+    <div class="inner" style="margin-top:16px">
+      <div class="tag">Matchday 8 of 38</div>
+      <div style="font-family:'${f.head}';font-weight:${f.hw};font-size:${f.size}px;line-height:1;letter-spacing:${f.track};margin:6px 0 4px">Arsenal</div>
+      <div style="font-family:'${f.head}';font-weight:${f.hw};font-size:40px;line-height:1.1;letter-spacing:${f.track};font-variant-numeric:tabular-nums">2 – 1</div>
+      <p style="font-size:15px;color:#D1D1D6;margin-top:10px;line-height:1.5">Four wins from the last five. Level on points with Man City at the top.</p>
+      <div style="margin-top:12px;font-size:14px">
+        ${table.map(([p, t, pl, pts]) => `<div class="row"><span style="color:var(--muted)">${p}</span><span style="font-weight:500">${t}</span><span class="num" style="color:var(--muted)">${pl}</span><span class="num" style="font-weight:600">${pts}</span></div>`).join('')}
+      </div>
+    </div>
+  </div>`).join('');
+</script>
+</body>
+</html>

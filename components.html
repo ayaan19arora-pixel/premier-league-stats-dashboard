@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Component gallery · Premier League Stats</title>
+  <script>
+    // Set the sidebar state before the page paints, so it doesn't jump.
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('sidebar'); } catch (e) {}
+      if (matchMedia('(max-width: 767px)').matches) s = 'collapsed';
+      document.documentElement.dataset.sidebar = s || (innerWidth >= 1024 ? 'expanded' : 'collapsed');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/dist/output.css">
+  <script src="/vendor/lucide/lucide.min.js" defer></script>
+  <script src="/vendor/motion/motion.js" defer></script>
+  <script src="/js/avatar.js" defer></script>
+  <script src="/js/badge.js" defer></script>
+  <script src="/js/combobox.js" defer></script>
+  <script src="/js/card.js" defer></script>
+  <script src="/js/kpi.js" defer></script>
+  <script src="/js/bento.js" defer></script>
+  <script src="/js/search.js" defer></script>
+  <script src="/js/tooltip.js" defer></script>
+  <script src="/js/sidebar.js" defer></script>
+  <script src="/js/season.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/toggle.js" defer></script>
+  <script src="/js/profile.js" defer></script>
+  <script src="/js/matches.js" defer></script>
+  <script src="/js/progress.js" defer></script>
+  <script src="/js/skeleton.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/table.js" defer></script>
+  <script src="/js/pagination.js" defer></script>
+  <script src="/js/gallery.js" defer></script>
+</head>
+<body class="min-h-dvh">
+  <div class="flex min-h-dvh">
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 h-dvh shrink-0 p-3 md:sticky md:top-0"></aside>
+    <main class="min-w-0 flex-1 py-3 pr-3 pl-[104px] md:pl-0">
+      <div class="min-h-[calc(100dvh-24px)] rounded-[28px] bg-card px-6 py-8 md:px-10 md:py-10">
+        <header class="flex flex-wrap items-center justify-between gap-4">
+          <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Component gallery</h1>
+          <div data-season-switcher></div>
+        </header>
+        <p class="mt-4 max-w-prose text-muted">Every component we've built, in one place for review. This page isn't in the sidebar.</p>
+
+        <div class="bento mt-10">
+          <article class="card md:col-span-2">
+            <h2 class="font-display text-3xl font-bold">Everyday card</h2>
+            <p class="mt-1 text-sm text-muted">Move your mouse over any card on this page: a soft slate-blue light follows it.</p>
+          </article>
+
+          <div class="card-shine md:col-span-4">
+            <article class="card-shine-body">
+              <p class="text-sm text-muted">League leader · <span id="leader-season"></span></p>
+              <div class="mt-3 flex items-center gap-4">
+                <img id="leader-crest" alt="" class="size-14 object-contain">
+                <h2 id="leader-name" class="font-display text-4xl font-bold"></h2>
+                <p class="ml-auto text-right">
+                  <span id="leader-points" class="text-metal font-display text-6xl font-extrabold leading-none"></span>
+                  <span class="block text-xs text-muted">points</span>
+                </p>
+              </div>
+            </article>
+          </div>
+
+
+
+          <article class="card md:col-span-2" id="kpi-points"></article>
+          <article class="card md:col-span-2" id="kpi-goals"></article>
+          <article class="card md:col-span-2" id="kpi-avg"></article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Badges</h2>
+            <p class="mt-1 text-sm text-muted">Everyday pills, form and position change, and the glowing special badge.</p>
+            <div class="mt-5 grid gap-6 lg:grid-cols-3">
+              <div>
+                <h3 class="text-xs font-semibold text-muted">Everyday</h3>
+                <div id="badge-everyday" class="mt-3 flex flex-wrap gap-2"></div>
+              </div>
+              <div>
+                <h3 class="text-xs font-semibold text-muted">Form and position change, top 5</h3>
+                <div id="badge-form" class="mt-3 grid gap-2"></div>
+              </div>
+              <div>
+                <h3 class="text-xs font-semibold text-muted">Special (use rarely)</h3>
+                <div id="badge-tier" class="mt-3 flex flex-wrap items-center gap-3"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Avatars</h2>
+            <p class="mt-1 text-sm text-muted">Player photos in three sizes, a missing photo falling back to initials, club crests, and a group with "+N".</p>
+            <div class="mt-5 flex flex-wrap items-center gap-8">
+              <div id="avatar-sizes" class="flex items-end gap-3"></div>
+              <div id="avatar-crests" class="flex items-center gap-3"></div>
+              <div><div id="avatar-group"></div><p id="avatar-group-label" class="mt-2 text-xs text-muted"></p></div>
+            </div>
+          </article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Select</h2>
+            <p class="mt-1 text-sm text-muted">Pick two teams like on the Head-to-head page (a team can't be picked twice), or a simple filter. Click, type to filter, use the arrow keys and Enter.</p>
+            <div class="mt-5 grid gap-4 md:grid-cols-[1fr_auto_1fr_220px] md:items-end">
+              <div id="combo-a"></div>
+              <span class="hidden pb-3 text-center font-display text-2xl font-bold text-muted md:block">vs</span>
+              <div id="combo-b"></div>
+              <div id="combo-pos"></div>
+            </div>
+            <p id="combo-result" class="mt-4 text-sm text-muted"></p>
+          </article>
+
+          <article class="card md:col-span-4">
+            <h2 class="font-display text-3xl font-bold">Sub-page tabs</h2>
+            <p class="mt-1 text-sm text-muted">Sections inside a page, here for the league leader. Click or use ← → Home End. The box grows or shrinks to fit each tab.</p>
+            <div class="mt-5" data-tabs data-label="Team sections" data-param="tab">
+              <section data-tab="overview" data-tab-label="Overview" data-tab-icon="layout-grid" id="tab-overview"></section>
+              <section data-tab="squad" data-tab-label="Squad" data-tab-icon="users" id="tab-squad"></section>
+              <section data-tab="results" data-tab-label="Results" data-tab-icon="history" id="tab-results"></section>
+              <section data-tab="fixtures" data-tab-label="Fixtures" data-tab-icon="calendar" id="tab-fixtures"></section>
+            </div>
+          </article>
+
+          <article class="card md:col-span-2">
+            <h2 class="font-display text-3xl font-bold">When tabs don't fit</h2>
+            <p class="mt-1 text-sm text-muted">Arrows and faded edges appear. Top 5 for each stat.</p>
+            <div class="mt-5" data-tabs data-label="Stat leaders" id="stat-tabs">
+              <section data-tab="goals" data-tab-label="Goals"></section>
+              <section data-tab="assists" data-tab-label="Assists"></section>
+              <section data-tab="cleanSheets" data-tab-label="Clean sheets"></section>
+              <section data-tab="xG" data-tab-label="xG"></section>
+              <section data-tab="saves" data-tab-label="Saves"></section>
+              <section data-tab="yellowCards" data-tab-label="Yellow cards"></section>
+              <section data-tab="redCards" data-tab-label="Red cards"></section>
+              <section data-tab="minutes" data-tab-label="Minutes"></section>
+            </div>
+          </article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Toggle</h2>
+            <p class="mt-1 text-sm text-muted">Show or hide options. Press and hold to see the knob stretch. Here they change the league leader's record.</p>
+            <div class="mt-5 grid gap-8 md:grid-cols-[280px_1fr]">
+              <div class="grid content-start gap-5">
+                <div id="toggle-split" data-toggle data-label="Split home and away" data-description="Show home and away results on separate rows."></div>
+                <div id="toggle-pergame" data-toggle data-label="Per game" data-description="Show averages instead of totals."></div>
+                <div data-toggle data-disabled data-label="Include cup games" data-description="Switched off: we only have league data."></div>
+              </div>
+              <div id="toggle-record"></div>
+            </div>
+          </article>
+
+          <article class="card md:col-span-6" id="profile-player" aria-label="Player profile header"></article>
+          <article class="card md:col-span-6" id="profile-team" aria-label="Team profile header"></article>
+
+          <article class="card md:col-span-4">
+            <h2 class="font-display text-3xl font-bold">Match list</h2>
+            <p class="mt-1 text-sm text-muted">Grouped by day in UK time. Click a match for half-time, referee and difficulty; ↑ ↓ move between matches. Switch season to see the rows slide in.</p>
+            <div class="mt-4" data-tabs data-label="Match list demo">
+              <section data-tab="results" data-tab-label="Latest results" id="ml-results"></section>
+              <section data-tab="fixtures" data-tab-label="Next fixtures" id="ml-fixtures"></section>
+            </div>
+          </article>
+          <article class="card md:col-span-2">
+            <h2 class="font-display text-3xl font-bold">One team's season</h2>
+            <p class="mt-1 text-sm text-muted" id="ml-team-label">The leader's results, with W, D or L on the line.</p>
+            <div class="mt-4" id="ml-team"></div>
+          </article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Progress</h2>
+            <p class="mt-1 text-sm text-muted">Bars, rings and blocks. They spring to their value and roll from the old one when you switch season. Hover the difficulty blocks.</p>
+            <div class="mt-6 grid gap-10 lg:grid-cols-[1.2fr_auto_1fr]">
+              <div class="grid content-start gap-6">
+                <h3 class="text-xs font-semibold text-muted" id="pg-bars-title"></h3>
+                <div id="pg-minutes"></div>
+                <div id="pg-share"></div>
+                <div id="pg-title"></div>
+              </div>
+              <div class="flex flex-wrap items-start justify-center gap-8">
+                <div id="pg-ring-points"></div>
+                <div id="pg-ring-season"></div>
+              </div>
+              <div class="grid content-start gap-4">
+                <h3 class="text-xs font-semibold text-muted" id="pg-diff-title"></h3>
+                <div id="pg-diff" class="grid gap-4"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Pagination</h2>
+            <p class="mt-1 text-sm text-muted">Every player with league minutes this season, 10 per page. Sorting sorts the whole list and goes back to page 1. With a page button focused, ← → move between pages.</p>
+            <div id="demo-paged" class="mt-5"></div>
+          </article>
+
+          <article class="card md:col-span-3 md:row-span-2">
+            <div class="flex items-center justify-between gap-4">
+              <h2 class="font-display text-3xl font-bold">Loading state</h2>
+              <button type="button" id="replay" class="rounded-full px-4 py-2 text-sm font-medium text-accent hover:bg-white/5">Replay</button>
+            </div>
+            <p class="mt-1 text-sm text-muted">Top 5 of the table, loading with a 1.2 second pretend delay.</p>
+            <div id="demo-table" class="mt-5" data-skeleton data-shape="rows" data-count="5" data-label="League table"></div>
+          </article>
+
+          <article class="card md:col-span-3">
+            <h2 class="font-display text-3xl font-bold">Tooltips</h2>
+            <p class="mt-1 text-sm text-muted">Hover or tab to each one.</p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button type="button" class="rounded-full bg-card px-4 py-2 text-sm" data-tooltip="Simple label">Label</button>
+              <button type="button" class="rounded-full bg-card px-4 py-2 text-sm" data-tooltip="Switch season" data-tooltip-shortcut="S">With shortcut</button>
+              <button type="button" class="rounded-full bg-card px-4 py-2 text-sm" data-tooltip="Expected goals (xG)" data-tooltip-description="How many goals a team or player would usually score from the chances they had.">Stat explainer</button>
+              <button type="button" class="rounded-full bg-card px-4 py-2 text-sm" data-tooltip="Below instead" data-tooltip-placement="bottom">Bottom</button>
+            </div>
+          </article>
+          <article class="card md:col-span-3">
+            <h2 class="font-display text-3xl font-bold">Layout grid</h2>
+            <p class="mt-1 text-sm text-muted">This whole page is one bento grid: 6 columns on desktop, 1 on a phone. Cells span 2, 3, 4 or 6 columns and 1 or 2 rows. Reload to see the entrance.</p>
+          </article>
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Data table</h2>
+            <p class="mt-1 text-sm text-muted">Top 20 scorers, sorted by goals. Click a column to sort. Click a player, then use the ↑ ↓ keys to move between rows. The table scrolls inside the card.</p>
+            <div id="demo-scorers" class="mt-5"></div>
+          </article>
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Empty state</h2>
+            <p class="mt-1 text-sm text-muted">Shown when there's nothing to display yet.</p>
+            <div data-empty
+                 data-title="No home games yet"
+                 data-description="This team hasn't played at home this season. Their home results will show here after the next home game."
+                 data-icon="shield"
+                 data-action-label="View fixtures" data-action-href="/matches.html"
+                 data-secondary-label="Show last season" data-secondary-href="/components.html?season=2025"></div>
+          </article>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

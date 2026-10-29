@@ -1,39 +1,53 @@
 <!doctype html>
-<html lang="en" class="bg-neutral-950 text-neutral-100">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Premier League Stats</title>
-  <link rel="stylesheet" href="/dist/output.css">
-  <script src="/vendor/apexcharts/apexcharts.min.js"></script>
-</head>
-<body class="min-h-screen p-6">
-  <!-- Temporary setup check. Replaced once we design the Home page. -->
-  <h1 class="text-2xl font-semibold">Setup check</h1>
-  <p id="status" class="mt-2 text-neutral-400">Loading data…</p>
-  <div id="chart" class="mt-6 max-w-3xl"></div>
-
-  <script type="module">
-    const [teams, standings] = await Promise.all([
-      fetch('/data/clean/teams.json').then(r => r.json()),
-      fetch('/data/clean/standings.json').then(r => r.json()),
-    ]);
-    const names = Object.fromEntries(teams.map(t => [t.id, t.shortName]));
-    const table = standings
-      .filter(s => s.season === 2026 && s.type === 'total')
-      .sort((a, b) => a.position - b.position);
-
-    document.getElementById('status').textContent =
-      `Loaded ${teams.length} teams. ApexCharts ${ApexCharts ? 'ready' : 'missing'}.`;
-
-    new ApexCharts(document.getElementById('chart'), {
-      chart: { type: 'bar', height: 420, background: 'transparent', toolbar: { show: false } },
-      theme: { mode: 'dark' },
-      title: { text: '2026/27 points so far' },
-      plotOptions: { bar: { horizontal: true } },
-      series: [{ name: 'Points', data: table.map(s => s.points) }],
-      xaxis: { categories: table.map(s => names[s.teamId]) },
-    }).render();
+  <title>Home · Premier League Stats</title>
+  <script>
+    // Set the sidebar state before the page paints, so it doesn't jump.
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('sidebar'); } catch (e) {}
+      if (matchMedia('(max-width: 767px)').matches) s = 'collapsed';
+      document.documentElement.dataset.sidebar = s || (innerWidth >= 1024 ? 'expanded' : 'collapsed');
+      document.documentElement.classList.add('js');
+    })();
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/dist/output.css">
+  <script src="/vendor/lucide/lucide.min.js" defer></script>
+  <script src="/vendor/motion/motion.js" defer></script>
+  <script src="/js/avatar.js" defer></script>
+  <script src="/js/badge.js" defer></script>
+  <script src="/js/combobox.js" defer></script>
+  <script src="/js/card.js" defer></script>
+  <script src="/js/kpi.js" defer></script>
+  <script src="/js/bento.js" defer></script>
+  <script src="/js/search.js" defer></script>
+  <script src="/js/tooltip.js" defer></script>
+  <script src="/js/sidebar.js" defer></script>
+  <script src="/js/season.js" defer></script>
+  <script src="/js/tabs.js" defer></script>
+  <script src="/js/toggle.js" defer></script>
+  <script src="/js/profile.js" defer></script>
+  <script src="/js/matches.js" defer></script>
+  <script src="/js/progress.js" defer></script>
+</head>
+<body class="min-h-dvh">
+  <div class="flex min-h-dvh">
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 h-dvh shrink-0 p-3 md:sticky md:top-0"></aside>
+    <main class="min-w-0 flex-1 py-3 pr-3 pl-[104px] md:pl-0">
+      <div class="min-h-[calc(100dvh-24px)] rounded-[28px] bg-card px-6 py-8 md:px-10 md:py-10">
+        <header class="flex flex-wrap items-center justify-between gap-4">
+          <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Home</h1>
+          <div data-season-switcher></div>
+        </header>
+        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+      </div>
+    </main>
+  </div>
 </body>
 </html>
