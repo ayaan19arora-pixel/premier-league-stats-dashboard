@@ -35,6 +35,10 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/stats.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -45,7 +49,44 @@
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Scorers and stats</h1>
           <div data-season-switcher></div>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <p id="stats-intro" class="mt-4 max-w-prose text-muted">Leaderboards, streaks and records.</p>
+
+        <div id="stats-tabs" class="mt-10" data-tabs data-label="Stats sections" data-param="tab">
+          <section data-tab="players" data-tab-label="Players" data-tab-icon="user-round">
+            <div class="bento pt-6">
+                  <article class="card board md:col-span-2" id="b-goals"></article>
+                  <article class="card board md:col-span-2" id="b-assists"></article>
+                  <article class="card board md:col-span-2" id="b-ga"></article>
+                  <article class="card board md:col-span-2" id="b-xg-over"></article>
+                  <article class="card board md:col-span-2" id="b-xg-under"></article>
+                  <article class="card board md:col-span-2" id="b-clean"></article>
+                  <article class="card board md:col-span-2" id="b-saves"></article>
+                  <article class="card board md:col-span-2" id="b-cards"></article>
+                  <article class="card board md:col-span-2" id="b-fpl"></article>
+            </div>
+          </section>
+
+          <section data-tab="clubs" data-tab-label="Clubs" data-tab-icon="shield">
+            <div class="bento pt-6">
+              <article class="card md:col-span-6" id="streaks"></article>
+                  <article class="card md:col-span-2" id="c-goals"></article>
+                  <article class="card md:col-span-2" id="c-conceded"></article>
+                  <article class="card md:col-span-2" id="c-clean"></article>
+                  <article class="card md:col-span-2" id="c-home"></article>
+                  <article class="card md:col-span-2" id="c-away"></article>
+                  <article class="card md:col-span-2" id="c-behind"></article>
+              <article class="card md:col-span-6" id="form-table"></article>
+            </div>
+          </section>
+
+          <section data-tab="records" data-tab-label="Records" data-tab-icon="trophy">
+            <div class="bento pt-6">
+              <article class="card md:col-span-6" id="season-numbers"></article>
+              <article class="card md:col-span-3" id="r-biggest"></article>
+              <article class="card md:col-span-3" id="r-highest"></article>
+            </div>
+          </section>
+        </div>
       </div>
     </main>
   </div>

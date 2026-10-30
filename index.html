@@ -35,6 +35,11 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/skeleton.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/home.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -45,7 +50,84 @@
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Home</h1>
           <div data-season-switcher></div>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <p id="home-intro" class="mt-4 max-w-prose text-muted">The season at a glance.</p>
+
+        <div class="bento mt-10">
+          <!-- League leader: the page's one silver-shine card -->
+          <div class="card-shine md:col-span-4 md:row-span-2">
+            <article class="card-shine-body home-leader" aria-labelledby="leader-name">
+              <img id="leader-watermark" alt="" class="home-leader-watermark" aria-hidden="true">
+              <div class="relative flex h-full flex-col">
+                <div class="flex flex-wrap items-center gap-2">
+                  <p id="leader-kicker" class="text-sm text-muted">League leader</p>
+                  <span id="leader-tags" class="flex flex-wrap gap-2"></span>
+                </div>
+                <div class="mt-auto flex items-end gap-6 pt-8">
+                  <div class="min-w-0 flex-1">
+                    <h2 id="leader-name" class="home-leader-name font-display font-extrabold"></h2>
+                    <dl class="home-leader-stats mt-6 flex flex-wrap items-end gap-x-8 gap-y-5">
+                      <div>
+                        <dt class="text-xs text-muted">Points</dt>
+                        <dd><span id="leader-points" data-count-up="0" class="text-metal font-display text-6xl font-extrabold leading-none"></span></dd>
+                      </div>
+                      <div>
+                        <dt id="leader-gap-label" class="text-xs text-muted">Ahead of 2nd</dt>
+                        <dd class="font-display text-4xl font-bold leading-none tabular-nums" id="leader-gap"></dd>
+                      </div>
+                      <div>
+                        <dt class="text-xs text-muted">Won, drawn, lost</dt>
+                        <dd class="font-display text-4xl font-bold leading-none tabular-nums" id="leader-record"></dd>
+                      </div>
+                      <div>
+                        <dt class="text-xs text-muted" data-tooltip="Last five league results" data-tooltip-description="Newest on the right.">Form</dt>
+                        <dd class="mt-2" id="leader-form"></dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <a id="leader-link" class="home-leader-crest shrink-0" aria-label="Team page">
+                    <img id="leader-crest" alt="" class="size-full object-contain">
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Top of the table -->
+          <article class="card home-table-card flex flex-col md:col-span-2 md:row-span-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h2 class="font-display text-3xl font-bold">Top of the table</h2>
+              <a id="table-link" href="/standings.html" class="home-link shrink-0 whitespace-nowrap text-sm">Full table</a>
+            </div>
+            <div class="home-table-head mt-4" aria-hidden="true">
+              <span></span><span></span><span>Club</span><span class="home-col-p text-right">P</span><span class="text-right">GD</span><span class="text-right">Pts</span>
+            </div>
+            <div id="home-table" class="mt-1" data-skeleton data-shape="rows" data-count="6" data-label="Top of the table"></div>
+          </article>
+
+          <!-- Recent results -->
+          <article class="card flex flex-col md:col-span-2 md:row-span-2">
+            <h2 id="results-title" class="font-display text-3xl font-bold">Latest results</h2>
+            <p id="results-sub" class="mt-1 text-sm text-muted"></p>
+            <div id="home-results" class="mt-4"></div>
+          </article>
+
+          <!-- Top scorers -->
+          <article class="card flex flex-col md:col-span-2 md:row-span-2">
+            <div class="flex items-baseline justify-between gap-3">
+              <h2 class="font-display text-3xl font-bold">Top scorers</h2>
+              <a href="/stats.html" class="home-link shrink-0 whitespace-nowrap text-sm">All scorers</a>
+            </div>
+            <p class="mt-1 text-sm text-muted">League goals this season</p>
+            <div id="home-scorers" class="mt-4" data-skeleton data-shape="rows" data-count="5" data-label="Top scorers"></div>
+          </article>
+
+          <!-- Upcoming fixtures -->
+          <article class="card flex flex-col md:col-span-2 md:row-span-2">
+            <h2 id="fixtures-title" class="font-display text-3xl font-bold">Next fixtures</h2>
+            <p id="fixtures-sub" class="mt-1 text-sm text-muted"></p>
+            <div id="home-fixtures" class="mt-4"></div>
+          </article>
+        </div>
       </div>
     </main>
   </div>

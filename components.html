@@ -35,6 +35,8 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
   <script src="/js/skeleton.js" defer></script>
   <script src="/js/empty.js" defer></script>
   <script src="/js/table.js" defer></script>
@@ -229,6 +231,19 @@
             <h2 class="font-display text-3xl font-bold">Data table</h2>
             <p class="mt-1 text-sm text-muted">Top 20 scorers, sorted by goals. Click a column to sort. Click a player, then use the ↑ ↓ keys to move between rows. The table scrolls inside the card.</p>
             <div id="demo-scorers" class="mt-5"></div>
+          </article>
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Slider</h2>
+            <p class="mt-1 text-sm text-muted">Drag, click or use the arrow keys to move through the season. Hover the track to preview a matchday before you land on it.</p>
+            <div class="mt-6 grid items-end gap-8 md:grid-cols-[minmax(0,1fr)_auto]">
+              <div id="demo-slider"></div>
+              <div id="demo-slider-leader" class="flex min-w-[220px] items-center gap-3"></div>
+            </div>
+          </article>
+          <article class="card md:col-span-6">
+            <h2 class="font-display text-3xl font-bold">Bump chart</h2>
+            <p class="mt-1 text-sm text-muted">How clubs swapped places across the three seasons. Click a club below to add or remove it; hover a line or dot for details.</p>
+            <div id="demo-bump" class="mt-5"></div>
           </article>
           <article class="card md:col-span-6">
             <h2 class="font-display text-3xl font-bold">Empty state</h2>

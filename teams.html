@@ -35,6 +35,13 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/skeleton.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/table.js" defer></script>
+  <script src="/vendor/apexcharts/apexcharts.min.js" defer></script>
+  <script src="/js/teams.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -45,7 +52,100 @@
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Teams</h1>
           <div data-season-switcher></div>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <!-- No team picked: every club in the season, in table order -->
+        <div id="clubs-view" hidden>
+          <p id="clubs-intro" class="mt-4 max-w-prose text-muted">Pick a club to see its season.</p>
+          <div id="club-grid" class="club-grid mt-10"></div>
+        </div>
+
+        <!-- One club -->
+        <div id="team-view" hidden>
+          <a id="back-link" href="/teams.html" class="home-link mt-4 inline-flex items-center gap-1.5 text-sm"><i data-lucide="arrow-left" class="size-4"></i>All clubs</a>
+          <div id="team-missing" class="mt-8" hidden></div>
+
+          <div id="team-content">
+            <div class="bento mt-6">
+              <article class="card md:col-span-6" id="team-profile"></article>
+              <article class="card md:col-span-6">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 class="font-display text-3xl font-bold">League position</h2>
+                  <p id="pos-sub" class="text-sm text-muted">After every matchday</p>
+                </div>
+                <div id="pos-chart" class="team-chart mt-2" role="img" aria-label="League position after every matchday"></div>
+              </article>
+            </div>
+
+            <div id="team-tabs" class="mt-10" data-tabs data-label="Team sections" data-param="tab">
+              <section data-tab="overview" data-tab-label="Overview" data-tab-icon="layout-grid">
+                <div class="bento pt-6">
+                  <article class="card md:col-span-6" id="ov-top"></article>
+                  <article class="card md:col-span-2" id="ov-form"></article>
+                  <article class="card md:col-span-2" id="ov-homeaway"></article>
+                  <article class="card md:col-span-2" id="ov-streaks"></article>
+                  <article class="card md:col-span-3" id="ov-win"></article>
+                  <article class="card md:col-span-3" id="ov-loss"></article>
+                </div>
+              </section>
+
+              <section data-tab="matches" data-tab-label="Matches" data-tab-icon="calendar">
+                <div class="bento pt-6">
+                  <article class="card md:col-span-3" id="m-results-card">
+                    <h2 class="font-display text-3xl font-bold">Results</h2>
+                    <p id="m-results-sub" class="mt-1 text-sm text-muted">Newest first</p>
+                    <div id="m-results" class="mt-4"></div>
+                  </article>
+                  <article class="card md:col-span-3" id="m-fixtures-card">
+                    <h2 class="font-display text-3xl font-bold">Fixtures</h2>
+                    <p class="mt-1 text-sm text-muted">Still to play. Open a match for its difficulty.</p>
+                    <div id="m-fixtures" class="mt-4"></div>
+                  </article>
+                </div>
+              </section>
+
+              <section data-tab="squad" data-tab-label="Squad" data-tab-icon="users">
+                <div class="bento pt-6">
+                  <article class="card squad-star md:col-span-2" id="sq-star-0"></article>
+                  <article class="card squad-star md:col-span-2" id="sq-star-1"></article>
+                  <article class="card squad-star md:col-span-2" id="sq-star-2"></article>
+                  <article class="card md:col-span-6">
+                    <h2 class="font-display text-3xl font-bold">Squad</h2>
+                    <p id="sq-sub" class="mt-1 text-sm text-muted">Everyone who played in the league this season</p>
+                    <div id="sq-table" class="mt-4"></div>
+                  </article>
+                </div>
+              </section>
+
+              <section data-tab="stats" data-tab-label="Stats" data-tab-icon="chart-column">
+                <div class="bento pt-6">
+                  <article class="card md:col-span-2" id="st-points"></article>
+                  <article class="card md:col-span-2" id="st-gf"></article>
+                  <article class="card md:col-span-2" id="st-ga"></article>
+                  <article class="card md:col-span-6" id="st-ranks"></article>
+                  <article class="card md:col-span-3">
+                    <h2 class="font-display text-3xl font-bold">Goals by half</h2>
+                    <p class="mt-1 text-sm text-muted">Scored and conceded in each half</p>
+                    <div id="st-halves" class="team-chart mt-2" role="img"></div>
+                  </article>
+                  <article class="card md:col-span-3" id="st-ht"></article>
+                </div>
+              </section>
+
+              <section data-tab="transfers" data-tab-label="Transfers" data-tab-icon="arrow-left-right">
+                <p id="tr-note" class="max-w-prose pt-6 text-sm text-muted"></p>
+                <div class="bento pt-6">
+                  <article class="card md:col-span-3">
+                    <h2 class="font-display text-3xl font-bold">Arrivals</h2>
+                    <div id="tr-in" class="mt-4"></div>
+                  </article>
+                  <article class="card md:col-span-3">
+                    <h2 class="font-display text-3xl font-bold">Departures</h2>
+                    <div id="tr-out" class="mt-4"></div>
+                  </article>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
   </div>

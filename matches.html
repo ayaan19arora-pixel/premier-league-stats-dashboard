@@ -35,6 +35,10 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/matchday.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -45,7 +49,27 @@
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Matches</h1>
           <div data-season-switcher></div>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <p id="md-intro" class="mt-4 max-w-prose text-muted">Results and fixtures, one matchday at a time.</p>
+
+        <div class="matchday-controls mt-10">
+          <div class="matchday-picker">
+            <button type="button" id="md-prev" class="matchday-arrow" aria-label="Previous matchday"><i data-lucide="chevron-left" class="size-5"></i></button>
+            <div id="md-pick" class="matchday-pick"></div>
+            <button type="button" id="md-next" class="matchday-arrow" aria-label="Next matchday"><i data-lucide="chevron-right" class="size-5"></i></button>
+          </div>
+          <div id="club-pick" class="matchday-club"></div>
+        </div>
+
+        <div class="bento mt-6">
+          <article class="card md:col-span-4" id="list-card">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 id="list-title" class="font-display text-3xl font-bold">Matchday</h2>
+              <p id="list-sub" class="text-sm text-muted"></p>
+            </div>
+            <div id="md-list" class="mt-4"></div>
+          </article>
+          <article class="card md:col-span-2" id="summary-card"></article>
+        </div>
       </div>
     </main>
   </div>

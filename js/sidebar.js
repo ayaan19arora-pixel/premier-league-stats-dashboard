@@ -5,6 +5,7 @@
 (() => {
 const NAV = [
   { title: 'Home', href: '/', icon: 'house' },
+  { title: 'Standings', href: '/standings.html', icon: 'list-ordered' },
   { type: 'separator' },
   { title: 'Teams', href: '/teams.html', icon: 'shield' },
   { title: 'Players', href: '/players.html', icon: 'user-round' },

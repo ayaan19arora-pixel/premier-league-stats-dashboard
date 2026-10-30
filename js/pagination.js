@@ -8,7 +8,8 @@
 //
 // A paged data table (sorts the full list, then shows one page; sorting jumps back to page 1):
 //   const t = Pagination.table(el, { ...DataTable options, rows, pageSize: 10, noun: 'players' });
-//   t.setRows(allRows)   // e.g. on season change (back to page 1)
+//   t.setRows(allRows)   // e.g. on season change (back to page 1); setRows(rows, { page: 3 }) keeps a page
+// Optional: page (start page), onSortChange(sort) and onPageChange(page) to remember the view; t.sort, t.page.
 // ← → move between pages while the control has focus.
 
 (() => {
@@ -126,11 +127,11 @@ function create(host, { count = 1, page = 1, label = 'Pagination', onChange } = 
 }
 
 // ---------- A data table with pages ----------
-function table(host, { rows = [], pageSize = 10, noun = 'rows', ...tableOpts } = {}) {
+function table(host, { rows = [], pageSize = 10, noun = 'rows', page: startPage = 1, onSortChange, onPageChange, ...tableOpts } = {}) {
   host.innerHTML = '<div class="pager-table"></div><div class="pager-footer"><p class="pager-info" aria-live="polite"></p><div class="pager-control"></div></div>';
   const info = host.querySelector('.pager-info');
   let all = rows;
-  let sort = tableOpts.defaultSort || null;
+  let sort = tableOpts.sort || tableOpts.defaultSort || null;
   let sorted = [];
 
   const pageRows = (p) => sorted.slice((p - 1) * pageSize, p * pageSize);
@@ -148,35 +149,41 @@ function table(host, { rows = [], pageSize = 10, noun = 'rows', ...tableOpts } =
   function show(p) {
     dt.setRows(pageRows(p));
     showInfo(p);
+    onPageChange?.(p);
   }
 
   sorted = DataTable.sortRows(all, tableOpts.columns, sort);
+  const first = Math.min(Math.max(1, startPage), pages());
   const dt = DataTable.create(host.querySelector('.pager-table'), {
     visibleRows: pageSize,
     ...tableOpts,
-    rows: pageRows(1),
+    rows: pageRows(first),
     onSortChange(next) {
       sort = next;
       sorted = DataTable.sortRows(all, tableOpts.columns, sort);
+      onSortChange?.(sort);
       pager.setCount(pages(), 1);
       show(1);
     },
   });
   const pager = create(host.querySelector('.pager-control'), {
     count: pages(),
+    page: first,
     label: `${tableOpts.label || 'Table'} pages`,
     onChange: show,
   });
-  showInfo(1);
+  showInfo(first);
 
   return {
-    setRows(next) {
+    setRows(next, { page = 1 } = {}) {
       all = next;
       sorted = DataTable.sortRows(all, tableOpts.columns, sort);
-      pager.setCount(pages(), 1);
-      show(1);
+      const p = Math.min(Math.max(1, page), pages());
+      pager.setCount(pages(), p);
+      show(p);
     },
     get page() { return pager.page; },
+    get sort() { return sort; },
   };
 }
 

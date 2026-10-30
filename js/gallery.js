@@ -585,4 +585,52 @@
   loadScorers();
   addEventListener('seasonchange', load);
   load();
+  // ---------- Slider demo: the leader after any matchday ----------
+  let slider = null;
+  let sliderRows = null;
+
+  async function showSlider() {
+    const { teams } = await getData();
+    sliderRows ??= await fetch('/data/computed/position_by_matchday.json').then((r) => r.json());
+    const season = Season.get();
+    const rows = sliderRows.filter((r) => r.season === season);
+    const last = Math.max(1, ...rows.map((r) => r.matchday));
+    const leaderAt = (md) => {
+      const top = rows.find((r) => r.matchday === md && r.position === 1);
+      const t = top && teams[top.teamId];
+      document.getElementById('demo-slider-leader').innerHTML = t
+        ? `${Avatar.crest({ src: t.crest, name: t.shortName, size: 40 })}<span><span class="block text-xs text-muted">Top after matchday ${md}</span><span class="font-display text-2xl font-bold">${t.shortName}</span> <span class="text-sm text-muted tabular-nums">${top.points} pts</span></span>`
+        : '';
+    };
+    if (!slider) {
+      slider = Slider.create(document.getElementById('demo-slider'), {
+        label: 'Table after', min: 1, max: last, value: last, showSteps: true,
+        format: (v) => `Matchday ${v}`, onChange: leaderAt,
+      });
+    } else {
+      slider.setBounds({ min: 1, max: last, value: last });
+    }
+    leaderAt(last);
+  }
+  showSlider();
+  addEventListener('seasonchange', showSlider);
+  // ---------- Bump chart demo: club positions across the three seasons ----------
+  (async () => {
+    const { teams, standings } = await getData();
+    const colourOf = { red: '#E5484D', black: '#7D8592', white: '#E3E6EB', claret: '#B8456E', 'sky blue': '#7CC4F0', blue: '#3E7BFA', 'royal blue': '#4F74FF', 'navy blue': '#6079D6', orange: '#F28C28', gold: '#F5C542' };
+    const seasons = Season.SEASONS;
+    const last = seasons[seasons.length - 1];
+    const ids = standings.filter((s) => s.season === last && s.type === 'total').sort((a, b) => a.position - b.position).map((s) => s.teamId);
+    const series = ids.map((id) => {
+      const t = teams[id];
+      return {
+        id, name: t.shortName, icon: t.crest,
+        color: (t.colors || []).map((c) => colourOf[c.toLowerCase()]).find(Boolean) || '#86B1EA',
+        ranks: seasons.map((s) => standings.find((x) => x.season === s && x.type === 'total' && x.teamId === id)?.position ?? null),
+      };
+    });
+    BumpChart.create(document.getElementById('demo-bump'), {
+      label: 'Club positions by season', periods: seasons.map(Season.label), series, maxRank: 20, visible: ids.slice(0, 5),
+    });
+  })();
 })();

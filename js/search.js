@@ -20,6 +20,7 @@
 
   const PAGES = [
     { name: 'Home', href: '/', icon: 'house' },
+    { name: 'Standings', href: '/standings.html', icon: 'list-ordered' },
     { name: 'Teams', href: '/teams.html', icon: 'shield' },
     { name: 'Players', href: '/players.html', icon: 'user-round' },
     { name: 'Matches', href: '/matches.html', icon: 'calendar-days' },

@@ -45,6 +45,8 @@ Status: `todo` → `picked` (user sent it) → `built` → `approved`.
 | 18 | Match / fixture list | Lists | Results and upcoming fixtures. Built from 21st.dev "Timeline" by kuratlielia, with the slide-in from "Animated List" by rmahammad (`js/matches.js`) | approved (fit on smaller screens to fix in the responsive pass) |
 | 19 | Progress bar | Progress | Fixture difficulty, minutes played, share of team goals. Combines 21st.dev "Progress" by edwinvakayil (bar + ring) and the segmented "Progress Bar" by jatin-yadav05 (`js/progress.js`) | approved |
 | 20 | Pagination | Paginations | Long player tables. Built from 21st.dev "Pagination" by ddoemonn, plus the "Showing 1–10 of N" line from anubra266 (`js/pagination.js`) | approved |
+| 21 | Slider | Sliders | The table after any matchday (Standings). Built from 21st.dev "Slider" by micka_design, Steps demo, single value only (`js/slider.js`) | approved |
+| 22 | Bump chart | Charts | Club positions across seasons (Season comparison). Built from 21st.dev "Bump Chart" by starc007; the download only had the wrapper, so the plot, legend and tooltip were rebuilt from its description and demo (`js/bump.js`) | approved |
 
 ## Charts
 

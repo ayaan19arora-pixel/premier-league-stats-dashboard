@@ -35,6 +35,10 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/h2h.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -44,7 +48,23 @@
         <header class="flex flex-wrap items-center justify-between gap-4">
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Head-to-head</h1>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <p class="mt-4 max-w-prose text-muted">Pick two clubs to see how they've done against each other across the three seasons.</p>
+
+        <div class="h2h-pickers mt-10">
+          <div id="pick-a" class="h2h-pick"></div>
+          <span class="h2h-vs font-display text-3xl font-bold text-muted" aria-hidden="true">v</span>
+          <div id="pick-b" class="h2h-pick"></div>
+        </div>
+
+        <div id="h2h-empty" class="mt-6"></div>
+
+        <div id="h2h-content" class="bento mt-6" hidden>
+          <article class="card h2h-banner md:col-span-6" id="h2h-banner"></article>
+          <article class="card md:col-span-3" id="h2h-meetings"></article>
+          <article class="card md:col-span-3" id="h2h-stats"></article>
+          <article class="card md:col-span-3" id="h2h-scorers"></article>
+          <article class="card md:col-span-3" id="h2h-next"></article>
+        </div>
       </div>
     </main>
   </div>

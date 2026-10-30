@@ -16,8 +16,10 @@
 //       { id: 'goals', header: 'Goals', width: '72px', align: 'end', numeric: true, value: (r) => r.goals },
 //     ],
 //     defaultSort: { columnId: 'goals', direction: 'desc' },
+//     sort: { columnId: 'mins', direction: 'asc' },   // optional: start sorted differently (e.g. a remembered sort)
 //     rowHeight: 56,
 //     visibleRows: 8,                    // height of the scroll window, in rows
+//     maxHeight: 'max(300px, calc(100dvh - 300px))',  // optional CSS height instead (e.g. to fit the window)
 //     minWidth: 560,                     // below this width the table scrolls sideways
 //   });
 //   t.setRows(newRows);                  // e.g. when the season changes (rows re-reveal)
@@ -85,7 +87,7 @@
 
   function create(host, opts) {
     const o = { rowHeight: 52, visibleRows: 8, defaultSort: null, minWidth: 0, ...opts };
-    const state = { rows: o.rows || [], sort: o.defaultSort, active: null, selected: null, settle: null };
+    const state = { rows: o.rows || [], sort: o.sort || o.defaultSort, active: null, selected: null, settle: null };
     const template = o.columns.map((c) => c.width || 'minmax(0, 1fr)').join(' ');
     const sortable = (c) => c.sortable !== false;
 
@@ -156,7 +158,7 @@
       });
       const n = state.rows.length || 1;
       inner.style.height = `${n * o.rowHeight}px`;
-      body.style.maxHeight = `${o.visibleRows * o.rowHeight}px`;
+      body.style.maxHeight = o.maxHeight || `${o.visibleRows * o.rowHeight}px`;
       body.scrollTop = 0;
       lines.innerHTML = Array.from({ length: Math.max(0, state.rows.length - 1) }, (_, i) =>
         `<div class="absolute inset-x-2 border-t border-line" style="top:${(i + 1) * o.rowHeight}px"></div>`).join('');

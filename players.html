@@ -35,6 +35,14 @@
   <script src="/js/profile.js" defer></script>
   <script src="/js/matches.js" defer></script>
   <script src="/js/progress.js" defer></script>
+  <script src="/js/slider.js" defer></script>
+  <script src="/js/bump.js" defer></script>
+  <script src="/js/skeleton.js" defer></script>
+  <script src="/js/empty.js" defer></script>
+  <script src="/js/table.js" defer></script>
+  <script src="/js/pagination.js" defer></script>
+  <script src="/vendor/apexcharts/apexcharts.min.js" defer></script>
+  <script src="/js/players.js" defer></script>
 </head>
 <body class="min-h-dvh">
   <div class="flex min-h-dvh">
@@ -45,7 +53,64 @@
           <h1 class="font-display text-6xl font-extrabold leading-none md:text-7xl">Players</h1>
           <div data-season-switcher></div>
         </header>
-        <p class="mt-4 max-w-prose text-muted">This page is coming soon.</p>
+        <!-- No player picked: every player in the season -->
+        <div id="list-view" hidden>
+          <p id="list-intro" class="mt-4 max-w-prose text-muted">Everyone who played in the league this season.</p>
+          <div class="card mt-10">
+            <div class="player-filters">
+              <div>
+                <p id="pos-label" class="mb-1.5 text-xs font-semibold text-muted">Position</p>
+                <div id="pos-filter" class="pos-filter" role="radiogroup" aria-labelledby="pos-label"></div>
+              </div>
+              <div id="club-filter" class="player-filter-club"></div>
+              <div class="player-filter-name">
+                <label for="name-filter" class="mb-1.5 block text-xs font-semibold text-muted">Name</label>
+                <div class="name-filter">
+                  <i data-lucide="search" class="size-4 shrink-0 text-muted" aria-hidden="true"></i>
+                  <input id="name-filter" type="search" placeholder="Search players" autocomplete="off" spellcheck="false">
+                </div>
+              </div>
+            </div>
+            <div id="players-table" class="mt-6"></div>
+            <div id="players-empty" hidden></div>
+          </div>
+        </div>
+
+        <!-- One player -->
+        <div id="player-view" hidden>
+          <a id="back-link" href="/players.html" class="home-link mt-4 inline-flex items-center gap-1.5 text-sm"><i data-lucide="arrow-left" class="size-4"></i>All players</a>
+          <div id="player-missing" class="mt-8" hidden></div>
+
+          <div id="player-content" class="bento mt-6">
+            <article class="card md:col-span-6" id="player-profile"></article>
+
+            <article class="card md:col-span-6">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 class="font-display text-3xl font-bold">Match by match</h2>
+                <p class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+                  <span class="flex items-center gap-1.5"><span class="size-2.5 rounded-sm bg-accent"></span>FPL points</span>
+                  <span class="flex items-center gap-1.5"><span class="chart-key is-goal">G</span>Goals</span>
+                  <span class="flex items-center gap-1.5"><span class="chart-key is-assist">A</span>Assists</span>
+                </p>
+              </div>
+              <div id="match-chart" class="team-chart mt-2" role="img"></div>
+            </article>
+
+            <article class="card md:col-span-6" id="player-numbers"></article>
+
+            <article class="card md:col-span-6">
+              <h2 class="font-display text-3xl font-bold">Match log</h2>
+              <p id="log-sub" class="mt-1 text-sm text-muted">Every league game this season</p>
+              <div id="match-log" class="mt-4"></div>
+            </article>
+
+            <article class="card md:col-span-6">
+              <h2 class="font-display text-3xl font-bold">Career</h2>
+              <p class="mt-1 text-sm text-muted">The three seasons in the data, club by club</p>
+              <div id="career" class="career mt-6"></div>
+            </article>
+          </div>
+        </div>
       </div>
     </main>
   </div>
