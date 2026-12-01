@@ -1,5 +1,7 @@
 # Premier League stats dashboard
 
+@AGENTS.md (coding guidelines)
+
 A dashboard for Premier League stats over three seasons: 2024/25, 2025/26 and the current 2026/27 (in progress). The data pipeline is finished. The next job is building the dashboard UI on top of it.
 
 The user is practising building with AI: they describe what they want and Claude builds it. Explain choices simply, keep updates short, and check in before big design decisions. The user will share design references (screenshots or sites) for the look.
