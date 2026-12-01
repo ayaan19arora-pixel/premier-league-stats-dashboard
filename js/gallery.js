@@ -470,7 +470,7 @@
       });
       document.getElementById('pg-diff-title').textContent = `${leader.shortName}'s last 5, FPL difficulty`;
     }
-    const toneFor = (d) => (d <= 2 ? 'win' : d >= 4 ? 'loss' : 'accent');
+    const toneFor = (d) => (d <= 2 ? 'win' : d >= 4 ? 'loss' : 'draw');
 
     if (!pg) {
       pg = {

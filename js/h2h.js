@@ -272,7 +272,7 @@
       return;
     }
     const f = d.difficulty[m.id];
-    const tone = (n) => (n <= 2 ? 'win' : n >= 4 ? 'loss' : 'accent');
+    const tone = (n) => (n <= 2 ? 'win' : n >= 4 ? 'loss' : 'draw');
     const diff = (id) => (f ? (id === m.homeTeamId ? f.homeDifficulty : f.awayDifficulty) : null);
     el.innerHTML = `
       <h2 class="font-display text-3xl font-bold">Next meeting</h2>

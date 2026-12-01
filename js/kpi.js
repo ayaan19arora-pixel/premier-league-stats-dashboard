@@ -11,7 +11,8 @@
 //        data: [{ label: 'MD1', value: 3 }, …],   oldest first
 //        aggregate: 'last',                        'last' (running totals) | 'sum' | 'average'
 //        delta: 'change',                          'change' (vs previous point) | 'percent' | a number | false
-//        deltaLabel: (prev) => `since ${prev.label}`,
+//        deltaLabel: (prev, last) => `since ${prev.label}`,
+//        deltaStyle: 'arrow',                      'arrow' (▲2) | 'sign' (+2, for counts that only add up, like goals)
 //        goal: 84, goalLabel: 'of last season's title-winning total',
 //        sparkline: 'area',                        'area' | 'line' | 'bars'
 //        trend: 'accent',                          'accent' | 'semantic' (green up, red down)
@@ -103,7 +104,7 @@
     const good = o.upIsGood ? up : !up;
     const lineColor = o.trend === 'semantic' ? (good ? COLORS.win : COLORS.loss) : COLORS.accent;
     const pillColor = o.trend === 'semantic' ? lineColor : change === 0 ? COLORS.muted : good ? COLORS.accent : COLORS.muted;
-    const deltaLabel = o.deltaLabel && n > 1 ? o.deltaLabel(o.data[n - 2]) : '';
+    const deltaLabel = o.deltaLabel && n > 1 ? o.deltaLabel(o.data[n - 2], o.data[n - 1]) : '';
     const id = `kpi${++uid}`;
 
     host.classList.add('kpi');
@@ -121,7 +122,7 @@
           <div class="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
             <span class="kpi-pill inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-[11px] font-semibold tabular-nums"
                   style="color:${pillColor};background:color-mix(in oklab, ${pillColor} 15%, transparent)">
-              ${change === 0 ? 'No change' : `<svg viewBox="0 0 10 10" class="size-2.5 ${up ? '' : 'rotate-180'}" fill="currentColor" aria-hidden="true"><path d="M5 1.5 9 7.5H1z"/></svg>
+              ${change === 0 ? 'No change' : o.deltaStyle === 'sign' ? `${up ? '+' : '−'}${changeText}` : `<svg viewBox="0 0 10 10" class="size-2.5 ${up ? '' : 'rotate-180'}" fill="currentColor" aria-hidden="true"><path d="M5 1.5 9 7.5H1z"/></svg>
               <span class="sr-only">${up ? 'up' : 'down'}</span>${changeText}`}
             </span>
             ${deltaLabel ? `<span class="text-muted">${esc(deltaLabel)}</span>` : ''}

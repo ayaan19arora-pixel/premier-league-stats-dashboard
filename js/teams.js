@@ -216,7 +216,7 @@
     biggest('ov-loss', 'Biggest defeat', 'biggestDefeat', 'No defeats yet this season.');
   }
 
-  const toneFor = (n) => (n <= 2 ? 'win' : n >= 4 ? 'loss' : 'accent');
+  const toneFor = (n) => (n <= 2 ? 'win' : n >= 4 ? 'loss' : 'draw');
 
   function nextFixtures() {
     const run = d.fixtureRun.find((r) => r.season === ctx.season && r.teamId === ctx.t.id);
@@ -279,7 +279,6 @@
     el.innerHTML = `
       <h2 class="font-display text-3xl font-bold">Form</h2>
       <p class="mt-1 text-sm text-muted">${ctx.finished ? 'Last five games of the season' : 'Last five games'}, oldest to newest</p>
-      <div class="mt-4">${list.length ? Badge.formRow(list) : ''}</div>
       <ul class="mt-4 flex flex-col">${[...ids].reverse().map((id) => {
         const m = d.matchById[id];
         if (!m) return '';
@@ -326,8 +325,8 @@
     el.innerHTML = `
       <h2 class="font-display text-3xl font-bold">Home and away</h2>
       <div class="mt-3 flex items-center justify-between text-sm font-semibold">
-        <span class="flex items-center gap-2"><span class="size-2.5 rounded-full" style="background:${c.home}"></span>Home <span class="font-normal text-muted">(${s.home.played})</span></span>
-        <span class="flex items-center gap-2"><span class="font-normal text-muted">(${s.away.played})</span>Away<span class="size-2.5 rounded-full" style="background:${c.away}"></span></span>
+        <span class="flex items-center gap-2"><span class="size-2.5 rounded-full" style="background:${c.home}"></span>Home <span class="font-normal text-muted">${s.home.played} ${s.home.played === 1 ? 'game' : 'games'}</span></span>
+        <span class="flex items-center gap-2"><span class="font-normal text-muted">${s.away.played} ${s.away.played === 1 ? 'game' : 'games'}</span>Away<span class="size-2.5 rounded-full" style="background:${c.away}"></span></span>
       </div>
       <dl class="mirror mt-3">${rows.map(([label, h, a]) => {
         const max = Math.max(h, a, 1);
@@ -349,6 +348,8 @@
       ['winless', 'games without a win', 'loss'], ['failedToScore', 'games without scoring', 'loss'],
     ];
     const runs = s ? names.filter(([k]) => s[k]?.current >= 2).map(([k, text, tone]) => ({ n: s[k].current, text, tone })) : [];
+    // The good runs' longest this season, so the card says something even with no run going.
+    const bests = s ? names.slice(0, 4).filter(([k]) => s[k]?.longest >= 2).map(([k, text]) => ({ n: s[k].longest, text })) : [];
     $('ov-streaks').innerHTML = `
       <h2 class="font-display text-3xl font-bold">${ctx.finished ? 'Runs at the end' : 'Current runs'}</h2>
       <p class="mt-1 text-sm text-muted">${ctx.finished ? 'Going into the summer' : 'Still going'}, two games or more</p>
@@ -357,7 +358,11 @@
           <span class="streak-num font-display text-4xl font-bold leading-none tabular-nums" data-tone="${r.tone}">${r.n}</span>
           <span class="text-sm">${r.text}</span>
         </li>`).join('') : '<li class="text-sm text-muted">No runs of two or more right now.</li>'}
-      </ul>`;
+      </ul>
+      ${bests.length ? `<h3 class="mt-6 text-xs font-semibold text-muted">Season bests</h3>
+      <ul class="mt-2 flex flex-col gap-1.5">${bests.map((b) => `
+        <li class="flex items-baseline gap-3 text-sm"><span class="w-6 text-right font-semibold tabular-nums">${b.n}</span><span class="text-muted">${b.text}</span></li>`).join('')}
+      </ul>` : ''}`;
   }
 
   function biggest(id, title, key, none) {
@@ -494,17 +499,17 @@
     const pts = rank(season, (x) => x.points);
     KpiCard.render($('st-points'), {
       title: 'Points', description: `${rankText(pts)} in the league${so}`,
-      data: series('points'), aggregate: 'last', delta: 'change', deltaLabel: (prev) => `since ${prev.label}`,
+      data: series('points'), aggregate: 'last', delta: 'change', deltaStyle: 'sign', deltaLabel: (prev, last) => `in ${last.label.replace('MD', 'matchday ')}`,
     });
     const gf = rank(season, (x) => x.gf);
     KpiCard.render($('st-gf'), {
       title: 'Goals scored', description: `${rankText(gf)} in the league${so}`,
-      data: series('gf'), aggregate: 'last', delta: 'change', deltaLabel: (prev) => `since ${prev.label}`,
+      data: series('gf'), aggregate: 'last', delta: 'change', deltaStyle: 'sign', deltaLabel: (prev, last) => `in ${last.label.replace('MD', 'matchday ')}`,
     });
     const ga = rank(season, (x) => x.ga, false);
     KpiCard.render($('st-ga'), {
       title: 'Goals conceded', description: `${rankText(ga)} in the league${so}`,
-      data: series('ga'), aggregate: 'last', delta: 'change', deltaLabel: (prev) => `since ${prev.label}`, upIsGood: false,
+      data: series('ga'), aggregate: 'last', delta: 'change', deltaStyle: 'sign', deltaLabel: (prev, last) => `in ${last.label.replace('MD', 'matchday ')}`, upIsGood: false,
     });
 
     const items = [

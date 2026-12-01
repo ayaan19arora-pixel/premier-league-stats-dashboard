@@ -35,6 +35,10 @@
 /* ---------- Sidebar ---------- */
 /* Widths for the two states. JS animates between them with a spring. */
 :root { --sidebar-collapsed: 92px; --sidebar-expanded: 268px; }
+/* A faint light edge on every club crest, so dark ones (Tottenham's navy) read on the dark cards.
+   Zero specificity: crest styles with their own filter add var(--crest-edge) themselves. */
+:root { --crest-edge: drop-shadow(0 0 1px rgb(255 255 255 / 0.7)) drop-shadow(0 0 4px rgb(255 255 255 / 0.12)); }
+:where(img[src*="crests.football-data.org"]) { filter: var(--crest-edge); }
 
 #sidebar { width: var(--sidebar-collapsed); }
 html[data-sidebar="expanded"] #sidebar { width: var(--sidebar-expanded); }
@@ -265,7 +269,7 @@ html[data-sidebar="expanded"] #sidebar .sidebar-toggle svg { transform: scaleX(-
 }
 /* Team: the crest floats (never cropped), so it keeps some space under it */
 .profile-figure-crest { aspect-ratio: auto; display: grid; place-items: center; padding: 8px 0 28px; }
-.profile-figure-crest img { width: min(46cqi, 220px); height: auto; filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.55)); }
+.profile-figure-crest img { width: min(46cqi, 220px); height: auto; filter: var(--crest-edge) drop-shadow(0 18px 30px rgb(0 0 0 / 0.55)); }
 .profile-figure-crest::before { inset: 0 10%; }
 
 /* Wide cards: text column on the left, photo on the right standing on the bottom edge */
@@ -700,16 +704,16 @@ html.js .bento > * { opacity: 0; }
 .club-tile {
   position: relative;
   display: flex;
-  min-height: 210px;
+  min-height: 150px;
   flex-direction: column;
   align-items: flex-start;
-  gap: 16px;
+  gap: 12px;
   transition: transform 200ms ease;
 }
 .club-tile:hover { transform: scale(0.98); }
 .club-tile:active { transform: scale(0.97); }
 .club-tile:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
-.club-tile-crest { width: 72px; height: 72px; object-fit: contain; filter: drop-shadow(0 10px 22px rgb(0 0 0 / 0.5)); }
+.club-tile-crest { width: 56px; height: 56px; object-fit: contain; filter: var(--crest-edge) drop-shadow(0 10px 22px rgb(0 0 0 / 0.5)); }
 .club-tile-pos {
   position: absolute;
   top: 20px;
