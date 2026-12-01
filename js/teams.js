@@ -452,10 +452,12 @@
         </a>`;
     });
 
+    // Same naming as the Players list: the usual short name, with the full name under it.
+    const shortName = (r) => r.displayName || r.photo?.displayName || r.name;
     const columns = [
       {
         id: 'player', header: 'Player', width: 'minmax(200px, 2.4fr)', value: (r) => r.name,
-        cell: (r) => `<a href="/players.html?player=${r.fplCode}&season=${Season.get()}" class="squad-player-link">${DataTable.person({ name: r.name, photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
+        cell: (r) => `<a href="/players.html?player=${r.fplCode}&season=${Season.get()}" class="squad-player-link">${DataTable.person({ name: shortName(r), sub: esc(shortName(r) !== r.name ? r.name : ''), photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
       },
       { id: 'pos', header: 'Pos', width: '64px', value: (r) => ['GK', 'DEF', 'MID', 'FWD'].indexOf(r.positionGroup), cell: (r) => DataTable.badge(r.positionGroup || '?', 'muted') },
       { id: 'apps', header: 'Apps', width: '64px', align: 'end', numeric: true, value: (r) => r.appearances },

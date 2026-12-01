@@ -52,7 +52,7 @@
   let paged = null;
   let clubPick = null;
   const PAGE_SIZE = 50;
-  const DEFAULT_SORT = { columnId: 'mins', direction: 'desc' };
+  const DEFAULT_SORT = { columnId: 'fpl', direction: 'desc' };
 
   // The list view is kept in the address (?sort=goals&dir=desc&page=2&pos=FWD&club=65&q=haa),
   // so going back from a player, or the "All players" link, returns to the same sort, filters and page.
@@ -393,18 +393,27 @@
 
   function numbers(ps, season) {
     const gk = ps.positionGroup === 'GK';
+    // The header already shows goals, assists, apps and FPL points (or clean sheets and saves for keepers),
+    // so this card leads with what it doesn't: expected numbers, minutes and bonus.
+    const vsExpected = (actual, expected, noun) => {
+      const diff = actual - expected;
+      const gap = Math.abs(diff).toFixed(1);
+      return `${actual} ${noun}${actual === 1 ? '' : 's'}, ${gap === '0.0' ? 'as expected' : `${gap} ${diff > 0 ? 'more' : 'fewer'} than expected`}`;
+    };
+    const minutes = ['Minutes', ps.minutes, `${ps.starts} starts in ${ps.appearances} apps`, rank(season, (p) => p.minutes), null];
+    const bonus = ['Bonus points', ps.bonus, `Part of ${ps.fplPoints} FPL points`, rank(season, (p) => p.bonus), 'Extra FPL points (up to 3 a game) for the best performers in each match.'];
     const items = gk ? [
-      ['Clean sheets', ps.cleanSheets, `${ps.goalsConceded} conceded`, rank(season, (p) => (p.positionGroup === 'GK' ? p.cleanSheets : -1)).replace('in the league', 'among keepers'), 'Games where they played and the team conceded none.'],
-      ['Saves', ps.saves, `${ps.penaltiesSaved} penalt${ps.penaltiesSaved === 1 ? 'y' : 'ies'} saved`, rank(season, (p) => (p.positionGroup === 'GK' ? p.saves : -1)).replace('in the league', 'among keepers'), 'Shots stopped.'],
-      ['Minutes', ps.minutes, `${ps.starts} starts in ${ps.appearances} apps`, rank(season, (p) => p.minutes), null],
       ['Goals conceded per game', ps.appearances ? (ps.goalsConceded / ps.appearances).toFixed(1) : '0', `xGC ${ps.xGC.toFixed(1)}`, '', 'Expected goals conceded (xGC): how many goals the chances against them would usually produce.'],
+      ['Penalties saved', ps.penaltiesSaved, `${ps.goalsConceded} conceded in all`, '', null],
+      minutes,
+      bonus,
     ] : [
-      ['Goals', ps.goals, `xG ${ps.xG.toFixed(1)}`, rank(season, (p) => p.goals), 'Expected goals (xG): how many goals their chances would usually produce.'],
-      ['Assists', ps.assists, `xA ${ps.xA.toFixed(1)}`, rank(season, (p) => p.assists), 'Expected assists (xA): how many assists their passes would usually produce.'],
-      ['Minutes', ps.minutes, `${ps.starts} starts in ${ps.appearances} apps`, rank(season, (p) => p.minutes), null],
+      ['xG', ps.xG.toFixed(1), vsExpected(ps.goals, ps.xG, 'goal'), rank(season, (p) => p.xG), 'Expected goals (xG): how many goals their chances would usually produce.'],
+      ['xA', ps.xA.toFixed(1), vsExpected(ps.assists, ps.xA, 'assist'), rank(season, (p) => p.xA), 'Expected assists (xA): how many assists their passes would usually produce.'],
+      minutes,
       ps.positionGroup === 'DEF'
         ? ['Clean sheets', ps.cleanSheets, `${ps.goalsConceded} conceded while on`, rank(season, (p) => (p.positionGroup === 'DEF' ? p.cleanSheets : -1)).replace('in the league', 'among defenders'), 'Games where they played 60+ minutes and the team conceded none.']
-        : ['FPL points', ps.fplPoints, `${ps.bonus} bonus`, rank(season, (p) => p.fplPoints), 'Fantasy Premier League points: a single score for everything they did on the pitch.'],
+        : bonus,
     ];
     $('player-numbers').innerHTML = `
       <h2 class="font-display text-3xl font-bold">Season numbers</h2>
