@@ -195,7 +195,7 @@
       update(next) {
         o = { ...o, ...next };
         if (next.visible) visible = new Set(next.visible);
-        drawnBefore.clear();
+        if (next.periods) drawnBefore.clear(); // a recolour alone doesn't replay the lines
         buildLegend();
         draw();
       },

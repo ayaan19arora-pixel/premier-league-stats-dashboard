@@ -15,7 +15,35 @@
     red: '#E5484D', black: '#7D8592', white: '#E3E6EB', claret: '#B8456E', 'sky blue': '#7CC4F0',
     blue: '#3E7BFA', 'royal blue': '#4F74FF', 'navy blue': '#6079D6', orange: '#F28C28', gold: '#F5C542',
   };
-  const clubColour = (t) => (t.colors || []).map((c) => CLUB_COLOURS[c.toLowerCase()]).find(Boolean) || '#86B1EA';
+  const clubColours = (t) => (t.colors || []).map((c) => c.toLowerCase()).filter((c) => CLUB_COLOURS[c]);
+  // Shades that look alike on the chart count as one colour.
+  const FAMILY = { 'royal blue': 'blue', 'navy blue': 'blue' };
+  // Spares for when every colour a club has is already on the chart (9 clubs are red and white).
+  const SPARES = ['#2DD4BF', '#F5C542', '#F28C28', '#A78BFA', '#F472B6', '#A3E635'];
+
+  // Each club on the chart keeps its colour while it stays on; a club switched on takes its first colour
+  // no other shown club has, then its second, then a spare.
+  const assigned = new Map();   // teamId -> hex, for the clubs on the chart
+  function colourFor(id, taken) {
+    const own = clubColours(team(id));
+    const name = own.find((c) => !taken.has(FAMILY[c] || c));
+    if (name) return { hex: CLUB_COLOURS[name], key: FAMILY[name] || name };
+    const spare = SPARES.find((c) => !taken.has(c));
+    return spare ? { hex: spare, key: spare } : { hex: CLUB_COLOURS[own[0]] || '#86B1EA', key: null };
+  }
+  function recolour(series, visibleIds) {
+    const on = new Set(visibleIds);
+    [...assigned.keys()].forEach((id) => { if (!on.has(id)) assigned.delete(id); });
+    const keyOf = (hex) => Object.keys(CLUB_COLOURS).find((n) => CLUB_COLOURS[n] === hex);
+    const taken = new Set([...assigned.values()].map((hex) => { const n = keyOf(hex); return n ? (FAMILY[n] || n) : hex; }));
+    series.filter((s) => on.has(s.id) && !assigned.has(s.id)).forEach((s) => {
+      const c = colourFor(s.id, taken);
+      assigned.set(s.id, c.hex);
+      if (c.key) taken.add(c.key);
+    });
+    // Clubs not on the chart show the colour they'd get if switched on next.
+    return series.map((s) => ({ ...s, color: assigned.get(s.id) || colourFor(s.id, taken).hex }));
+  }
 
   const ALL = Season.SEASONS;
   const fromUrl = (new URLSearchParams(location.search).get('s') || '').split(',').map(Number).filter((s) => ALL.includes(s));
@@ -72,7 +100,7 @@
     // Legend order: the latest chosen season's table, then clubs not in it.
     const order = (id) => posIn(last, id)?.position ?? 100 + (chosen.map((s) => posIn(s, id)?.position).find((p) => p != null) ?? 0);
     return ids.sort((x, y) => order(x) - order(y)).map((id) => ({
-      id, name: team(id).shortName, icon: team(id).crest, color: clubColour(team(id)),
+      id, name: team(id).shortName, icon: team(id).crest,
       ranks: chosen.map((s) => posIn(s, id)?.position ?? null),
     }));
   }
@@ -86,10 +114,15 @@
   }
 
   function drawBump() {
-    const series = bumpSeries();
-    const available = new Set(series.map((x) => x.id));
+    const plain = bumpSeries();
+    const available = new Set(plain.map((x) => x.id));
     const visible = (shownIds || topSix()).filter((id) => available.has(id));
-    const opts = { label: 'Club positions by season', periods: chosen.map(label), series, maxRank: 20, fit: true, height: 300, visible, onChange: (ids) => { shownIds = ids; } };
+    const series = recolour(plain, visible);
+    const onChange = (ids) => {
+      shownIds = ids;
+      bump.update({ series: recolour(plain, ids), visible: ids });
+    };
+    const opts = { label: 'Club positions by season', periods: chosen.map(label), series, maxRank: 20, fit: true, height: 300, visible, onChange };
     if (!bump) bump = BumpChart.create($('bump'), opts);
     else bump.update(opts);
     shownIds = visible;
@@ -181,6 +214,11 @@
           }).join('')}
         </div>
       </div>`;
+    // Fade the bottom edge while more clubs are hidden below.
+    const box = $('ppg').querySelector('.ppg-scroll');
+    const more = () => box.toggleAttribute('data-more', box.scrollHeight - box.clientHeight - box.scrollTop > 2);
+    box.addEventListener('scroll', more, { passive: true });
+    more();
   }
 
   // ======================================================================
