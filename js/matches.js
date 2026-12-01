@@ -9,6 +9,7 @@
 //   teams,                            // { [teamId]: team } from teams.json
 //   referees,                         // optional { [id]: referee } for the details
 //   difficulty,                       // optional { [matchId]: fixture_difficulty row } for the details
+//   showDifficulty: true,             // optional: FPL difficulty chip (1–5) beside each club on upcoming matches
 //   teamId,                           // optional: one team's view (W/D/L markers, their name in bold)
 //   order: 'newest' | 'oldest',       // results newest first, fixtures oldest first (default)
 //   maxHeight: 480,                   // optional: scroll inside the box
@@ -62,11 +63,12 @@ function create(host, opts = {}) {
     return `<span class="matchlist-marker ${m.finished ? 'is-played' : 'is-upcoming'}"></span>`;
   }
 
-  function side(id, align) {
+  function side(id, align, fd) {
     const t = team(id);
+    const chip = fd ? `<span class="matchlist-fd" data-fd="${fd}" data-tooltip="FPL difficulty for ${esc(t.shortName)}: ${fd} of 5">${fd}</span>` : '';
     const crest = Avatar.crest({ src: t.crest, name: t.shortName, size: 24 });
     const name = `<span class="matchlist-team ${o.teamId === id ? 'is-focus' : ''}"><span class="matchlist-name">${esc(t.shortName)}</span><span class="matchlist-tla" aria-hidden="true">${esc(t.tla || t.shortName.slice(0, 3).toUpperCase())}</span></span>`;
-    return `<span class="matchlist-side is-${align}">${align === 'home' ? name + crest : crest + name}</span>`;
+    return `<span class="matchlist-side is-${align}">${align === 'home' ? chip + name + crest : crest + name + chip}</span>`;
   }
 
   function detail(m) {
@@ -81,6 +83,11 @@ function create(host, opts = {}) {
     return `<dl class="matchlist-facts">${bits.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
   }
 
+  function fdFor(m, where) {
+    const fd = o.showDifficulty && !m.finished && o.difficulty[m.id];
+    return fd ? fd[`${where}Difficulty`] : null;
+  }
+
   function row(m, last) {
     const id = `${host.id || 'ml'}-${++uid}`;
     const t = new Date(m.date);
@@ -93,7 +100,7 @@ function create(host, opts = {}) {
       ${last ? '' : '<span class="matchlist-segment" aria-hidden="true"></span>'}
       <div class="matchlist-content">
         <button type="button" class="matchlist-trigger" aria-expanded="${open.has(m.id)}" aria-controls="${id}" aria-label="${esc(label)}">
-          ${side(m.homeTeamId, 'home')}${centre}${side(m.awayTeamId, 'away')}
+          ${side(m.homeTeamId, 'home', fdFor(m, 'home'))}${centre}${side(m.awayTeamId, 'away', fdFor(m, 'away'))}
           <span class="matchlist-status">${m.finished ? 'FT' : `MD ${m.matchday}`}</span>
           <span class="matchlist-chevron">${chevron}</span>
         </button>

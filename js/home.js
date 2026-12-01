@@ -49,7 +49,7 @@
 
     $('home-intro').textContent = finished
       ? `How ${Season.label(season)} finished.`
-      : `${Season.label(season)} so far. This season is still being played, so the numbers are partial.`;
+      : `${Season.label(season)} so far.`;
 
     showLeader(d, table, finished, season);
     showTable(d, table, season);
@@ -74,7 +74,6 @@
     fitName();
     $('leader-crest').src = t.crest;
     $('leader-crest').alt = '';
-    $('leader-watermark').src = t.crest;
     const link = $('leader-link');
     link.href = `/teams.html?team=${t.id}`;
     link.setAttribute('aria-label', `${t.shortName} team page`);
@@ -83,8 +82,8 @@
     const rival = second ? d.teams[second.teamId].shortName : '2nd';
     if (second && gap === 0) {
       // Level on points: show the goal difference that puts them top.
-      $('leader-gap-label').textContent = `Level with ${rival}`;
-      $('leader-gap').innerHTML = `${signed(top.goalDifference - second.goalDifference)} <span class="text-lg text-muted">GD</span>`;
+      $('leader-gap-label').textContent = `Ahead of ${rival} on GD`;
+      $('leader-gap').textContent = signed(top.goalDifference - second.goalDifference);
     } else {
       $('leader-gap-label').textContent = `Points ahead of ${rival}`;
       $('leader-gap').textContent = signed(gap);
@@ -124,10 +123,8 @@
 
   // ---------- Top scorers ----------
   function showScorers(d, season) {
-    const top = d.scorers
-      .filter((s) => s.season === season)
-      .sort((a, b) => a.rank - b.rank)
-      .slice(0, 5);
+    const all = d.scorers.filter((s) => s.season === season);
+    const top = [...all].sort((a, b) => a.rank - b.rank).slice(0, 5);
     if (!top.length) {
       Skeleton.fill($('home-scorers'), '<div class="home-empty"></div>');
       EmptyState.render($('home-scorers').querySelector('.home-empty'), {
@@ -135,11 +132,16 @@
       });
       return;
     }
+    // Players level on goals share a place, shown as "=3".
+    const place = (s) => {
+      const above = all.filter((o) => o.goals > s.goals).length + 1;
+      return all.some((o) => o !== s && o.goals === s.goals) ? `=${above}` : above;
+    };
     const rows = top.map((s) => {
       const p = d.players[s.fplCode];
       const t = d.teams[s.teamId];
       return `<a class="home-scorer" href="/players.html?player=${s.fplCode}&season=${season}">
-        <span class="w-4 text-sm text-muted tabular-nums">${s.rank}</span>
+        <span class="w-6 text-sm text-muted tabular-nums">${place(s)}</span>
         ${Avatar.player({ name: s.name, photos: [p?.photoUrl, p?.photoUrlFallback], size: 44, tooltip: false })}
         <span class="min-w-0 flex-1">
           <span class="block truncate font-semibold">${esc(s.displayName || s.name)}</span>
@@ -165,7 +167,7 @@
     $('results-title').textContent = lastMd ? `Matchday ${lastMd}` : 'Latest results';
     $('results-sub').textContent = finished && lastMd === 38 ? 'The final day' : 'Latest results';
     $('fixtures-title').textContent = nextMd ? `Matchday ${nextMd}` : 'Next fixtures';
-    $('fixtures-sub').textContent = nextMd ? 'Coming up. Open a match for its difficulty.' : 'Coming up';
+    $('fixtures-sub').textContent = nextMd ? 'Coming up. FPL difficulty for each club, 1 easy to 5 hard.' : 'Coming up';
 
     const emptyFixtures = {
       title: 'No fixtures left',
@@ -178,7 +180,7 @@
     if (!lists) {
       lists = {
         results: MatchList.create($('home-results'), { ...common, label: 'Latest results', matches: results, order: 'newest', empty: emptyResults }),
-        fixtures: MatchList.create($('home-fixtures'), { ...common, label: 'Next fixtures', matches: fixtures, empty: emptyFixtures }),
+        fixtures: MatchList.create($('home-fixtures'), { ...common, label: 'Next fixtures', matches: fixtures, empty: emptyFixtures, showDifficulty: true }),
       };
     } else {
       lists.results.setMatches(results, { empty: emptyResults });

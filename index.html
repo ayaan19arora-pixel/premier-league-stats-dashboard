@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/dist/output.css">
   <script src="/vendor/lucide/lucide.min.js" defer></script>
   <script src="/vendor/motion/motion.js" defer></script>
@@ -56,7 +57,6 @@
           <!-- League leader: the page's one silver-shine card -->
           <div class="card-shine md:col-span-4 md:row-span-2">
             <article class="card-shine-body home-leader" aria-labelledby="leader-name">
-              <img id="leader-watermark" alt="" class="home-leader-watermark" aria-hidden="true">
               <div class="relative flex h-full flex-col">
                 <div class="flex flex-wrap items-center gap-2">
                   <p id="leader-kicker" class="text-sm text-muted">League leader</p>
@@ -118,7 +118,7 @@
               <a href="/stats.html" class="home-link shrink-0 whitespace-nowrap text-sm">All scorers</a>
             </div>
             <p class="mt-1 text-sm text-muted">League goals this season</p>
-            <div id="home-scorers" class="mt-4" data-skeleton data-shape="rows" data-count="5" data-label="Top scorers"></div>
+            <div id="home-scorers" class="mt-4" data-skeleton data-shape="rows" data-count="5" data-line-height="66" data-label="Top scorers"></div>
           </article>
 
           <!-- Upcoming fixtures -->
