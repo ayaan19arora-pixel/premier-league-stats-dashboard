@@ -172,18 +172,19 @@
     Badge.icons($('streaks'));
 
     const st = d.stats.filter((s) => s.season === season);
-    const clubBoard = (id, title, value, fmt, sub, asc = false) => {
+    const clubBoard = (id, title, value, fmt, sub, asc = false, note = '') => {
       const list = [...st].sort((a, b) => (asc ? value(a) - value(b) : value(b) - value(a)) || b.points - a.points);
       const top = ranked(list.slice(0, 5), value);
       $(id).innerHTML = `
         <h2 class="font-display text-2xl font-bold">${title}</h2>
+        ${note ? `<p class="mt-1 text-xs text-muted">${esc(note)}</p>` : ''}
         <ol class="mt-3 flex flex-col">${top.map((r, i) => `
           <li><a class="board-row${i === 0 ? ' is-first' : ''}" href="/teams.html?team=${r.teamId}&season=${season}">
             <span class="w-6 text-right text-xs text-muted tabular-nums">${placeText(r)}</span>
             ${crest(r.teamId, i === 0 ? 30 : 24)}
             <span class="min-w-0 flex-1">
               <span class="block truncate text-sm font-medium">${esc(team(r.teamId).shortName)}</span>
-              ${sub ? `<span class="block truncate text-xs text-muted">${esc(sub(r))}</span>` : ''}
+              ${sub && sub(r) ? `<span class="block truncate text-xs text-muted">${esc(sub(r))}</span>` : ''}
             </span>
             <span class="${i === 0 ? 'font-display text-3xl font-bold' : 'font-semibold'} tabular-nums">${fmt(r)}</span>
           </a></li>`).join('')}
@@ -191,10 +192,11 @@
     };
     clubBoard('c-goals', 'Most goals', (r) => r.gf, (r) => r.gf, (r) => `${r.goalsForPerGame.toFixed(1)} a game`);
     clubBoard('c-conceded', 'Fewest conceded', (r) => r.ga, (r) => r.ga, (r) => `${r.goalsAgainstPerGame.toFixed(1)} a game`, true);
-    clubBoard('c-clean', 'Most clean sheets', (r) => r.cleanSheets, (r) => r.cleanSheets, (r) => `in ${r.played} games`);
+    const mostPlayed = Math.max(0, ...st.map((r) => r.played));
+    clubBoard('c-clean', 'Most clean sheets', (r) => r.cleanSheets, (r) => r.cleanSheets, (r) => (r.played < mostPlayed ? `in ${r.played} games` : ''), false, `Games without conceding, out of ${mostPlayed}`);
     clubBoard('c-home', 'Best at home', (r) => r.home.points, (r) => r.home.points, (r) => `${r.home.won}–${r.home.drawn}–${r.home.lost} in ${r.home.played}`);
     clubBoard('c-away', 'Best away', (r) => r.away.points, (r) => r.away.points, (r) => `${r.away.won}–${r.away.drawn}–${r.away.lost} in ${r.away.played}`);
-    clubBoard('c-behind', 'Points from behind', (r) => r.pointsFromTrailingAtHalfTime, (r) => r.pointsFromTrailingAtHalfTime, (r) => `after trailing at half-time in ${r.atHalfTime.trailing}`);
+    clubBoard('c-behind', 'Points from behind', (r) => r.pointsFromTrailingAtHalfTime, (r) => r.pointsFromTrailingAtHalfTime, (r) => `behind in ${r.atHalfTime.trailing} ${r.atHalfTime.trailing === 1 ? 'game' : 'games'}`, false, 'Won after trailing at half-time');
 
     // Form table: last five games, ranked by points from them.
     const form = d.form.filter((f) => f.season === season && f.type === 'total')
@@ -330,7 +332,7 @@
     drawn.clear();
     $('stats-intro').textContent = finished()
       ? `Leaderboards, streaks and records from ${Season.label(season)}.`
-      : `Leaderboards, streaks and records from ${Season.label(season)} so far. The season is still being played, so these will change.`;
+      : `Leaderboards, streaks and records from ${Season.label(season)} so far.`;
     drawTab(Tabs.get($('stats-tabs')));
   }
 

@@ -44,7 +44,7 @@ const spring = { type: 'spring', bounce: 0, duration: 0.4 };
 function build(host) {
   host.classList.add('flex', 'w-full', 'flex-wrap', 'items-center', 'justify-end', 'gap-3', 'sm:w-auto');
   host.innerHTML = `
-    <span class="season-progress flex flex-wrap items-center justify-end gap-2" aria-live="polite"></span>
+    <span class="season-progress" aria-live="polite"></span>
     <div role="radiogroup" aria-label="Season"
          class="season-control relative flex w-full items-center sm:w-auto rounded-2xl bg-inner p-[3px]">
       <div class="season-thumb absolute top-[3px] left-0 h-[calc(100%-6px)] rounded-[13px]" aria-hidden="true"></div>
@@ -139,12 +139,13 @@ async function syncProgress() {
   if (!p) return;
   document.querySelectorAll('[data-season-switcher] .season-progress').forEach((el) => {
     const md = p[season];
+    // When results are missing, the same pill turns red (one pill, so long page titles still fit beside it).
     const f = freshness?.[season];
-    const stale = f?.overdue && f.lastResult && window.Badge
-      ? `<span data-tooltip="Data out of date" data-tooltip-description="${f.overdue} ${f.overdue === 1 ? 'match has' : 'matches have'} kicked off with no result here. Run npm run update to fetch the latest.">${Badge.pill(`Out of date: results to ${dayFmt.format(f.lastResult)}`, { tone: 'loss' })}</span>`
-      : '';
+    const stale = f?.overdue && f.lastResult;
     el.innerHTML = md && md < 38 && window.Badge
-      ? Badge.status(`Matchday ${md} of 38`, { tone: 'silver' }) + stale
+      ? (stale
+        ? `<span data-tooltip="Results only go to ${dayFmt.format(f.lastResult)} (matchday ${md})" data-tooltip-description="${f.overdue} ${f.overdue === 1 ? 'match has' : 'matches have'} kicked off since with no result here. Run npm run update to fetch the latest.">${Badge.pill('Out of date', { tone: 'loss', dot: true })}</span>`
+        : Badge.status(`Matchday ${md} of 38`, { tone: 'silver' }))
       : '';
   });
 }
