@@ -99,6 +99,7 @@
 
     if (!ready) {
       EmptyState.render($('h2h-empty'), { title: 'Pick two clubs', description: 'Choose a club in each box to see every league meeting between them since 2024/25.', icon: 'swords' });
+      quickPicks();
       return;
     }
     if (!meetings.length) {
@@ -130,6 +131,35 @@
     sideBySide();
     scorers(meetings);
     nextMeeting();
+  }
+
+  // One-click pairings on the empty page: this season's top two, and the most even record (3+ meetings).
+  function quickPicks() {
+    const table = d.standings.filter((x) => x.season === Season.CURRENT_SEASON && x.type === 'total').sort((x, y) => x.position - y.position);
+    const picks = [];
+    if (table.length > 1) picks.push({ x: table[0].teamId, y: table[1].teamId, note: 'Top two this season' });
+    const even = d.h2h
+      .filter((p) => p.played >= 3 && !picks.some((q) => [q.x, q.y].includes(p.teamAId) && [q.x, q.y].includes(p.teamBId)))
+      .sort((p, q) => Math.abs(p.teamAWins - p.teamBWins) - Math.abs(q.teamAWins - q.teamBWins) || q.played - p.played
+        || (q.teamAGoals + q.teamBGoals) - (p.teamAGoals + p.teamBGoals))[0];
+    if (even) picks.push({ x: even.teamAId, y: even.teamBId, note: `Closest record: ${even.teamAWins}–${even.draws}–${even.teamBWins}` });
+    if (!picks.length) return;
+    const box = document.createElement('div');
+    box.className = 'h2h-quick';
+    box.innerHTML = `<p class="text-xs text-muted">Or try</p>${picks.map((p) => `
+      <button type="button" class="h2h-quick-pick" data-a="${p.x}" data-b="${p.y}">
+        ${crest(p.x, 22)}<span class="font-semibold">${esc(team(p.x).shortName)}</span><span class="text-muted">v</span>
+        ${crest(p.y, 22)}<span class="font-semibold">${esc(team(p.y).shortName)}</span>
+        <span class="text-xs text-muted">${esc(p.note)}</span>
+      </button>`).join('')}`;
+    box.addEventListener('click', (e) => {
+      const btn = e.target.closest('.h2h-quick-pick');
+      if (!btn) return;
+      a = Number(btn.dataset.a); b = Number(btn.dataset.b);
+      pickA.setValue(a); pickB.setValue(b);
+      sync();
+    });
+    $('h2h-empty').append(box);
   }
 
   function banner(rec) {
@@ -196,13 +226,13 @@
       ['Position', pos(a), pos(b), (v) => 21 - v, ordinal],
       ['Points', A.points, B.points],
       ['Scored', A.gf, B.gf],
-      ['Conceded', A.ga, B.ga],
+      ['Conceded', A.ga, B.ga, (v) => (Math.min(A.ga, B.ga) + 1) / (v + 1)], // fewer is better, so fewer gets the longer bar
       ['Clean sheets', A.cleanSheets, B.cleanSheets],
       ['Won', A.won, B.won],
     ];
     $('h2h-stats').innerHTML = `
       <h2 class="font-display text-3xl font-bold">Side by side</h2>
-      <p class="mt-1 text-sm text-muted">Their ${Season.label(season)} seasons${finished ? '' : ' so far'}</p>
+      <p class="mt-1 text-sm text-muted">Their ${Season.label(season)} seasons${finished ? '' : ' so far'}. The longer bar is the better number.</p>
       <div class="mt-5 flex items-center justify-between text-sm font-semibold">
         <span class="flex min-w-0 items-center gap-2"><span class="size-2.5 shrink-0 rounded-full" style="background:${colA}"></span><span class="truncate">${esc(team(a).shortName)}</span></span>
         <span class="flex min-w-0 items-center gap-2"><span class="truncate">${esc(team(b).shortName)}</span><span class="size-2.5 shrink-0 rounded-full" style="background:${colB}"></span></span>
@@ -251,6 +281,13 @@
         <span class="font-display text-2xl font-bold tabular-nums">${s.goals}</span>
       </a></li>`;
     }).join('')}</ol>` : '<p class="text-sm text-muted">No goals from players in these games (only own goals or goalless draws).</p>';
+    // Fade the bottom edge while more scorers are hidden below, like the match lists.
+    const ol = $('h2h-scorer-list').querySelector('.h2h-scorers');
+    if (ol) {
+      const more = () => ol.toggleAttribute('data-more', ol.scrollHeight - ol.clientHeight - ol.scrollTop > 2);
+      ol.addEventListener('scroll', more, { passive: true });
+      more();
+    }
   }
 
   function findNext() {

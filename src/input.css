@@ -1050,6 +1050,12 @@ html.js .bento > * { opacity: 0; }
 }
 .h2h-mirror { grid-template-columns: 38px minmax(0, 1fr) 84px minmax(0, 1fr) 38px; }
 .h2h-scorers { display: flex; max-height: max(260px, calc(100dvh - 420px)); flex-direction: column; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+.h2h-scorers[data-more] { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); }
+.h2h-quick { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 24px; }
+.h2h-quick-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 10px 16px; border-radius: 14px; background: var(--color-inner); border: 1px solid var(--color-line); font-size: 0.875rem; transition: transform 150ms ease, border-color 150ms ease; }
+.h2h-quick-pick:hover { border-color: var(--color-accent); }
+.h2h-quick-pick:active { transform: scale(0.98); }
+.h2h-quick-pick:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .h2h-scorer-side { width: 3px; height: 28px; flex-shrink: 0; border-radius: 3px; }
 
 /* ---------- Season comparison page ---------- */
