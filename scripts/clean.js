@@ -24,6 +24,13 @@ const num = (v) => (typeof v === "number" ? v : 0);
 
 // Teams are identified by id, which is stable across seasons, so no name
 // matching is needed. One row per club, with the seasons it played in.
+// A few API short names read oddly (a city, or "Brighton Hove"); use the usual ones.
+const SHORT_NAME_FIXES = {
+  "Brighton Hove": "Brighton",
+  "Nottingham": "Nott'm Forest",
+  "Wolverhampton": "Wolves",
+};
+
 function cleanTeams(rawBySeason) {
   const teams = new Map();
   for (const season of SEASONS) {
@@ -36,7 +43,7 @@ function cleanTeams(rawBySeason) {
       teams.set(t.id, {
         id: t.id,
         name: t.name,
-        shortName: t.shortName,
+        shortName: SHORT_NAME_FIXES[t.shortName] ?? t.shortName,
         tla: t.tla,
         crest: t.crest,
         venue: t.venue ?? null,

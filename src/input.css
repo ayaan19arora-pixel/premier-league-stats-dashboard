@@ -872,7 +872,7 @@ html.js .bento > * { opacity: 0; }
   padding-inline: 10px;
 }
 /* The table scrolls inside the card and fits the window (header stays put) */
-.standings-scroll { max-height: max(320px, calc(100dvh - 330px)); overflow: auto; overscroll-behavior: contain; border-radius: 14px; }
+.standings-scroll { max-height: max(320px, calc(100dvh - 230px)); overflow: auto; overscroll-behavior: contain; border-radius: 14px; }
 .standings-scroll:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .standings-inner { min-width: 700px; }
 .standings-head {

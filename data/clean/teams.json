@@ -79,7 +79,7 @@
   {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
-    "shortName": "Brighton Hove",
+    "shortName": "Brighton",
     "tla": "BHA",
     "crest": "https://crests.football-data.org/397.png",
     "venue": "The American Express Community Stadium",
@@ -354,7 +354,7 @@
   {
     "id": 351,
     "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
+    "shortName": "Nott'm Forest",
     "tla": "NOT",
     "crest": "https://crests.football-data.org/351.png",
     "venue": "The City Ground",
@@ -446,7 +446,7 @@
   {
     "id": 76,
     "name": "Wolverhampton Wanderers FC",
-    "shortName": "Wolverhampton",
+    "shortName": "Wolves",
     "tla": "WOL",
     "crest": "https://crests.football-data.org/76.png",
     "venue": "Molineux Stadium",

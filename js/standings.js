@@ -108,7 +108,7 @@
       el.setAttribute('aria-label', `${r.pos}. ${t.shortName}, ${r.pts} points from ${r.p} games`);
       el.innerHTML = `
         <span class="text-right tabular-nums text-muted">${r.pos}</span>
-        <span class="flex justify-center">${change ? Badge.delta(change) : ''}</span>
+        <span class="flex justify-center" ${change ? `data-tooltip="${change > 0 ? 'Up' : 'Down'} ${Math.abs(change)} ${Math.abs(change) === 1 ? 'place' : 'places'} since matchday ${md - 1}"` : ''}>${change ? Badge.delta(change) : ''}</span>
         <a class="standings-club" href="/teams.html?team=${t.id}&season=${season}">
           ${Avatar.crest({ src: t.crest, name: t.shortName, size: 24 })}<span class="truncate font-medium">${esc(t.shortName)}</span>
         </a>
@@ -137,7 +137,7 @@
 
     Badge.icons(box);
     $('st-intro').textContent = md === lastMd
-      ? (seasonDone() ? `How ${Season.label(season)} finished.` : `${Season.label(season)} so far, after matchday ${md}. The season is still being played, so the table is partial.`)
+      ? (seasonDone() ? `How ${Season.label(season)} finished.` : `${Season.label(season)} so far, after matchday ${md}.`)
       : `${Season.label(season)} as it stood after matchday ${md}.`;
     document.querySelector('.standings-key').classList.toggle('hide-zones', view !== 'total');
   }
