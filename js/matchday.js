@@ -11,6 +11,8 @@
   const dayOnly = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, day: 'numeric' });
   const monthOnly = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, month: 'short' });
   const longDay = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' });
+  const shortDay = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short' });
+  const clockFmt = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
 
   const url = new URLSearchParams(location.search);
   let wantedMd = Number(url.get('md')) || null;
@@ -20,6 +22,7 @@
   let md = 1;
   let rounds = [];         // [{ md, matches }]
   let list = null;
+  let positions = null;    // position_by_matchday.json, loaded for the first round preview
   let mdPick = null;
   let clubPick = null;
   const playerFiles = {};
@@ -143,14 +146,14 @@
     if (club) {
       // A club's whole season: results and fixtures in date order, with W/D/L markers.
       matches = d.matches.filter((m) => m.season === season && (m.homeTeamId === club || m.awayTeamId === club));
-      extra = { teamId: club, order: 'oldest', label: `${team(club).shortName} matches` };
+      extra = { teamId: club, order: 'oldest', label: `${team(club).shortName} matches`, showDifficulty: false, showMatchday: true };
       const played = matches.filter((m) => m.finished).length;
       $('list-title').textContent = team(club).shortName;
       $('list-sub').textContent = `${played} played, ${matches.length - played} to play`;
       $('md-intro').textContent = `${team(club).shortName}'s ${Season.label(season)} season. Pick a matchday or "All clubs" to go back to one round at a time.`;
     } else {
       matches = round ? round.matches : [];
-      extra = { teamId: null, order: 'oldest', label: `Matchday ${md}` };
+      extra = { teamId: null, order: 'oldest', label: `Matchday ${md}`, showDifficulty: true, showMatchday: false };
       const done = matches.filter((m) => m.finished).length;
       $('list-title').textContent = `Matchday ${md}`;
       $('list-sub').textContent = round ? `${dateRange(matches)}${done === matches.length ? '' : done ? `, ${done} of ${matches.length} played` : ', to play'}` : '';
@@ -168,6 +171,34 @@
     saveView();
   }
 
+  // ---------- Round preview (nothing played yet) ----------
+  // The biggest game is the one between the two highest-placed clubs, using the table before this round.
+  const ordinalOf = (n) => `${n}${['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) || n % 10 > 3 ? 0 : n % 10]}`;
+  async function preview(round) {
+    positions ??= await getJson('/data/computed/position_by_matchday.json');
+    const before = positions.filter((p) => p.season === season && p.matchday < md);
+    const lastMd = Math.max(0, ...before.map((p) => p.matchday));
+    const pos = Object.fromEntries(before.filter((p) => p.matchday === lastMd).map((p) => [p.teamId, p.position]));
+    const days = new Map();
+    [...round.matches].sort((a, b) => a.date.localeCompare(b.date)).forEach((m) => { const k = shortDay.format(new Date(m.date)); days.set(k, (days.get(k) || 0) + 1); });
+    const big = lastMd ? [...round.matches].sort((a, b) => (pos[a.homeTeamId] + pos[a.awayTeamId]) - (pos[b.homeTeamId] + pos[b.awayTeamId]))[0] : null;
+    const side = (id) => `<span class="flex min-w-0 flex-col items-center gap-1.5 text-center">
+        ${Avatar.crest({ src: team(id).crest, name: team(id).shortName, size: 36 })}
+        <span class="truncate text-sm font-semibold">${esc(team(id).shortName)}</span>
+        <span class="text-xs text-muted">${ordinalOf(pos[id])}</span>
+      </span>`;
+    return `
+      ${big ? `<p class="mt-6 text-xs text-muted">Biggest game</p>
+      <div class="mt-2 grid grid-cols-[1fr_auto_1fr] items-center gap-3 rounded-2xl bg-card p-4">
+        ${side(big.homeTeamId)}<span class="font-display text-lg font-bold text-muted">v</span>${side(big.awayTeamId)}
+      </div>
+      <p class="mt-2 text-xs text-muted">${esc(longDay.format(new Date(big.date)))}, ${clockFmt.format(new Date(big.date))}</p>` : ''}
+      <p class="mt-6 text-xs text-muted">Games by day</p>
+      <ul class="mt-2 flex flex-col gap-1.5 text-sm">${[...days].map(([day, n]) => `
+        <li class="flex justify-between"><span>${esc(day)}</span><span class="tabular-nums text-muted">${n} ${n === 1 ? 'game' : 'games'}</span></li>`).join('')}
+      </ul>`;
+  }
+
   // ---------- Round summary ----------
   async function summary(round) {
     const el = $('summary-card');
@@ -176,7 +207,8 @@
       const start = round && round.matches.length ? new Date(Math.min(...round.matches.map((m) => new Date(m.date).getTime()))) : null;
       el.innerHTML = `
         <h2 class="font-display text-3xl font-bold">Round summary</h2>
-        <p class="mt-3 text-sm text-muted">${start ? `Matchday ${md} starts ${longDay.format(start)}. The summary fills in as results come in.` : 'Nothing played yet.'}</p>`;
+        <p class="mt-1 text-sm text-muted">${start ? `Starts ${longDay.format(start)}. Results fill in here as they come.` : 'Nothing played yet.'}</p>
+        ${round && round.matches.length ? await preview(round) : ''}`;
       return;
     }
     const goals = played.reduce((a, m) => a + m.homeGoals + m.awayGoals, 0);

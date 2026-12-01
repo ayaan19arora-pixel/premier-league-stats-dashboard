@@ -302,6 +302,8 @@ html[data-sidebar="expanded"] #sidebar .sidebar-toggle svg { transform: scaleX(-
 .matchlist { --matchlist-bg: var(--color-inner); container-type: inline-size; }
 /* The scroll box never gets taller than the window allows (leaves room for the card's title and tabs) */
 .matchlist-scroller[data-scrolls] { max-height: clamp(260px, calc(100dvh - 300px), var(--matchlist-height)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--color-line) transparent; }
+/* Matches page: the list is the page's main content, so it takes the window height minus the card's own heading and padding */
+#md-list .matchlist-scroller[data-scrolls] { max-height: max(260px, calc(100dvh - 180px)); }
 .matchlist-scroller[data-more] { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); }
 .matchlist-day + .matchlist-day { margin-top: 8px; }
 /* Day headings stay pinned while their matches scroll */

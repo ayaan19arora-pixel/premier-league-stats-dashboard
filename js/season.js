@@ -44,7 +44,7 @@ const spring = { type: 'spring', bounce: 0, duration: 0.4 };
 function build(host) {
   host.classList.add('flex', 'w-full', 'flex-wrap', 'items-center', 'justify-end', 'gap-3', 'sm:w-auto');
   host.innerHTML = `
-    <span class="season-progress" aria-live="polite"></span>
+    <span class="season-progress flex flex-wrap items-center justify-end gap-2" aria-live="polite"></span>
     <div role="radiogroup" aria-label="Season"
          class="season-control relative flex w-full items-center sm:w-auto rounded-2xl bg-inner p-[3px]">
       <div class="season-thumb absolute top-[3px] left-0 h-[calc(100%-6px)] rounded-[13px]" aria-hidden="true"></div>
@@ -110,21 +110,41 @@ function sync(host, { instant = false } = {}) {
 // Shows "Matchday 8 of 38" with a live dot beside the switcher while the chosen season is unfinished.
 let played = null;
 
+let freshness = null; // { [season]: { lastResult: Date, overdue: number } }
+
 async function loadProgress() {
   if (played) return played;
-  const standings = await fetch('/data/clean/standings.json').then((r) => r.json());
+  const [standings, matches] = await Promise.all([
+    fetch('/data/clean/standings.json').then((r) => r.json()),
+    fetch('/data/clean/matches.json').then((r) => r.json()),
+  ]);
   played = {};
   standings.filter((r) => r.type === 'total').forEach((r) => { played[r.season] = Math.max(played[r.season] || 0, r.played); });
+  // Matches that kicked off over 3 hours ago but have no result mean the data needs `npm run update`.
+  freshness = {};
+  const cutoff = Date.now() - 3 * 3600 * 1000;
+  matches.forEach((m) => {
+    const f = (freshness[m.season] ||= { lastResult: null, overdue: 0 });
+    const t = new Date(m.date);
+    if (m.finished) { if (!f.lastResult || t > f.lastResult) f.lastResult = t; }
+    else if (t.getTime() < cutoff) f.overdue += 1;
+  });
   return played;
 }
+
+const dayFmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'Europe/London' });
 
 async function syncProgress() {
   const p = await loadProgress().catch(() => null);
   if (!p) return;
   document.querySelectorAll('[data-season-switcher] .season-progress').forEach((el) => {
     const md = p[season];
+    const f = freshness?.[season];
+    const stale = f?.overdue && f.lastResult && window.Badge
+      ? `<span data-tooltip="Data out of date" data-tooltip-description="${f.overdue} ${f.overdue === 1 ? 'match has' : 'matches have'} kicked off with no result here. Run npm run update to fetch the latest.">${Badge.pill(`Out of date: results to ${dayFmt.format(f.lastResult)}`, { tone: 'loss' })}</span>`
+      : '';
     el.innerHTML = md && md < 38 && window.Badge
-      ? Badge.status(`Matchday ${md} of 38`, { tone: 'silver' })
+      ? Badge.status(`Matchday ${md} of 38`, { tone: 'silver' }) + stale
       : '';
   });
 }

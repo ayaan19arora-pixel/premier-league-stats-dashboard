@@ -132,7 +132,8 @@ function readSeason({ season, data, ourTeams, squads, scorers, findMatch }) {
       fplCode: code,
       playerId: squadPlayer?.playerId ?? null,
       name: `${p.first_name} ${p.second_name}`.trim(),
-      displayName: p.web_name,
+      // FPL squashes initials ("N.Jackson"); add the space.
+      displayName: p.web_name.replace(/\.(?=\S)/g, '. '),
       teamId,
       positionGroup: POSITION_GROUPS[Number(p.element_type)] ?? null,
       dateOfBirth: validDate(p.birth_date) ?? squadPlayer?.dateOfBirth ?? null,

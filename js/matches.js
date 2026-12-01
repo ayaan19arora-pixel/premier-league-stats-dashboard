@@ -10,6 +10,7 @@
 //   referees,                         // optional { [id]: referee } for the details
 //   difficulty,                       // optional { [matchId]: fixture_difficulty row } for the details
 //   showDifficulty: true,             // optional: FPL difficulty chip (1–5) beside each club on upcoming matches
+//   showMatchday: false,              // optional: drop the "MD 9" label on upcoming rows (when the list is one matchday)
 //   teamId,                           // optional: one team's view (W/D/L markers, their name in bold)
 //   order: 'newest' | 'oldest',       // results newest first, fixtures oldest first (default)
 //   maxHeight: 480,                   // optional: scroll inside the box
@@ -101,7 +102,7 @@ function create(host, opts = {}) {
       <div class="matchlist-content">
         <button type="button" class="matchlist-trigger" aria-expanded="${open.has(m.id)}" aria-controls="${id}" aria-label="${esc(label)}">
           ${side(m.homeTeamId, 'home', fdFor(m, 'home'))}${centre}${side(m.awayTeamId, 'away', fdFor(m, 'away'))}
-          <span class="matchlist-status">${m.finished ? 'FT' : `MD ${m.matchday}`}</span>
+          <span class="matchlist-status">${m.finished ? 'FT' : o.showMatchday === false ? '' : `MD ${m.matchday}`}</span>
           <span class="matchlist-chevron">${chevron}</span>
         </button>
         <div class="matchlist-detail" id="${id}" ${open.has(m.id) ? '' : 'hidden'}><div class="matchlist-detail-inner">${detail(m)}</div></div>
