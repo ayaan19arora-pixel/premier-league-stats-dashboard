@@ -9139,7 +9139,7 @@
     "date": "2026-08-22T11:30:00Z",
     "homeTeamId": 322,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": true
   },
@@ -9151,7 +9151,7 @@
     "date": "2026-08-22T14:00:00Z",
     "homeTeamId": 349,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 2,
     "finished": true
   },
@@ -9164,7 +9164,7 @@
     "homeTeamId": 351,
     "awayTeamId": 341,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9187,8 +9187,8 @@
     "date": "2026-08-22T16:30:00Z",
     "homeTeamId": 402,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9248,7 +9248,7 @@
     "homeTeamId": 354,
     "awayTeamId": 65,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9272,7 +9272,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 62,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9319,7 +9319,7 @@
     "date": "2026-08-30T13:00:00Z",
     "homeTeamId": 61,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 4,
     "finished": true
   },
@@ -9344,7 +9344,7 @@
     "homeTeamId": 66,
     "awayTeamId": 349,
     "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": true
   },
   {
@@ -9391,8 +9391,8 @@
     "date": "2026-09-05T14:00:00Z",
     "homeTeamId": 351,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9427,8 +9427,8 @@
     "date": "2026-09-05T14:00:00Z",
     "homeTeamId": 402,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 2,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9463,7 +9463,7 @@
     "date": "2026-09-06T13:00:00Z",
     "homeTeamId": 62,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": true
   },
@@ -9488,7 +9488,7 @@
     "homeTeamId": 354,
     "awayTeamId": 349,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9524,7 +9524,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 402,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9571,7 +9571,7 @@
     "date": "2026-09-13T13:00:00Z",
     "homeTeamId": 1076,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 2,
     "finished": true
   },
@@ -9584,7 +9584,7 @@
     "homeTeamId": 66,
     "awayTeamId": 65,
     "homeDifficulty": 4,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": true
   },
   {
@@ -9608,7 +9608,7 @@
     "homeTeamId": 402,
     "awayTeamId": 61,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9668,7 +9668,7 @@
     "homeTeamId": 351,
     "awayTeamId": 1076,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9680,7 +9680,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 64,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9703,7 +9703,7 @@
     "date": "2026-09-20T13:00:00Z",
     "homeTeamId": 65,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 5,
     "finished": true
   },
@@ -9715,7 +9715,7 @@
     "date": "2026-09-20T15:30:00Z",
     "homeTeamId": 63,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": true
   },
@@ -9739,7 +9739,7 @@
     "date": "2026-10-10T14:00:00Z",
     "homeTeamId": 71,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": true
   },
@@ -9787,8 +9787,8 @@
     "date": "2026-10-10T16:30:00Z",
     "homeTeamId": 66,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "homeDifficulty": 3,
+    "awayDifficulty": 3,
     "finished": true
   },
   {
@@ -9812,7 +9812,7 @@
     "homeTeamId": 354,
     "awayTeamId": 351,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -9884,7 +9884,7 @@
     "homeTeamId": 402,
     "awayTeamId": 64,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9907,8 +9907,8 @@
     "date": "2026-10-18T13:00:00Z",
     "homeTeamId": 1044,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 2,
+    "awayDifficulty": 4,
     "finished": true
   },
   {
@@ -9919,7 +9919,7 @@
     "date": "2026-10-18T13:00:00Z",
     "homeTeamId": 341,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": true
   },
@@ -9944,7 +9944,7 @@
     "homeTeamId": 351,
     "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -10015,7 +10015,7 @@
     "date": "2026-10-24T16:30:00Z",
     "homeTeamId": 61,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
     "finished": true
   },
@@ -10027,7 +10027,7 @@
     "date": "2026-10-25T14:00:00Z",
     "homeTeamId": 64,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 4,
     "finished": true
   },
@@ -10040,7 +10040,7 @@
     "homeTeamId": 354,
     "awayTeamId": 67,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": true
   },
   {
@@ -10052,7 +10052,7 @@
     "homeTeamId": 66,
     "awayTeamId": 1044,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": true
   },
   {
@@ -10087,9 +10087,9 @@
     "date": "2026-10-31T12:30:00Z",
     "homeTeamId": 61,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10099,9 +10099,9 @@
     "date": "2026-10-31T15:00:00Z",
     "homeTeamId": 65,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 5,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10112,8 +10112,8 @@
     "homeTeamId": 1044,
     "awayTeamId": 341,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 4,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10123,9 +10123,9 @@
     "date": "2026-10-31T15:00:00Z",
     "homeTeamId": 1076,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10137,7 +10137,7 @@
     "awayTeamId": 349,
     "homeDifficulty": 2,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10148,8 +10148,8 @@
     "homeTeamId": 402,
     "awayTeamId": 351,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 4,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10161,7 +10161,7 @@
     "awayTeamId": 354,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10173,7 +10173,7 @@
     "awayTeamId": 63,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10185,7 +10185,7 @@
     "awayTeamId": 57,
     "homeDifficulty": 4,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10197,7 +10197,7 @@
     "awayTeamId": 62,
     "homeDifficulty": 3,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10209,7 +10209,7 @@
     "awayTeamId": 1076,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10219,9 +10219,9 @@
     "date": "2026-11-07T12:30:00Z",
     "homeTeamId": 341,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10233,7 +10233,7 @@
     "awayTeamId": 67,
     "homeDifficulty": 3,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10245,7 +10245,7 @@
     "awayTeamId": 322,
     "homeDifficulty": 2,
     "awayDifficulty": 5,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10256,8 +10256,8 @@
     "homeTeamId": 351,
     "awayTeamId": 65,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 2,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10268,8 +10268,8 @@
     "homeTeamId": 354,
     "awayTeamId": 64,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 2,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10281,7 +10281,7 @@
     "awayTeamId": 61,
     "homeDifficulty": 4,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10293,7 +10293,7 @@
     "awayTeamId": 1044,
     "homeDifficulty": 3,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10305,7 +10305,7 @@
     "awayTeamId": 402,
     "homeDifficulty": 3,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10316,8 +10316,8 @@
     "homeTeamId": 66,
     "awayTeamId": 58,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
-    "finished": false
+    "awayDifficulty": 3,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10329,7 +10329,7 @@
     "awayTeamId": 63,
     "homeDifficulty": 2,
     "awayDifficulty": 5,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10341,7 +10341,7 @@
     "awayTeamId": 341,
     "homeDifficulty": 3,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10351,9 +10351,9 @@
     "date": "2026-11-21T15:00:00Z",
     "homeTeamId": 58,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10364,8 +10364,8 @@
     "homeTeamId": 1044,
     "awayTeamId": 351,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 4,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10377,7 +10377,7 @@
     "awayTeamId": 349,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10389,7 +10389,7 @@
     "awayTeamId": 354,
     "homeDifficulty": 2,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10401,7 +10401,7 @@
     "awayTeamId": 57,
     "homeDifficulty": 4,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10411,9 +10411,9 @@
     "date": "2026-11-22T14:00:00Z",
     "homeTeamId": 322,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10423,9 +10423,9 @@
     "date": "2026-11-22T16:30:00Z",
     "homeTeamId": 64,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10436,8 +10436,8 @@
     "homeTeamId": 402,
     "awayTeamId": 62,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 4,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10448,8 +10448,8 @@
     "homeTeamId": 351,
     "awayTeamId": 61,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 2,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10461,7 +10461,7 @@
     "awayTeamId": 1076,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10472,8 +10472,8 @@
     "homeTeamId": 66,
     "awayTeamId": 402,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
-    "finished": false
+    "awayDifficulty": 3,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10485,7 +10485,7 @@
     "awayTeamId": 58,
     "homeDifficulty": 3,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10497,7 +10497,7 @@
     "awayTeamId": 64,
     "homeDifficulty": 4,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10509,7 +10509,7 @@
     "awayTeamId": 1044,
     "homeDifficulty": 3,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10521,7 +10521,7 @@
     "awayTeamId": 67,
     "homeDifficulty": 3,
     "awayDifficulty": 4,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10531,9 +10531,9 @@
     "date": "2026-11-29T14:05:00Z",
     "homeTeamId": 71,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10544,8 +10544,8 @@
     "homeTeamId": 354,
     "awayTeamId": 322,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
-    "finished": false
+    "awayDifficulty": 2,
+    "finished": true
   },
   {
     "season": 2026,
@@ -10557,7 +10557,7 @@
     "awayTeamId": 65,
     "homeDifficulty": 4,
     "awayDifficulty": 5,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10569,7 +10569,7 @@
     "awayTeamId": 349,
     "homeDifficulty": 2,
     "awayDifficulty": 2,
-    "finished": false
+    "finished": true
   },
   {
     "season": 2026,
@@ -10579,7 +10579,7 @@
     "date": "2026-12-02T19:30:00Z",
     "homeTeamId": 64,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 4,
     "finished": false
   },
@@ -10640,7 +10640,7 @@
     "homeTeamId": 402,
     "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10651,7 +10651,7 @@
     "date": "2026-12-02T20:15:00Z",
     "homeTeamId": 67,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -10663,8 +10663,8 @@
     "date": "2026-12-02T20:15:00Z",
     "homeTeamId": 1044,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 4,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10700,7 +10700,7 @@
     "homeTeamId": 66,
     "awayTeamId": 1076,
     "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -10724,7 +10724,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 322,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10747,8 +10747,8 @@
     "date": "2026-12-05T17:30:00Z",
     "homeTeamId": 351,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 4,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -10760,7 +10760,7 @@
     "homeTeamId": 402,
     "awayTeamId": 65,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10771,7 +10771,7 @@
     "date": "2026-12-06T14:00:00Z",
     "homeTeamId": 67,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -10903,8 +10903,8 @@
     "date": "2026-12-13T19:00:00Z",
     "homeTeamId": 354,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -10915,7 +10915,7 @@
     "date": "2026-12-14T20:00:00Z",
     "homeTeamId": 322,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -10928,7 +10928,7 @@
     "homeTeamId": 402,
     "awayTeamId": 67,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10940,18 +10940,6 @@
     "homeTeamId": 341,
     "awayTeamId": 63,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560694,
-    "fplFixtureId": 159,
-    "gameweek": 16,
-    "date": "2026-12-19T15:00:00Z",
-    "homeTeamId": 351,
-    "awayTeamId": 62,
-    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -10976,7 +10964,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 1076,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -10987,7 +10975,7 @@
     "date": "2026-12-19T17:30:00Z",
     "homeTeamId": 64,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
     "finished": false
   },
@@ -11001,6 +10989,18 @@
     "awayTeamId": 349,
     "homeDifficulty": 2,
     "awayDifficulty": 4,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560694,
+    "fplFixtureId": 159,
+    "gameweek": 16,
+    "date": "2026-12-20T14:00:00Z",
+    "homeTeamId": 351,
+    "awayTeamId": 62,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11023,7 +11023,7 @@
     "date": "2026-12-20T16:30:00Z",
     "homeTeamId": 57,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -11059,7 +11059,7 @@
     "date": "2026-12-26T15:00:00Z",
     "homeTeamId": 62,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -11071,7 +11071,7 @@
     "date": "2026-12-26T15:00:00Z",
     "homeTeamId": 63,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -11144,7 +11144,7 @@
     "homeTeamId": 66,
     "awayTeamId": 351,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -11156,7 +11156,7 @@
     "homeTeamId": 354,
     "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11179,7 +11179,7 @@
     "date": "2026-12-29T19:30:00Z",
     "homeTeamId": 73,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -11239,8 +11239,8 @@
     "date": "2026-12-30T19:30:00Z",
     "homeTeamId": 66,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "homeDifficulty": 2,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -11252,7 +11252,7 @@
     "homeTeamId": 354,
     "awayTeamId": 1044,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11299,7 +11299,7 @@
     "date": "2027-01-02T12:30:00Z",
     "homeTeamId": 397,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
     "finished": false
   },
@@ -11312,7 +11312,7 @@
     "homeTeamId": 402,
     "awayTeamId": 354,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -11360,7 +11360,7 @@
     "homeTeamId": 351,
     "awayTeamId": 63,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11372,7 +11372,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 58,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -11395,7 +11395,7 @@
     "date": "2027-01-03T16:30:00Z",
     "homeTeamId": 65,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -11432,7 +11432,7 @@
     "homeTeamId": 351,
     "awayTeamId": 322,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11467,7 +11467,7 @@
     "date": "2027-01-06T19:30:00Z",
     "homeTeamId": 63,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -11480,7 +11480,7 @@
     "homeTeamId": 354,
     "awayTeamId": 61,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11516,19 +11516,19 @@
     "homeTeamId": 66,
     "awayTeamId": 67,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
     "season": 2026,
-    "matchId": 560742,
-    "fplFixtureId": 202,
+    "matchId": 560748,
+    "fplFixtureId": 205,
     "gameweek": 21,
-    "date": "2027-01-16T15:00:00Z",
-    "homeTeamId": 1044,
-    "awayTeamId": 349,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "date": "2027-01-16T12:30:00Z",
+    "homeTeamId": 1076,
+    "awayTeamId": 62,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11551,56 +11551,8 @@
     "date": "2027-01-16T15:00:00Z",
     "homeTeamId": 61,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 4,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560745,
-    "fplFixtureId": 203,
-    "gameweek": 21,
-    "date": "2027-01-16T15:00:00Z",
-    "homeTeamId": 402,
-    "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560746,
-    "fplFixtureId": 201,
-    "gameweek": 21,
-    "date": "2027-01-16T15:00:00Z",
-    "homeTeamId": 58,
-    "awayTeamId": 66,
-    "homeDifficulty": 4,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560747,
-    "fplFixtureId": 210,
-    "gameweek": 21,
-    "date": "2027-01-16T15:00:00Z",
-    "homeTeamId": 73,
-    "awayTeamId": 341,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560748,
-    "fplFixtureId": 205,
-    "gameweek": 21,
-    "date": "2027-01-16T15:00:00Z",
-    "homeTeamId": 1076,
-    "awayTeamId": 62,
-    "homeDifficulty": 3,
-    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11641,6 +11593,54 @@
   },
   {
     "season": 2026,
+    "matchId": 560746,
+    "fplFixtureId": 201,
+    "gameweek": 21,
+    "date": "2027-01-16T17:30:00Z",
+    "homeTeamId": 58,
+    "awayTeamId": 66,
+    "homeDifficulty": 3,
+    "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560742,
+    "fplFixtureId": 202,
+    "gameweek": 21,
+    "date": "2027-01-17T14:00:00Z",
+    "homeTeamId": 1044,
+    "awayTeamId": 349,
+    "homeDifficulty": 2,
+    "awayDifficulty": 4,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560747,
+    "fplFixtureId": 210,
+    "gameweek": 21,
+    "date": "2027-01-17T16:30:00Z",
+    "homeTeamId": 73,
+    "awayTeamId": 341,
+    "homeDifficulty": 3,
+    "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560745,
+    "fplFixtureId": 203,
+    "gameweek": 21,
+    "date": "2027-01-18T20:00:00Z",
+    "homeTeamId": 402,
+    "awayTeamId": 397,
+    "homeDifficulty": 4,
+    "awayDifficulty": 4,
+    "finished": false
+  },
+  {
+    "season": 2026,
     "matchId": 560752,
     "fplFixtureId": 216,
     "gameweek": 22,
@@ -11649,66 +11649,6 @@
     "awayTeamId": 322,
     "homeDifficulty": 2,
     "awayDifficulty": 2,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560753,
-    "fplFixtureId": 214,
-    "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 62,
-    "awayTeamId": 402,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560754,
-    "fplFixtureId": 220,
-    "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 71,
-    "awayTeamId": 1076,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560755,
-    "fplFixtureId": 219,
-    "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 351,
-    "awayTeamId": 1044,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560756,
-    "fplFixtureId": 211,
-    "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 57,
-    "awayTeamId": 67,
-    "homeDifficulty": 3,
-    "awayDifficulty": 5,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560757,
-    "fplFixtureId": 217,
-    "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 341,
-    "awayTeamId": 61,
-    "homeDifficulty": 4,
-    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -11725,14 +11665,14 @@
   },
   {
     "season": 2026,
-    "matchId": 560759,
-    "fplFixtureId": 218,
+    "matchId": 560756,
+    "fplFixtureId": 211,
     "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 66,
-    "awayTeamId": 64,
-    "homeDifficulty": 4,
-    "awayDifficulty": 4,
+    "date": "2027-01-23T17:30:00Z",
+    "homeTeamId": 57,
+    "awayTeamId": 67,
+    "homeDifficulty": 3,
+    "awayDifficulty": 5,
     "finished": false
   },
   {
@@ -11740,7 +11680,7 @@
     "matchId": 560760,
     "fplFixtureId": 212,
     "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
+    "date": "2027-01-23T20:00:00Z",
     "homeTeamId": 397,
     "awayTeamId": 65,
     "homeDifficulty": 4,
@@ -11749,38 +11689,86 @@
   },
   {
     "season": 2026,
-    "matchId": 560761,
-    "fplFixtureId": 213,
+    "matchId": 560753,
+    "fplFixtureId": 214,
     "gameweek": 22,
-    "date": "2027-01-23T15:00:00Z",
-    "homeTeamId": 354,
-    "awayTeamId": 73,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560762,
-    "fplFixtureId": 230,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 73,
-    "awayTeamId": 71,
+    "date": "2027-01-24T14:00:00Z",
+    "homeTeamId": 62,
+    "awayTeamId": 402,
     "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
   {
     "season": 2026,
-    "matchId": 560763,
-    "fplFixtureId": 223,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 402,
-    "awayTeamId": 66,
+    "matchId": 560754,
+    "fplFixtureId": 220,
+    "gameweek": 22,
+    "date": "2027-01-24T14:00:00Z",
+    "homeTeamId": 71,
+    "awayTeamId": 1076,
+    "homeDifficulty": 2,
+    "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560755,
+    "fplFixtureId": 219,
+    "gameweek": 22,
+    "date": "2027-01-24T14:00:00Z",
+    "homeTeamId": 351,
+    "awayTeamId": 1044,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560761,
+    "fplFixtureId": 213,
+    "gameweek": 22,
+    "date": "2027-01-24T14:00:00Z",
+    "homeTeamId": 354,
+    "awayTeamId": 73,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560759,
+    "fplFixtureId": 218,
+    "gameweek": 22,
+    "date": "2027-01-24T16:30:00Z",
+    "homeTeamId": 66,
+    "awayTeamId": 64,
     "homeDifficulty": 4,
     "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560757,
+    "fplFixtureId": 217,
+    "gameweek": 22,
+    "date": "2027-01-25T20:00:00Z",
+    "homeTeamId": 341,
+    "awayTeamId": 61,
+    "homeDifficulty": 4,
+    "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560769,
+    "fplFixtureId": 227,
+    "gameweek": 23,
+    "date": "2027-01-30T12:30:00Z",
+    "homeTeamId": 64,
+    "awayTeamId": 62,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -11791,80 +11779,8 @@
     "date": "2027-01-30T15:00:00Z",
     "homeTeamId": 67,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560765,
-    "fplFixtureId": 226,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 322,
-    "awayTeamId": 354,
-    "homeDifficulty": 2,
-    "awayDifficulty": 2,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560766,
-    "fplFixtureId": 225,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 1076,
-    "awayTeamId": 341,
-    "homeDifficulty": 3,
-    "awayDifficulty": 2,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560767,
-    "fplFixtureId": 222,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 1044,
-    "awayTeamId": 63,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560768,
-    "fplFixtureId": 224,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 61,
-    "awayTeamId": 351,
-    "homeDifficulty": 3,
-    "awayDifficulty": 4,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560769,
-    "fplFixtureId": 227,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 64,
-    "awayTeamId": 62,
-    "homeDifficulty": 3,
-    "awayDifficulty": 4,
-    "finished": false
-  },
-  {
-    "season": 2026,
-    "matchId": 560770,
-    "fplFixtureId": 228,
-    "gameweek": 23,
-    "date": "2027-01-30T15:00:00Z",
-    "homeTeamId": 65,
-    "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 5,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -11877,6 +11793,90 @@
     "awayTeamId": 349,
     "homeDifficulty": 2,
     "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560768,
+    "fplFixtureId": 224,
+    "gameweek": 23,
+    "date": "2027-01-30T17:30:00Z",
+    "homeTeamId": 61,
+    "awayTeamId": 351,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560762,
+    "fplFixtureId": 230,
+    "gameweek": 23,
+    "date": "2027-01-31T14:00:00Z",
+    "homeTeamId": 73,
+    "awayTeamId": 71,
+    "homeDifficulty": 2,
+    "awayDifficulty": 3,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560765,
+    "fplFixtureId": 226,
+    "gameweek": 23,
+    "date": "2027-01-31T14:00:00Z",
+    "homeTeamId": 322,
+    "awayTeamId": 354,
+    "homeDifficulty": 2,
+    "awayDifficulty": 2,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560766,
+    "fplFixtureId": 225,
+    "gameweek": 23,
+    "date": "2027-01-31T14:00:00Z",
+    "homeTeamId": 1076,
+    "awayTeamId": 341,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560767,
+    "fplFixtureId": 222,
+    "gameweek": 23,
+    "date": "2027-01-31T14:00:00Z",
+    "homeTeamId": 1044,
+    "awayTeamId": 63,
+    "homeDifficulty": 2,
+    "awayDifficulty": 4,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560770,
+    "fplFixtureId": 228,
+    "gameweek": 23,
+    "date": "2027-01-31T16:30:00Z",
+    "homeTeamId": 65,
+    "awayTeamId": 57,
+    "homeDifficulty": 4,
+    "awayDifficulty": 5,
+    "finished": false
+  },
+  {
+    "season": 2026,
+    "matchId": 560763,
+    "fplFixtureId": 223,
+    "gameweek": 23,
+    "date": "2027-02-01T20:00:00Z",
+    "homeTeamId": 402,
+    "awayTeamId": 66,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -11924,7 +11924,7 @@
     "homeTeamId": 354,
     "awayTeamId": 1076,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -11935,7 +11935,7 @@
     "date": "2027-02-06T15:00:00Z",
     "homeTeamId": 349,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -11984,7 +11984,7 @@
     "homeTeamId": 66,
     "awayTeamId": 61,
     "homeDifficulty": 4,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -11996,7 +11996,7 @@
     "homeTeamId": 351,
     "awayTeamId": 402,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12031,7 +12031,7 @@
     "date": "2027-02-10T20:00:00Z",
     "homeTeamId": 322,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -12056,7 +12056,7 @@
     "homeTeamId": 354,
     "awayTeamId": 402,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12103,8 +12103,8 @@
     "date": "2027-02-10T20:00:00Z",
     "homeTeamId": 66,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "homeDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -12140,7 +12140,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 354,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12152,7 +12152,7 @@
     "homeTeamId": 402,
     "awayTeamId": 1076,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12199,8 +12199,8 @@
     "date": "2027-02-20T15:00:00Z",
     "homeTeamId": 351,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12211,7 +12211,7 @@
     "date": "2027-02-20T15:00:00Z",
     "homeTeamId": 397,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 4,
     "finished": false
   },
@@ -12247,8 +12247,8 @@
     "date": "2027-02-27T15:00:00Z",
     "homeTeamId": 354,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 2,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12260,7 +12260,7 @@
     "homeTeamId": 66,
     "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -12271,7 +12271,7 @@
     "date": "2027-02-27T15:00:00Z",
     "homeTeamId": 349,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -12368,7 +12368,7 @@
     "homeTeamId": 351,
     "awayTeamId": 67,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12379,8 +12379,8 @@
     "date": "2027-03-03T20:00:00Z",
     "homeTeamId": 1044,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12427,7 +12427,7 @@
     "date": "2027-03-03T20:00:00Z",
     "homeTeamId": 71,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12464,7 +12464,7 @@
     "homeTeamId": 402,
     "awayTeamId": 349,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12487,7 +12487,7 @@
     "date": "2027-03-13T15:00:00Z",
     "homeTeamId": 341,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12512,7 +12512,7 @@
     "homeTeamId": 354,
     "awayTeamId": 63,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12548,7 +12548,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 67,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12584,7 +12584,7 @@
     "homeTeamId": 66,
     "awayTeamId": 62,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -12608,7 +12608,7 @@
     "homeTeamId": 402,
     "awayTeamId": 1044,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12631,7 +12631,7 @@
     "date": "2027-03-20T15:00:00Z",
     "homeTeamId": 65,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -12655,7 +12655,7 @@
     "date": "2027-03-20T15:00:00Z",
     "homeTeamId": 57,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -12692,7 +12692,7 @@
     "homeTeamId": 351,
     "awayTeamId": 58,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12703,7 +12703,7 @@
     "date": "2027-03-20T15:00:00Z",
     "homeTeamId": 62,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12752,7 +12752,7 @@
     "homeTeamId": 66,
     "awayTeamId": 322,
     "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -12800,7 +12800,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 65,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12812,7 +12812,7 @@
     "homeTeamId": 354,
     "awayTeamId": 62,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12835,7 +12835,7 @@
     "date": "2027-04-10T14:00:00Z",
     "homeTeamId": 58,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12859,7 +12859,7 @@
     "date": "2027-04-17T14:00:00Z",
     "homeTeamId": 63,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12872,7 +12872,7 @@
     "homeTeamId": 402,
     "awayTeamId": 341,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -12884,7 +12884,7 @@
     "homeTeamId": 351,
     "awayTeamId": 64,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -12919,7 +12919,7 @@
     "date": "2027-04-17T14:00:00Z",
     "homeTeamId": 349,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -12943,7 +12943,7 @@
     "date": "2027-04-17T14:00:00Z",
     "homeTeamId": 67,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -12980,7 +12980,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 57,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13004,7 +13004,7 @@
     "homeTeamId": 66,
     "awayTeamId": 354,
     "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -13015,7 +13015,7 @@
     "date": "2027-04-24T14:00:00Z",
     "homeTeamId": 62,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -13027,8 +13027,8 @@
     "date": "2027-04-24T14:00:00Z",
     "homeTeamId": 351,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 2,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -13064,7 +13064,7 @@
     "homeTeamId": 402,
     "awayTeamId": 63,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13111,7 +13111,7 @@
     "date": "2027-05-01T14:00:00Z",
     "homeTeamId": 1076,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -13171,7 +13171,7 @@
     "date": "2027-05-01T14:00:00Z",
     "homeTeamId": 57,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -13184,7 +13184,7 @@
     "homeTeamId": 354,
     "awayTeamId": 58,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -13244,7 +13244,7 @@
     "homeTeamId": 351,
     "awayTeamId": 354,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -13256,7 +13256,7 @@
     "homeTeamId": 402,
     "awayTeamId": 58,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13279,7 +13279,7 @@
     "date": "2027-05-08T14:00:00Z",
     "homeTeamId": 397,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 4,
     "finished": false
   },
@@ -13315,8 +13315,8 @@
     "date": "2027-05-08T14:00:00Z",
     "homeTeamId": 1044,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "homeDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13388,7 +13388,7 @@
     "homeTeamId": 66,
     "awayTeamId": 341,
     "homeDifficulty": 3,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -13399,8 +13399,8 @@
     "date": "2027-05-15T14:00:00Z",
     "homeTeamId": 354,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "homeDifficulty": 4,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -13435,7 +13435,7 @@
     "date": "2027-05-15T14:00:00Z",
     "homeTeamId": 1076,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 2,
     "finished": false
   },
@@ -13448,7 +13448,7 @@
     "homeTeamId": 402,
     "awayTeamId": 322,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13471,7 +13471,7 @@
     "date": "2027-05-23T14:00:00Z",
     "homeTeamId": 73,
     "awayTeamId": 66,
-    "homeDifficulty": 4,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -13483,7 +13483,7 @@
     "date": "2027-05-23T14:00:00Z",
     "homeTeamId": 341,
     "awayTeamId": 71,
-    "homeDifficulty": 3,
+    "homeDifficulty": 2,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -13508,7 +13508,7 @@
     "homeTeamId": 351,
     "awayTeamId": 349,
     "homeDifficulty": 2,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   },
   {
@@ -13520,7 +13520,7 @@
     "homeTeamId": 1044,
     "awayTeamId": 61,
     "homeDifficulty": 4,
-    "awayDifficulty": 3,
+    "awayDifficulty": 4,
     "finished": false
   },
   {
@@ -13579,7 +13579,7 @@
     "date": "2027-05-30T15:00:00Z",
     "homeTeamId": 57,
     "awayTeamId": 397,
-    "homeDifficulty": 3,
+    "homeDifficulty": 4,
     "awayDifficulty": 5,
     "finished": false
   },
@@ -13615,7 +13615,7 @@
     "date": "2027-05-30T15:00:00Z",
     "homeTeamId": 58,
     "awayTeamId": 73,
-    "homeDifficulty": 2,
+    "homeDifficulty": 3,
     "awayDifficulty": 3,
     "finished": false
   },
@@ -13640,7 +13640,7 @@
     "homeTeamId": 66,
     "awayTeamId": 63,
     "homeDifficulty": 2,
-    "awayDifficulty": 4,
+    "awayDifficulty": 3,
     "finished": false
   },
   {
@@ -13676,7 +13676,7 @@
     "homeTeamId": 354,
     "awayTeamId": 341,
     "homeDifficulty": 3,
-    "awayDifficulty": 3,
+    "awayDifficulty": 2,
     "finished": false
   }
 ]

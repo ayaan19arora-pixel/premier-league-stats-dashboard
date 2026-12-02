@@ -4214,6 +4214,19 @@
   {
     "season": 2024,
     "teamId": 73,
+    "playerId": 272687,
+    "name": "Luca Williams-Barnett",
+    "position": "Midfield",
+    "positionGroup": "MID",
+    "dateOfBirth": "2008-10-01",
+    "nationality": "England",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
+  },
+  {
+    "season": 2024,
+    "teamId": 73,
     "playerId": 272688,
     "name": "Callum Olusesi",
     "position": "Midfield",
@@ -4349,19 +4362,6 @@
     "position": "Offence",
     "positionGroup": "FWD",
     "dateOfBirth": "2005-12-27",
-    "nationality": "England",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
-  },
-  {
-    "season": 2024,
-    "teamId": 73,
-    "playerId": 272687,
-    "name": "Luca Williams-Barnett",
-    "position": "Offence",
-    "positionGroup": "FWD",
-    "dateOfBirth": "2008-10-01",
     "nationality": "England",
     "appearances": 0,
     "premierLeagueMinutes": 0,
@@ -13249,6 +13249,19 @@
   {
     "season": 2025,
     "teamId": 73,
+    "playerId": 272687,
+    "name": "Luca Williams-Barnett",
+    "position": "Midfield",
+    "positionGroup": "MID",
+    "dateOfBirth": "2008-10-01",
+    "nationality": "England",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
+  },
+  {
+    "season": 2025,
+    "teamId": 73,
     "playerId": 272688,
     "name": "Callum Olusesi",
     "position": "Midfield",
@@ -13372,19 +13385,6 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-03-06",
     "nationality": "Scotland",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
-  },
-  {
-    "season": 2025,
-    "teamId": 73,
-    "playerId": 272687,
-    "name": "Luca Williams-Barnett",
-    "position": "Offence",
-    "positionGroup": "FWD",
-    "dateOfBirth": "2008-10-01",
-    "nationality": "England",
     "appearances": 0,
     "premierLeagueMinutes": 0,
     "playedInPremierLeague": false
@@ -13747,7 +13747,7 @@
     "name": "Jackson Tchatchoua",
     "position": "Offence",
     "positionGroup": "FWD",
-    "dateOfBirth": "2002-06-22",
+    "dateOfBirth": "2001-09-14",
     "nationality": "Cameroon",
     "appearances": 31,
     "premierLeagueMinutes": 1834,
@@ -16603,6 +16603,19 @@
   {
     "season": 2025,
     "teamId": 563,
+    "playerId": 262986,
+    "name": "Keiber Lamadrid",
+    "position": "Midfield",
+    "positionGroup": "MID",
+    "dateOfBirth": "2003-11-18",
+    "nationality": "Venezuela",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
+  },
+  {
+    "season": 2025,
+    "teamId": 563,
     "playerId": 4221,
     "name": "Adama Traoré",
     "position": "Offence",
@@ -16677,19 +16690,6 @@
     "appearances": 14,
     "premierLeagueMinutes": 819,
     "playedInPremierLeague": true
-  },
-  {
-    "season": 2025,
-    "teamId": 563,
-    "playerId": 262986,
-    "name": "Keiber Lamadrid",
-    "position": "Offence",
-    "positionGroup": "FWD",
-    "dateOfBirth": "2003-11-18",
-    "nationality": "Venezuela",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
   },
   {
     "season": 2025,
@@ -17090,9 +17090,9 @@
     "positionGroup": "GK",
     "dateOfBirth": "1994-10-03",
     "nationality": "Spain",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 1,
+    "premierLeagueMinutes": 20,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -17103,8 +17103,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1995-09-15",
     "nationality": "Spain",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1059,
     "playedInPremierLeague": true
   },
   {
@@ -17142,8 +17142,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-10-23",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 551,
+    "appearances": 11,
+    "premierLeagueMinutes": 911,
     "playedInPremierLeague": true
   },
   {
@@ -17155,8 +17155,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-12-19",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -17181,8 +17181,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-06-17",
     "nationality": "Netherlands",
-    "appearances": 4,
-    "premierLeagueMinutes": 155,
+    "appearances": 8,
+    "premierLeagueMinutes": 515,
     "playedInPremierLeague": true
   },
   {
@@ -17194,8 +17194,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-01-09",
     "nationality": "Ecuador",
-    "appearances": 3,
-    "premierLeagueMinutes": 40,
+    "appearances": 6,
+    "premierLeagueMinutes": 112,
     "playedInPremierLeague": true
   },
   {
@@ -17207,8 +17207,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-05-19",
     "nationality": "Italy",
-    "appearances": 8,
-    "premierLeagueMinutes": 609,
+    "appearances": 12,
+    "premierLeagueMinutes": 902,
     "playedInPremierLeague": true
   },
   {
@@ -17233,8 +17233,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-11-16",
     "nationality": "Brazil",
-    "appearances": 6,
-    "premierLeagueMinutes": 237,
+    "appearances": 10,
+    "premierLeagueMinutes": 545,
     "playedInPremierLeague": true
   },
   {
@@ -17246,8 +17246,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-06-29",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 209,
+    "appearances": 9,
+    "premierLeagueMinutes": 331,
     "playedInPremierLeague": true
   },
   {
@@ -17259,8 +17259,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-12-17",
     "nationality": "Norway",
-    "appearances": 8,
-    "premierLeagueMinutes": 646,
+    "appearances": 12,
+    "premierLeagueMinutes": 970,
     "playedInPremierLeague": true
   },
   {
@@ -17272,8 +17272,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-06-22",
     "nationality": "Spain",
-    "appearances": 8,
-    "premierLeagueMinutes": 173,
+    "appearances": 12,
+    "premierLeagueMinutes": 260,
     "playedInPremierLeague": true
   },
   {
@@ -17285,8 +17285,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-01-14",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 670,
+    "appearances": 11,
+    "premierLeagueMinutes": 912,
     "playedInPremierLeague": true
   },
   {
@@ -17298,8 +17298,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-02-02",
     "nationality": "Spain",
-    "appearances": 6,
-    "premierLeagueMinutes": 99,
+    "appearances": 7,
+    "premierLeagueMinutes": 100,
     "playedInPremierLeague": true
   },
   {
@@ -17311,8 +17311,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-09-26",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 400,
+    "appearances": 9,
+    "premierLeagueMinutes": 480,
     "playedInPremierLeague": true
   },
   {
@@ -17324,8 +17324,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-06-11",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 586,
+    "appearances": 12,
+    "premierLeagueMinutes": 911,
     "playedInPremierLeague": true
   },
   {
@@ -17337,8 +17337,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1998-06-04",
     "nationality": "Sweden",
-    "appearances": 5,
-    "premierLeagueMinutes": 147,
+    "appearances": 9,
+    "premierLeagueMinutes": 213,
     "playedInPremierLeague": true
   },
   {
@@ -17363,8 +17363,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-01-30",
     "nationality": "Greece",
-    "appearances": 5,
-    "premierLeagueMinutes": 362,
+    "appearances": 9,
+    "premierLeagueMinutes": 590,
     "playedInPremierLeague": true
   },
   {
@@ -17376,8 +17376,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-03-10",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 248,
+    "appearances": 9,
+    "premierLeagueMinutes": 597,
     "playedInPremierLeague": true
   },
   {
@@ -17389,8 +17389,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2009-12-31",
     "nationality": "England",
-    "appearances": 2,
-    "premierLeagueMinutes": 19,
+    "appearances": 3,
+    "premierLeagueMinutes": 29,
     "playedInPremierLeague": true
   },
   {
@@ -17428,8 +17428,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-08-21",
     "nationality": "Japan",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 11,
+    "premierLeagueMinutes": 990,
     "playedInPremierLeague": true
   },
   {
@@ -17454,8 +17454,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1994-07-17",
     "nationality": "Sweden",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 11,
+    "premierLeagueMinutes": 990,
     "playedInPremierLeague": true
   },
   {
@@ -17467,8 +17467,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-11-26",
     "nationality": "Congo DR",
-    "appearances": 6,
-    "premierLeagueMinutes": 273,
+    "appearances": 7,
+    "premierLeagueMinutes": 363,
     "playedInPremierLeague": true
   },
   {
@@ -17493,8 +17493,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-08-07",
     "nationality": "Poland",
-    "appearances": 7,
-    "premierLeagueMinutes": 566,
+    "appearances": 9,
+    "premierLeagueMinutes": 678,
     "playedInPremierLeague": true
   },
   {
@@ -17506,8 +17506,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-01-16",
     "nationality": "Spain",
-    "appearances": 5,
-    "premierLeagueMinutes": 290,
+    "appearances": 9,
+    "premierLeagueMinutes": 650,
     "playedInPremierLeague": true
   },
   {
@@ -17519,9 +17519,9 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-01-30",
     "nationality": "England",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 3,
+    "premierLeagueMinutes": 247,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -17532,8 +17532,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-03-10",
     "nationality": "Netherlands",
-    "appearances": 5,
-    "premierLeagueMinutes": 425,
+    "appearances": 9,
+    "premierLeagueMinutes": 785,
     "playedInPremierLeague": true
   },
   {
@@ -17571,8 +17571,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1995-02-06",
     "nationality": "Germany",
-    "appearances": 2,
-    "premierLeagueMinutes": 26,
+    "appearances": 6,
+    "premierLeagueMinutes": 252,
     "playedInPremierLeague": true
   },
   {
@@ -17584,8 +17584,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1993-12-05",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 354,
+    "appearances": 12,
+    "premierLeagueMinutes": 413,
     "playedInPremierLeague": true
   },
   {
@@ -17597,8 +17597,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-11-23",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 713,
+    "appearances": 12,
+    "premierLeagueMinutes": 1061,
     "playedInPremierLeague": true
   },
   {
@@ -17610,8 +17610,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-12-25",
     "nationality": "Argentina",
-    "appearances": 8,
-    "premierLeagueMinutes": 559,
+    "appearances": 10,
+    "premierLeagueMinutes": 642,
     "playedInPremierLeague": true
   },
   {
@@ -17623,8 +17623,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1994-10-18",
     "nationality": "Scotland",
-    "appearances": 8,
-    "premierLeagueMinutes": 634,
+    "appearances": 12,
+    "premierLeagueMinutes": 897,
     "playedInPremierLeague": true
   },
   {
@@ -17649,8 +17649,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-02-12",
     "nationality": "Brazil",
-    "appearances": 5,
-    "premierLeagueMinutes": 366,
+    "appearances": 8,
+    "premierLeagueMinutes": 479,
     "playedInPremierLeague": true
   },
   {
@@ -17675,8 +17675,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-10-14",
     "nationality": "Switzerland",
-    "appearances": 5,
-    "premierLeagueMinutes": 319,
+    "appearances": 9,
+    "premierLeagueMinutes": 610,
     "playedInPremierLeague": true
   },
   {
@@ -17701,8 +17701,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-06-20",
     "nationality": "Senegal",
-    "appearances": 7,
-    "premierLeagueMinutes": 547,
+    "appearances": 11,
+    "premierLeagueMinutes": 876,
     "playedInPremierLeague": true
   },
   {
@@ -17714,8 +17714,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-07-01",
     "nationality": "Argentina",
-    "appearances": 3,
-    "premierLeagueMinutes": 31,
+    "appearances": 4,
+    "premierLeagueMinutes": 34,
     "playedInPremierLeague": true
   },
   {
@@ -17727,8 +17727,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-05-05",
     "nationality": "Brazil",
-    "appearances": 7,
-    "premierLeagueMinutes": 194,
+    "appearances": 11,
+    "premierLeagueMinutes": 486,
     "playedInPremierLeague": true
   },
   {
@@ -17740,8 +17740,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2008-01-24",
     "nationality": "Senegal",
-    "appearances": 5,
-    "premierLeagueMinutes": 108,
+    "appearances": 9,
+    "premierLeagueMinutes": 196,
     "playedInPremierLeague": true
   },
   {
@@ -17753,8 +17753,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2009-01-12",
     "nationality": "Luxembourg",
-    "appearances": 1,
-    "premierLeagueMinutes": 8,
+    "appearances": 4,
+    "premierLeagueMinutes": 36,
     "playedInPremierLeague": true
   },
   {
@@ -17766,8 +17766,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-03-04",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 297,
+    "appearances": 6,
+    "premierLeagueMinutes": 316,
     "playedInPremierLeague": true
   },
   {
@@ -17779,8 +17779,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1992-09-02",
     "nationality": "Argentina",
-    "appearances": 6,
-    "premierLeagueMinutes": 524,
+    "appearances": 8,
+    "premierLeagueMinutes": 704,
     "playedInPremierLeague": true
   },
   {
@@ -17818,8 +17818,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2005-07-31",
     "nationality": "Belgium",
-    "appearances": 2,
-    "premierLeagueMinutes": 105,
+    "appearances": 4,
+    "premierLeagueMinutes": 285,
     "playedInPremierLeague": true
   },
   {
@@ -17831,8 +17831,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-12-17",
     "nationality": "France",
-    "appearances": 4,
-    "premierLeagueMinutes": 312,
+    "appearances": 8,
+    "premierLeagueMinutes": 637,
     "playedInPremierLeague": true
   },
   {
@@ -17870,8 +17870,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-04-10",
     "nationality": "Spain",
-    "appearances": 6,
-    "premierLeagueMinutes": 298,
+    "appearances": 10,
+    "premierLeagueMinutes": 554,
     "playedInPremierLeague": true
   },
   {
@@ -17883,8 +17883,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-05-19",
     "nationality": "France",
-    "appearances": 5,
-    "premierLeagueMinutes": 274,
+    "appearances": 8,
+    "premierLeagueMinutes": 322,
     "playedInPremierLeague": true
   },
   {
@@ -17896,8 +17896,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-02-26",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 611,
+    "appearances": 11,
+    "premierLeagueMinutes": 870,
     "playedInPremierLeague": true
   },
   {
@@ -17922,8 +17922,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-03-03",
     "nationality": "Italy",
-    "appearances": 3,
-    "premierLeagueMinutes": 44,
+    "appearances": 6,
+    "premierLeagueMinutes": 183,
     "playedInPremierLeague": true
   },
   {
@@ -17948,8 +17948,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2006-05-05",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 491,
+    "appearances": 10,
+    "premierLeagueMinutes": 737,
     "playedInPremierLeague": true
   },
   {
@@ -17961,8 +17961,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1990-06-17",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 360,
+    "appearances": 7,
+    "premierLeagueMinutes": 598,
     "playedInPremierLeague": true
   },
   {
@@ -17974,8 +17974,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-07-26",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 700,
+    "appearances": 12,
+    "premierLeagueMinutes": 1060,
     "playedInPremierLeague": true
   },
   {
@@ -17987,8 +17987,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-11-02",
     "nationality": "Ecuador",
-    "appearances": 4,
-    "premierLeagueMinutes": 264,
+    "appearances": 8,
+    "premierLeagueMinutes": 551,
     "playedInPremierLeague": true
   },
   {
@@ -18000,8 +18000,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-05-06",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 698,
+    "appearances": 12,
+    "premierLeagueMinutes": 1058,
     "playedInPremierLeague": true
   },
   {
@@ -18013,8 +18013,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-07-23",
     "nationality": "Argentina",
-    "appearances": 3,
-    "premierLeagueMinutes": 115,
+    "appearances": 4,
+    "premierLeagueMinutes": 118,
     "playedInPremierLeague": true
   },
   {
@@ -18026,8 +18026,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-01-06",
     "nationality": "Belgium",
-    "appearances": 6,
-    "premierLeagueMinutes": 277,
+    "appearances": 10,
+    "premierLeagueMinutes": 637,
     "playedInPremierLeague": true
   },
   {
@@ -18052,8 +18052,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-03-09",
     "nationality": "Portugal",
-    "appearances": 8,
-    "premierLeagueMinutes": 591,
+    "appearances": 12,
+    "premierLeagueMinutes": 854,
     "playedInPremierLeague": true
   },
   {
@@ -18065,8 +18065,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1990-11-26",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 95,
+    "appearances": 10,
+    "premierLeagueMinutes": 197,
     "playedInPremierLeague": true
   },
   {
@@ -18091,9 +18091,9 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-02-03",
     "nationality": "Netherlands",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 3,
+    "premierLeagueMinutes": 111,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -18117,8 +18117,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-04-30",
     "nationality": "Guinea-Bissau",
-    "appearances": 4,
-    "premierLeagueMinutes": 99,
+    "appearances": 8,
+    "premierLeagueMinutes": 133,
     "playedInPremierLeague": true
   },
   {
@@ -18130,8 +18130,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-04-24",
     "nationality": "Brazil",
-    "appearances": 6,
-    "premierLeagueMinutes": 47,
+    "appearances": 9,
+    "premierLeagueMinutes": 241,
     "playedInPremierLeague": true
   },
   {
@@ -18143,8 +18143,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1994-03-07",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -18182,8 +18182,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1992-11-19",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 11,
+    "premierLeagueMinutes": 939,
     "playedInPremierLeague": true
   },
   {
@@ -18208,8 +18208,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1993-01-11",
     "nationality": "England",
-    "appearances": 1,
-    "premierLeagueMinutes": 90,
+    "appearances": 5,
+    "premierLeagueMinutes": 210,
     "playedInPremierLeague": true
   },
   {
@@ -18221,8 +18221,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-05-29",
     "nationality": "Ukraine",
-    "appearances": 7,
-    "premierLeagueMinutes": 613,
+    "appearances": 11,
+    "premierLeagueMinutes": 973,
     "playedInPremierLeague": true
   },
   {
@@ -18234,8 +18234,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-06-27",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 11,
+    "premierLeagueMinutes": 979,
     "playedInPremierLeague": true
   },
   {
@@ -18247,8 +18247,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-05-15",
     "nationality": "Ireland",
-    "appearances": 4,
-    "premierLeagueMinutes": 118,
+    "appearances": 8,
+    "premierLeagueMinutes": 405,
     "playedInPremierLeague": true
   },
   {
@@ -18260,8 +18260,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1994-03-10",
     "nationality": "Denmark",
-    "appearances": 1,
-    "premierLeagueMinutes": 5,
+    "appearances": 2,
+    "premierLeagueMinutes": 10,
     "playedInPremierLeague": true
   },
   {
@@ -18273,8 +18273,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-03-13",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 598,
+    "appearances": 12,
+    "premierLeagueMinutes": 952,
     "playedInPremierLeague": true
   },
   {
@@ -18286,8 +18286,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-06-26",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 165,
+    "appearances": 11,
+    "premierLeagueMinutes": 276,
     "playedInPremierLeague": true
   },
   {
@@ -18299,8 +18299,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-09-06",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 715,
+    "appearances": 12,
+    "premierLeagueMinutes": 1051,
     "playedInPremierLeague": true
   },
   {
@@ -18312,8 +18312,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-11-30",
     "nationality": "Argentina",
-    "appearances": 4,
-    "premierLeagueMinutes": 13,
+    "appearances": 6,
+    "premierLeagueMinutes": 15,
     "playedInPremierLeague": true
   },
   {
@@ -18325,8 +18325,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-07-05",
     "nationality": "Germany",
-    "appearances": 5,
-    "premierLeagueMinutes": 429,
+    "appearances": 9,
+    "premierLeagueMinutes": 660,
     "playedInPremierLeague": true
   },
   {
@@ -18338,8 +18338,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2007-01-19",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 697,
+    "appearances": 12,
+    "premierLeagueMinutes": 966,
     "playedInPremierLeague": true
   },
   {
@@ -18351,8 +18351,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1995-09-10",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 304,
+    "appearances": 8,
+    "premierLeagueMinutes": 437,
     "playedInPremierLeague": true
   },
   {
@@ -18364,8 +18364,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-05-23",
     "nationality": "Wales",
-    "appearances": 8,
-    "premierLeagueMinutes": 379,
+    "appearances": 12,
+    "premierLeagueMinutes": 428,
     "playedInPremierLeague": true
   },
   {
@@ -18377,8 +18377,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-01-12",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 682,
+    "appearances": 12,
+    "premierLeagueMinutes": 1009,
     "playedInPremierLeague": true
   },
   {
@@ -18390,8 +18390,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-02-17",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 46,
+    "appearances": 5,
+    "premierLeagueMinutes": 191,
     "playedInPremierLeague": true
   },
   {
@@ -18416,8 +18416,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-02-04",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 458,
+    "appearances": 12,
+    "premierLeagueMinutes": 698,
     "playedInPremierLeague": true
   },
   {
@@ -18429,8 +18429,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1992-03-04",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -18468,8 +18468,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1995-12-05",
     "nationality": "Belgium",
-    "appearances": 7,
-    "premierLeagueMinutes": 588,
+    "appearances": 10,
+    "premierLeagueMinutes": 765,
     "playedInPremierLeague": true
   },
   {
@@ -18494,8 +18494,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-08-08",
     "nationality": "USA",
-    "appearances": 7,
-    "premierLeagueMinutes": 609,
+    "appearances": 11,
+    "premierLeagueMinutes": 839,
     "playedInPremierLeague": true
   },
   {
@@ -18507,8 +18507,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-05-18",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 152,
+    "appearances": 8,
+    "premierLeagueMinutes": 306,
     "playedInPremierLeague": true
   },
   {
@@ -18520,8 +18520,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1995-10-09",
     "nationality": "Netherlands",
-    "appearances": 3,
-    "premierLeagueMinutes": 126,
+    "appearances": 7,
+    "premierLeagueMinutes": 314,
     "playedInPremierLeague": true
   },
   {
@@ -18546,8 +18546,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-03-19",
     "nationality": "Austria",
-    "appearances": 5,
-    "premierLeagueMinutes": 450,
+    "appearances": 9,
+    "premierLeagueMinutes": 810,
     "playedInPremierLeague": true
   },
   {
@@ -18559,8 +18559,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-12-31",
     "nationality": "Nigeria",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -18572,8 +18572,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-05-03",
     "nationality": "Nigeria",
-    "appearances": 8,
-    "premierLeagueMinutes": 657,
+    "appearances": 12,
+    "premierLeagueMinutes": 964,
     "playedInPremierLeague": true
   },
   {
@@ -18585,8 +18585,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1991-01-20",
     "nationality": "England",
-    "appearances": 2,
-    "premierLeagueMinutes": 21,
+    "appearances": 5,
+    "premierLeagueMinutes": 54,
     "playedInPremierLeague": true
   },
   {
@@ -18611,8 +18611,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-02-14",
     "nationality": "Norway",
-    "appearances": 8,
-    "premierLeagueMinutes": 556,
+    "appearances": 12,
+    "premierLeagueMinutes": 916,
     "playedInPremierLeague": true
   },
   {
@@ -18637,8 +18637,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-06-27",
     "nationality": "Sweden",
-    "appearances": 5,
-    "premierLeagueMinutes": 102,
+    "appearances": 8,
+    "premierLeagueMinutes": 155,
     "playedInPremierLeague": true
   },
   {
@@ -18650,8 +18650,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-11-05",
     "nationality": "Northern Ireland",
-    "appearances": 8,
-    "premierLeagueMinutes": 553,
+    "appearances": 12,
+    "premierLeagueMinutes": 901,
     "playedInPremierLeague": true
   },
   {
@@ -18663,8 +18663,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2007-01-03",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 657,
+    "appearances": 12,
+    "premierLeagueMinutes": 965,
     "playedInPremierLeague": true
   },
   {
@@ -18676,8 +18676,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-11-11",
     "nationality": "Spain",
-    "appearances": 6,
-    "premierLeagueMinutes": 247,
+    "appearances": 10,
+    "premierLeagueMinutes": 298,
     "playedInPremierLeague": true
   },
   {
@@ -18702,8 +18702,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-05-04",
     "nationality": "Brazil",
-    "appearances": 6,
-    "premierLeagueMinutes": 68,
+    "appearances": 10,
+    "premierLeagueMinutes": 268,
     "playedInPremierLeague": true
   },
   {
@@ -18728,8 +18728,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-07-12",
     "nationality": "Norway",
-    "appearances": 8,
-    "premierLeagueMinutes": 575,
+    "appearances": 11,
+    "premierLeagueMinutes": 805,
     "playedInPremierLeague": true
   },
   {
@@ -18754,9 +18754,22 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-03-24",
     "nationality": "Spain",
-    "appearances": 8,
-    "premierLeagueMinutes": 668,
+    "appearances": 12,
+    "premierLeagueMinutes": 891,
     "playedInPremierLeague": true
+  },
+  {
+    "season": 2026,
+    "teamId": 63,
+    "playerId": 304210,
+    "name": "Dino Kaiser",
+    "position": null,
+    "positionGroup": null,
+    "dateOfBirth": "2007-02-09",
+    "nationality": "England",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
   },
   {
     "season": 2026,
@@ -18767,8 +18780,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1992-10-02",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -18832,8 +18845,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1996-05-12",
     "nationality": "Greece",
-    "appearances": 3,
-    "premierLeagueMinutes": 66,
+    "appearances": 4,
+    "premierLeagueMinutes": 75,
     "playedInPremierLeague": true
   },
   {
@@ -18845,8 +18858,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-05-23",
     "nationality": "England",
-    "appearances": 2,
-    "premierLeagueMinutes": 13,
+    "appearances": 4,
+    "premierLeagueMinutes": 19,
     "playedInPremierLeague": true
   },
   {
@@ -18858,8 +18871,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1991-07-08",
     "nationality": "Netherlands",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -18871,8 +18884,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-03-07",
     "nationality": "Uruguay",
-    "appearances": 8,
-    "premierLeagueMinutes": 493,
+    "appearances": 12,
+    "premierLeagueMinutes": 763,
     "playedInPremierLeague": true
   },
   {
@@ -18884,8 +18897,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-12-10",
     "nationality": "Netherlands",
-    "appearances": 5,
-    "premierLeagueMinutes": 199,
+    "appearances": 7,
+    "premierLeagueMinutes": 284,
     "playedInPremierLeague": true
   },
   {
@@ -18897,8 +18910,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-11-07",
     "nationality": "Hungary",
-    "appearances": 8,
-    "premierLeagueMinutes": 652,
+    "appearances": 12,
+    "premierLeagueMinutes": 1002,
     "playedInPremierLeague": true
   },
   {
@@ -18936,8 +18949,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-07-13",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 682,
+    "appearances": 12,
+    "premierLeagueMinutes": 1042,
     "playedInPremierLeague": true
   },
   {
@@ -18962,8 +18975,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-10-25",
     "nationality": "Hungary",
-    "appearances": 6,
-    "premierLeagueMinutes": 471,
+    "appearances": 10,
+    "premierLeagueMinutes": 751,
     "playedInPremierLeague": true
   },
   {
@@ -18975,8 +18988,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-05-03",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 621,
+    "appearances": 12,
+    "premierLeagueMinutes": 969,
     "playedInPremierLeague": true
   },
   {
@@ -18988,8 +19001,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-12-24",
     "nationality": "Argentina",
-    "appearances": 8,
-    "premierLeagueMinutes": 576,
+    "appearances": 12,
+    "premierLeagueMinutes": 917,
     "playedInPremierLeague": true
   },
   {
@@ -19027,8 +19040,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2007-06-30",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 145,
+    "appearances": 10,
+    "premierLeagueMinutes": 272,
     "playedInPremierLeague": true
   },
   {
@@ -19053,8 +19066,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-09-21",
     "nationality": "Sweden",
-    "appearances": 7,
-    "premierLeagueMinutes": 567,
+    "appearances": 11,
+    "premierLeagueMinutes": 921,
     "playedInPremierLeague": true
   },
   {
@@ -19066,8 +19079,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-05-07",
     "nationality": "Netherlands",
-    "appearances": 6,
-    "premierLeagueMinutes": 460,
+    "appearances": 8,
+    "premierLeagueMinutes": 601,
     "playedInPremierLeague": true
   },
   {
@@ -19092,8 +19105,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-09-02",
     "nationality": "France",
-    "appearances": 6,
-    "premierLeagueMinutes": 421,
+    "appearances": 10,
+    "premierLeagueMinutes": 723,
     "playedInPremierLeague": true
   },
   {
@@ -19105,8 +19118,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-09-19",
     "nationality": "Wales",
-    "appearances": 6,
-    "premierLeagueMinutes": 120,
+    "appearances": 10,
+    "premierLeagueMinutes": 136,
     "playedInPremierLeague": true
   },
   {
@@ -19118,8 +19131,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-07-13",
     "nationality": "Spain",
-    "appearances": 7,
-    "premierLeagueMinutes": 425,
+    "appearances": 11,
+    "premierLeagueMinutes": 489,
     "playedInPremierLeague": true
   },
   {
@@ -19131,8 +19144,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2008-08-29",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 165,
+    "appearances": 10,
+    "premierLeagueMinutes": 337,
     "playedInPremierLeague": true
   },
   {
@@ -19170,8 +19183,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1999-02-25",
     "nationality": "Italy",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -19209,8 +19222,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-05-14",
     "nationality": "Portugal",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 11,
+    "premierLeagueMinutes": 990,
     "playedInPremierLeague": true
   },
   {
@@ -19222,8 +19235,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-08-27",
     "nationality": "Portugal",
-    "appearances": 5,
-    "premierLeagueMinutes": 378,
+    "appearances": 8,
+    "premierLeagueMinutes": 603,
     "playedInPremierLeague": true
   },
   {
@@ -19235,8 +19248,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-07-13",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 675,
+    "appearances": 11,
+    "premierLeagueMinutes": 900,
     "playedInPremierLeague": true
   },
   {
@@ -19248,8 +19261,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-01-23",
     "nationality": "Croatia",
-    "appearances": 8,
-    "premierLeagueMinutes": 577,
+    "appearances": 12,
+    "premierLeagueMinutes": 802,
     "playedInPremierLeague": true
   },
   {
@@ -19274,8 +19287,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-03-21",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 288,
+    "appearances": 10,
+    "premierLeagueMinutes": 459,
     "playedInPremierLeague": true
   },
   {
@@ -19287,8 +19300,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-02-29",
     "nationality": "Uzbekistan",
-    "appearances": 5,
-    "premierLeagueMinutes": 372,
+    "appearances": 9,
+    "premierLeagueMinutes": 732,
     "playedInPremierLeague": true
   },
   {
@@ -19313,8 +19326,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1994-05-06",
     "nationality": "Croatia",
-    "appearances": 3,
-    "premierLeagueMinutes": 91,
+    "appearances": 4,
+    "premierLeagueMinutes": 104,
     "playedInPremierLeague": true
   },
   {
@@ -19326,8 +19339,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-05-28",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 338,
+    "appearances": 10,
+    "premierLeagueMinutes": 453,
     "playedInPremierLeague": true
   },
   {
@@ -19339,8 +19352,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-01-17",
     "nationality": "Argentina",
-    "appearances": 7,
-    "premierLeagueMinutes": 480,
+    "appearances": 11,
+    "premierLeagueMinutes": 691,
     "playedInPremierLeague": true
   },
   {
@@ -19352,8 +19365,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-11-06",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 606,
+    "appearances": 12,
+    "premierLeagueMinutes": 966,
     "playedInPremierLeague": true
   },
   {
@@ -19365,8 +19378,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-08-17",
     "nationality": "France",
-    "appearances": 7,
-    "premierLeagueMinutes": 437,
+    "appearances": 10,
+    "premierLeagueMinutes": 582,
     "playedInPremierLeague": true
   },
   {
@@ -19378,8 +19391,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2007-10-02",
     "nationality": "France",
-    "appearances": 4,
-    "premierLeagueMinutes": 122,
+    "appearances": 7,
+    "premierLeagueMinutes": 350,
     "playedInPremierLeague": true
   },
   {
@@ -19404,8 +19417,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-07-21",
     "nationality": "Norway",
-    "appearances": 8,
-    "premierLeagueMinutes": 709,
+    "appearances": 12,
+    "premierLeagueMinutes": 1069,
     "playedInPremierLeague": true
   },
   {
@@ -19417,8 +19430,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-03-06",
     "nationality": "Senegal",
-    "appearances": 8,
-    "premierLeagueMinutes": 598,
+    "appearances": 12,
+    "premierLeagueMinutes": 919,
     "playedInPremierLeague": true
   },
   {
@@ -19430,8 +19443,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-05-27",
     "nationality": "Belgium",
-    "appearances": 4,
-    "premierLeagueMinutes": 215,
+    "appearances": 8,
+    "premierLeagueMinutes": 551,
     "playedInPremierLeague": true
   },
   {
@@ -19443,8 +19456,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-04-19",
     "nationality": "Brazil",
-    "appearances": 1,
-    "premierLeagueMinutes": 10,
+    "appearances": 3,
+    "premierLeagueMinutes": 33,
     "playedInPremierLeague": true
   },
   {
@@ -19495,8 +19508,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-07-07",
     "nationality": "Belgium",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -19521,8 +19534,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1993-03-05",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1013,
     "playedInPremierLeague": true
   },
   {
@@ -19534,9 +19547,9 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-08-12",
     "nationality": "Netherlands",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 1,
+    "premierLeagueMinutes": 90,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -19547,8 +19560,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-11-14",
     "nationality": "Morocco",
-    "appearances": 4,
-    "premierLeagueMinutes": 142,
+    "appearances": 6,
+    "premierLeagueMinutes": 257,
     "playedInPremierLeague": true
   },
   {
@@ -19560,8 +19573,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1995-07-12",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 425,
+    "appearances": 6,
+    "premierLeagueMinutes": 470,
     "playedInPremierLeague": true
   },
   {
@@ -19573,8 +19586,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-03-18",
     "nationality": "Portugal",
-    "appearances": 8,
-    "premierLeagueMinutes": 557,
+    "appearances": 12,
+    "premierLeagueMinutes": 892,
     "playedInPremierLeague": true
   },
   {
@@ -19586,8 +19599,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-01-18",
     "nationality": "Argentina",
-    "appearances": 7,
-    "premierLeagueMinutes": 520,
+    "appearances": 10,
+    "premierLeagueMinutes": 717,
     "playedInPremierLeague": true
   },
   {
@@ -19599,8 +19612,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-11-13",
     "nationality": "France",
-    "appearances": 5,
-    "premierLeagueMinutes": 260,
+    "appearances": 9,
+    "premierLeagueMinutes": 537,
     "playedInPremierLeague": true
   },
   {
@@ -19625,8 +19638,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2006-09-22",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 155,
+    "appearances": 5,
+    "premierLeagueMinutes": 224,
     "playedInPremierLeague": true
   },
   {
@@ -19638,8 +19651,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1994-09-08",
     "nationality": "Portugal",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 11,
+    "premierLeagueMinutes": 990,
     "playedInPremierLeague": true
   },
   {
@@ -19651,8 +19664,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-05-07",
     "nationality": "Belgium",
-    "appearances": 8,
-    "premierLeagueMinutes": 588,
+    "appearances": 11,
+    "premierLeagueMinutes": 799,
     "playedInPremierLeague": true
   },
   {
@@ -19664,8 +19677,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-01-10",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 116,
+    "appearances": 7,
+    "premierLeagueMinutes": 196,
     "playedInPremierLeague": true
   },
   {
@@ -19690,8 +19703,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-05-03",
     "nationality": "Brazil",
-    "appearances": 5,
-    "premierLeagueMinutes": 262,
+    "appearances": 7,
+    "premierLeagueMinutes": 330,
     "playedInPremierLeague": true
   },
   {
@@ -19703,8 +19716,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-01-03",
     "nationality": "Cameroon",
-    "appearances": 3,
-    "premierLeagueMinutes": 175,
+    "appearances": 4,
+    "premierLeagueMinutes": 232,
     "playedInPremierLeague": true
   },
   {
@@ -19716,8 +19729,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-04-19",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 444,
+    "appearances": 10,
+    "premierLeagueMinutes": 742,
     "playedInPremierLeague": true
   },
   {
@@ -19755,8 +19768,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-08-07",
     "nationality": "Cameroon",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 958,
     "playedInPremierLeague": true
   },
   {
@@ -19768,8 +19781,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-05-27",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 548,
+    "appearances": 12,
+    "premierLeagueMinutes": 775,
     "playedInPremierLeague": true
   },
   {
@@ -19781,8 +19794,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-05-22",
     "nationality": "Netherlands",
-    "appearances": 4,
-    "premierLeagueMinutes": 69,
+    "appearances": 8,
+    "premierLeagueMinutes": 196,
     "playedInPremierLeague": true
   },
   {
@@ -19807,8 +19820,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-07-11",
     "nationality": "Ivory Coast",
-    "appearances": 3,
-    "premierLeagueMinutes": 225,
+    "appearances": 6,
+    "premierLeagueMinutes": 411,
     "playedInPremierLeague": true
   },
   {
@@ -19820,8 +19833,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-10-26",
     "nationality": "Denmark",
-    "appearances": 5,
-    "premierLeagueMinutes": 171,
+    "appearances": 8,
+    "premierLeagueMinutes": 328,
     "playedInPremierLeague": true
   },
   {
@@ -19833,8 +19846,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-04-14",
     "nationality": "England",
-    "appearances": 2,
-    "premierLeagueMinutes": 22,
+    "appearances": 4,
+    "premierLeagueMinutes": 66,
     "playedInPremierLeague": true
   },
   {
@@ -19885,8 +19898,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-07-13",
     "nationality": "Czech Republic",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -19911,8 +19924,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1991-12-20",
     "nationality": "Switzerland",
-    "appearances": 3,
-    "premierLeagueMinutes": 115,
+    "appearances": 5,
+    "premierLeagueMinutes": 210,
     "playedInPremierLeague": true
   },
   {
@@ -19924,8 +19937,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1992-05-09",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 92,
+    "appearances": 7,
+    "premierLeagueMinutes": 452,
     "playedInPremierLeague": true
   },
   {
@@ -19937,8 +19950,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-01-12",
     "nationality": "Netherlands",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 8,
+    "premierLeagueMinutes": 631,
     "playedInPremierLeague": true
   },
   {
@@ -19950,8 +19963,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-08-18",
     "nationality": "Austria",
-    "appearances": 6,
-    "premierLeagueMinutes": 448,
+    "appearances": 10,
+    "premierLeagueMinutes": 675,
     "playedInPremierLeague": true
   },
   {
@@ -19963,8 +19976,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-08-08",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 631,
+    "appearances": 11,
+    "premierLeagueMinutes": 895,
     "playedInPremierLeague": true
   },
   {
@@ -19976,8 +19989,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-11-12",
     "nationality": "England",
-    "appearances": 2,
-    "premierLeagueMinutes": 33,
+    "appearances": 4,
+    "premierLeagueMinutes": 161,
     "playedInPremierLeague": true
   },
   {
@@ -19989,8 +20002,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-09-08",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 719,
+    "appearances": 12,
+    "premierLeagueMinutes": 1079,
     "playedInPremierLeague": true
   },
   {
@@ -20002,8 +20015,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-08-20",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 473,
+    "appearances": 12,
+    "premierLeagueMinutes": 717,
     "playedInPremierLeague": true
   },
   {
@@ -20015,8 +20028,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-08-14",
     "nationality": "Brazil",
-    "appearances": 3,
-    "premierLeagueMinutes": 204,
+    "appearances": 4,
+    "premierLeagueMinutes": 278,
     "playedInPremierLeague": true
   },
   {
@@ -20028,8 +20041,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-05-28",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 82,
+    "appearances": 7,
+    "premierLeagueMinutes": 225,
     "playedInPremierLeague": true
   },
   {
@@ -20041,8 +20054,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-01-03",
     "nationality": "Spain",
-    "appearances": 6,
-    "premierLeagueMinutes": 434,
+    "appearances": 8,
+    "premierLeagueMinutes": 557,
     "playedInPremierLeague": true
   },
   {
@@ -20054,8 +20067,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-05-01",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 544,
+    "appearances": 10,
+    "premierLeagueMinutes": 753,
     "playedInPremierLeague": true
   },
   {
@@ -20067,8 +20080,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2008-01-11",
     "nationality": "Netherlands",
-    "appearances": 6,
-    "premierLeagueMinutes": 228,
+    "appearances": 9,
+    "premierLeagueMinutes": 372,
     "playedInPremierLeague": true
   },
   {
@@ -20080,8 +20093,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-07-14",
     "nationality": "France",
-    "appearances": 3,
-    "premierLeagueMinutes": 27,
+    "appearances": 4,
+    "premierLeagueMinutes": 33,
     "playedInPremierLeague": true
   },
   {
@@ -20093,8 +20106,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1996-09-03",
     "nationality": "Congo DR",
-    "appearances": 8,
-    "premierLeagueMinutes": 621,
+    "appearances": 12,
+    "premierLeagueMinutes": 737,
     "playedInPremierLeague": true
   },
   {
@@ -20106,8 +20119,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1995-02-24",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 329,
+    "appearances": 11,
+    "premierLeagueMinutes": 497,
     "playedInPremierLeague": true
   },
   {
@@ -20119,8 +20132,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-12-09",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 706,
+    "appearances": 12,
+    "premierLeagueMinutes": 1066,
     "playedInPremierLeague": true
   },
   {
@@ -20132,8 +20145,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-04-27",
     "nationality": "Sweden",
-    "appearances": 4,
-    "premierLeagueMinutes": 245,
+    "appearances": 8,
+    "premierLeagueMinutes": 460,
     "playedInPremierLeague": true
   },
   {
@@ -20145,8 +20158,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-08-04",
     "nationality": "Denmark",
-    "appearances": 4,
-    "premierLeagueMinutes": 177,
+    "appearances": 8,
+    "premierLeagueMinutes": 507,
     "playedInPremierLeague": true
   },
   {
@@ -20158,8 +20171,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-02-03",
     "nationality": "Belgium",
-    "appearances": 5,
-    "premierLeagueMinutes": 302,
+    "appearances": 6,
+    "premierLeagueMinutes": 318,
     "playedInPremierLeague": true
   },
   {
@@ -20171,8 +20184,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-03-02",
     "nationality": "Ivory Coast",
-    "appearances": 5,
-    "premierLeagueMinutes": 115,
+    "appearances": 6,
+    "premierLeagueMinutes": 118,
     "playedInPremierLeague": true
   },
   {
@@ -20197,8 +20210,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2003-01-17",
     "nationality": "Netherlands",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -20223,8 +20236,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1991-09-12",
     "nationality": "Belgium",
-    "appearances": 6,
-    "premierLeagueMinutes": 429,
+    "appearances": 10,
+    "premierLeagueMinutes": 635,
     "playedInPremierLeague": true
   },
   {
@@ -20236,8 +20249,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1994-11-21",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 187,
+    "appearances": 7,
+    "premierLeagueMinutes": 547,
     "playedInPremierLeague": true
   },
   {
@@ -20262,8 +20275,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-11-01",
     "nationality": "France",
-    "appearances": 7,
-    "premierLeagueMinutes": 591,
+    "appearances": 10,
+    "premierLeagueMinutes": 861,
     "playedInPremierLeague": true
   },
   {
@@ -20275,8 +20288,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1994-01-21",
     "nationality": "Mozambique",
-    "appearances": 7,
-    "premierLeagueMinutes": 612,
+    "appearances": 11,
+    "premierLeagueMinutes": 972,
     "playedInPremierLeague": true
   },
   {
@@ -20288,8 +20301,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1996-12-26",
     "nationality": "Paraguay",
-    "appearances": 3,
-    "premierLeagueMinutes": 119,
+    "appearances": 4,
+    "premierLeagueMinutes": 209,
     "playedInPremierLeague": true
   },
   {
@@ -20301,8 +20314,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-03-18",
     "nationality": "Northern Ireland",
-    "appearances": 7,
-    "premierLeagueMinutes": 476,
+    "appearances": 11,
+    "premierLeagueMinutes": 820,
     "playedInPremierLeague": true
   },
   {
@@ -20353,8 +20366,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1992-09-27",
     "nationality": "Switzerland",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 10,
+    "premierLeagueMinutes": 813,
     "playedInPremierLeague": true
   },
   {
@@ -20379,8 +20392,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-02-03",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 686,
+    "appearances": 12,
+    "premierLeagueMinutes": 1021,
     "playedInPremierLeague": true
   },
   {
@@ -20405,8 +20418,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-12-17",
     "nationality": "Congo DR",
-    "appearances": 8,
-    "premierLeagueMinutes": 680,
+    "appearances": 12,
+    "premierLeagueMinutes": 1015,
     "playedInPremierLeague": true
   },
   {
@@ -20418,8 +20431,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2007-06-18",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 171,
+    "appearances": 7,
+    "premierLeagueMinutes": 250,
     "playedInPremierLeague": true
   },
   {
@@ -20431,8 +20444,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-12-17",
     "nationality": "DR Congo",
-    "appearances": 1,
-    "premierLeagueMinutes": 25,
+    "appearances": 4,
+    "premierLeagueMinutes": 291,
     "playedInPremierLeague": true
   },
   {
@@ -20444,8 +20457,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-08-27",
     "nationality": "Haiti",
-    "appearances": 6,
-    "premierLeagueMinutes": 207,
+    "appearances": 10,
+    "premierLeagueMinutes": 414,
     "playedInPremierLeague": true
   },
   {
@@ -20457,8 +20470,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-02-01",
     "nationality": "Netherlands",
-    "appearances": 6,
-    "premierLeagueMinutes": 463,
+    "appearances": 8,
+    "premierLeagueMinutes": 619,
     "playedInPremierLeague": true
   },
   {
@@ -20496,8 +20509,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-03-31",
     "nationality": "Belgium",
-    "appearances": 4,
-    "premierLeagueMinutes": 116,
+    "appearances": 6,
+    "premierLeagueMinutes": 145,
     "playedInPremierLeague": true
   },
   {
@@ -20509,8 +20522,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-06-19",
     "nationality": "Ecuador",
-    "appearances": 7,
-    "premierLeagueMinutes": 463,
+    "appearances": 11,
+    "premierLeagueMinutes": 548,
     "playedInPremierLeague": true
   },
   {
@@ -20522,8 +20535,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-05-09",
     "nationality": "Morocco",
-    "appearances": 2,
-    "premierLeagueMinutes": 42,
+    "appearances": 6,
+    "premierLeagueMinutes": 327,
     "playedInPremierLeague": true
   },
   {
@@ -20535,9 +20548,22 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-02-09",
     "nationality": "Ivory Coast",
-    "appearances": 1,
-    "premierLeagueMinutes": 17,
+    "appearances": 2,
+    "premierLeagueMinutes": 25,
     "playedInPremierLeague": true
+  },
+  {
+    "season": 2026,
+    "teamId": 71,
+    "playerId": 304337,
+    "name": "Joe Cowan",
+    "position": null,
+    "positionGroup": null,
+    "dateOfBirth": "2008-09-12",
+    "nationality": "England",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
   },
   {
     "season": 2026,
@@ -20574,8 +20600,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2003-03-13",
     "nationality": "Czech Republic",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -20587,8 +20613,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1994-03-11",
     "nationality": "Scotland",
-    "appearances": 7,
-    "premierLeagueMinutes": 498,
+    "appearances": 11,
+    "premierLeagueMinutes": 765,
     "playedInPremierLeague": true
   },
   {
@@ -20626,8 +20652,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-05-10",
     "nationality": "Argentina",
-    "appearances": 2,
-    "premierLeagueMinutes": 178,
+    "appearances": 3,
+    "premierLeagueMinutes": 268,
     "playedInPremierLeague": true
   },
   {
@@ -20639,8 +20665,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-09-13",
     "nationality": "Spain",
-    "appearances": 4,
-    "premierLeagueMinutes": 223,
+    "appearances": 7,
+    "premierLeagueMinutes": 422,
     "playedInPremierLeague": true
   },
   {
@@ -20652,8 +20678,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-06-08",
     "nationality": "Netherlands",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -20665,8 +20691,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-04-19",
     "nationality": "Netherlands",
-    "appearances": 7,
-    "premierLeagueMinutes": 556,
+    "appearances": 10,
+    "premierLeagueMinutes": 826,
     "playedInPremierLeague": true
   },
   {
@@ -20678,8 +20704,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-11-28",
     "nationality": "Italy",
-    "appearances": 4,
-    "premierLeagueMinutes": 159,
+    "appearances": 7,
+    "premierLeagueMinutes": 251,
     "playedInPremierLeague": true
   },
   {
@@ -20691,8 +20717,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2006-03-12",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 577,
+    "appearances": 11,
+    "premierLeagueMinutes": 803,
     "playedInPremierLeague": true
   },
   {
@@ -20704,8 +20730,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-04-25",
     "nationality": "Sweden",
-    "appearances": 2,
-    "premierLeagueMinutes": 4,
+    "appearances": 5,
+    "premierLeagueMinutes": 56,
     "playedInPremierLeague": true
   },
   {
@@ -20717,8 +20743,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-06-25",
     "nationality": "Uruguay",
-    "appearances": 6,
-    "premierLeagueMinutes": 381,
+    "appearances": 8,
+    "premierLeagueMinutes": 496,
     "playedInPremierLeague": true
   },
   {
@@ -20730,8 +20756,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-05-08",
     "nationality": "Italy",
-    "appearances": 8,
-    "premierLeagueMinutes": 697,
+    "appearances": 11,
+    "premierLeagueMinutes": 967,
     "playedInPremierLeague": true
   },
   {
@@ -20743,8 +20769,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-11-23",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 193,
+    "appearances": 8,
+    "premierLeagueMinutes": 326,
     "playedInPremierLeague": true
   },
   {
@@ -20756,8 +20782,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-02-06",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 267,
+    "appearances": 10,
+    "premierLeagueMinutes": 425,
     "playedInPremierLeague": true
   },
   {
@@ -20782,8 +20808,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-07-10",
     "nationality": "Portugal",
-    "appearances": 8,
-    "premierLeagueMinutes": 359,
+    "appearances": 12,
+    "premierLeagueMinutes": 604,
     "playedInPremierLeague": true
   },
   {
@@ -20795,8 +20821,21 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-02-02",
     "nationality": "Sweden",
+    "appearances": 5,
+    "premierLeagueMinutes": 169,
+    "playedInPremierLeague": true
+  },
+  {
+    "season": 2026,
+    "teamId": 73,
+    "playerId": 272687,
+    "name": "Luca Williams-Barnett",
+    "position": "Midfield",
+    "positionGroup": "MID",
+    "dateOfBirth": "2008-10-01",
+    "nationality": "England",
     "appearances": 4,
-    "premierLeagueMinutes": 143,
+    "premierLeagueMinutes": 91,
     "playedInPremierLeague": true
   },
   {
@@ -20808,8 +20847,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-09-14",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 375,
+    "appearances": 12,
+    "premierLeagueMinutes": 640,
     "playedInPremierLeague": true
   },
   {
@@ -20834,8 +20873,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-02-07",
     "nationality": "Egypt",
-    "appearances": 7,
-    "premierLeagueMinutes": 513,
+    "appearances": 11,
+    "premierLeagueMinutes": 749,
     "playedInPremierLeague": true
   },
   {
@@ -20847,8 +20886,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-08-02",
     "nationality": "Ghana",
-    "appearances": 7,
-    "premierLeagueMinutes": 362,
+    "appearances": 11,
+    "premierLeagueMinutes": 699,
     "playedInPremierLeague": true
   },
   {
@@ -20873,8 +20912,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-04-10",
     "nationality": "Brazil",
-    "appearances": 4,
-    "premierLeagueMinutes": 330,
+    "appearances": 5,
+    "premierLeagueMinutes": 355,
     "playedInPremierLeague": true
   },
   {
@@ -20886,8 +20925,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-04-27",
     "nationality": "France",
-    "appearances": 6,
-    "premierLeagueMinutes": 348,
+    "appearances": 8,
+    "premierLeagueMinutes": 477,
     "playedInPremierLeague": true
   },
   {
@@ -20938,8 +20977,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-11-08",
     "nationality": "Greece",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -20977,8 +21016,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1992-10-20",
     "nationality": "Ireland",
-    "appearances": 8,
-    "premierLeagueMinutes": 707,
+    "appearances": 11,
+    "premierLeagueMinutes": 932,
     "playedInPremierLeague": true
   },
   {
@@ -20990,8 +21029,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1995-10-15",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 592,
+    "appearances": 11,
+    "premierLeagueMinutes": 811,
     "playedInPremierLeague": true
   },
   {
@@ -21003,8 +21042,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1993-11-09",
     "nationality": "Nigeria",
-    "appearances": 8,
-    "premierLeagueMinutes": 693,
+    "appearances": 12,
+    "premierLeagueMinutes": 1031,
     "playedInPremierLeague": true
   },
   {
@@ -21016,8 +21055,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-01-26",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 593,
+    "appearances": 12,
+    "premierLeagueMinutes": 734,
     "playedInPremierLeague": true
   },
   {
@@ -21029,8 +21068,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-01-12",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 126,
+    "appearances": 8,
+    "premierLeagueMinutes": 264,
     "playedInPremierLeague": true
   },
   {
@@ -21055,8 +21094,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-08-16",
     "nationality": "Senegal",
-    "appearances": 5,
-    "premierLeagueMinutes": 339,
+    "appearances": 9,
+    "premierLeagueMinutes": 699,
     "playedInPremierLeague": true
   },
   {
@@ -21068,8 +21107,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2007-09-05",
     "nationality": "Australia",
-    "appearances": 7,
-    "premierLeagueMinutes": 332,
+    "appearances": 8,
+    "premierLeagueMinutes": 353,
     "playedInPremierLeague": true
   },
   {
@@ -21081,8 +21120,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-09-11",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 675,
+    "appearances": 12,
+    "premierLeagueMinutes": 1030,
     "playedInPremierLeague": true
   },
   {
@@ -21107,8 +21146,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1995-05-10",
     "nationality": "Japan",
-    "appearances": 4,
-    "premierLeagueMinutes": 93,
+    "appearances": 5,
+    "premierLeagueMinutes": 106,
     "playedInPremierLeague": true
   },
   {
@@ -21133,8 +21172,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-08-12",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 211,
+    "appearances": 9,
+    "premierLeagueMinutes": 405,
     "playedInPremierLeague": true
   },
   {
@@ -21146,8 +21185,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-08-05",
     "nationality": "France",
-    "appearances": 3,
-    "premierLeagueMinutes": 138,
+    "appearances": 6,
+    "premierLeagueMinutes": 349,
     "playedInPremierLeague": true
   },
   {
@@ -21172,8 +21211,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-10-31",
     "nationality": "Norway",
-    "appearances": 1,
-    "premierLeagueMinutes": 8,
+    "appearances": 2,
+    "premierLeagueMinutes": 30,
     "playedInPremierLeague": true
   },
   {
@@ -21198,9 +21237,9 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-12-25",
     "nationality": "Greece",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 2,
+    "premierLeagueMinutes": 18,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -21211,8 +21250,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1996-06-04",
     "nationality": "Scotland",
-    "appearances": 8,
-    "premierLeagueMinutes": 706,
+    "appearances": 12,
+    "premierLeagueMinutes": 1059,
     "playedInPremierLeague": true
   },
   {
@@ -21224,8 +21263,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-08-22",
     "nationality": "Wales",
-    "appearances": 5,
-    "premierLeagueMinutes": 271,
+    "appearances": 7,
+    "premierLeagueMinutes": 392,
     "playedInPremierLeague": true
   },
   {
@@ -21250,8 +21289,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-05-04",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 97,
+    "appearances": 6,
+    "premierLeagueMinutes": 128,
     "playedInPremierLeague": true
   },
   {
@@ -21263,8 +21302,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-01-19",
     "nationality": "France",
-    "appearances": 5,
-    "premierLeagueMinutes": 97,
+    "appearances": 9,
+    "premierLeagueMinutes": 237,
     "playedInPremierLeague": true
   },
   {
@@ -21276,8 +21315,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-06-22",
     "nationality": "Sweden",
-    "appearances": 6,
-    "premierLeagueMinutes": 365,
+    "appearances": 10,
+    "premierLeagueMinutes": 655,
     "playedInPremierLeague": true
   },
   {
@@ -21289,9 +21328,9 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-11-08",
     "nationality": "Germany",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 1,
+    "premierLeagueMinutes": 6,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -21315,8 +21354,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-06-01",
     "nationality": "Algeria",
-    "appearances": 8,
-    "premierLeagueMinutes": 595,
+    "appearances": 11,
+    "premierLeagueMinutes": 858,
     "playedInPremierLeague": true
   },
   {
@@ -21354,8 +21393,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-10-10",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -21367,8 +21406,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1996-09-30",
     "nationality": "Switzerland",
-    "appearances": 6,
-    "premierLeagueMinutes": 501,
+    "appearances": 10,
+    "premierLeagueMinutes": 861,
     "playedInPremierLeague": true
   },
   {
@@ -21380,8 +21419,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-07-27",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 630,
+    "appearances": 12,
+    "premierLeagueMinutes": 985,
     "playedInPremierLeague": true
   },
   {
@@ -21393,8 +21432,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-02-23",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 708,
+    "appearances": 12,
+    "premierLeagueMinutes": 1061,
     "playedInPremierLeague": true
   },
   {
@@ -21406,8 +21445,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-10-22",
     "nationality": "Wales",
-    "appearances": 2,
-    "premierLeagueMinutes": 123,
+    "appearances": 4,
+    "premierLeagueMinutes": 128,
     "playedInPremierLeague": true
   },
   {
@@ -21419,8 +21458,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-04-29",
     "nationality": "Sweden",
-    "appearances": 6,
-    "premierLeagueMinutes": 522,
+    "appearances": 10,
+    "premierLeagueMinutes": 803,
     "playedInPremierLeague": true
   },
   {
@@ -21445,8 +21484,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-11-06",
     "nationality": "France",
-    "appearances": 1,
-    "premierLeagueMinutes": 18,
+    "appearances": 4,
+    "premierLeagueMinutes": 71,
     "playedInPremierLeague": true
   },
   {
@@ -21458,8 +21497,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-02-28",
     "nationality": "Bosnia-Herzegovina",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -21471,8 +21510,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-10-30",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 20,
+    "appearances": 8,
+    "premierLeagueMinutes": 294,
     "playedInPremierLeague": true
   },
   {
@@ -21484,8 +21523,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-09-14",
     "nationality": "Wales",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -21497,8 +21536,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-09-10",
     "nationality": "Japan",
-    "appearances": 7,
-    "premierLeagueMinutes": 493,
+    "appearances": 11,
+    "premierLeagueMinutes": 787,
     "playedInPremierLeague": true
   },
   {
@@ -21510,8 +21549,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-11-15",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 651,
+    "appearances": 11,
+    "premierLeagueMinutes": 700,
     "playedInPremierLeague": true
   },
   {
@@ -21523,9 +21562,9 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-05-06",
     "nationality": "Bulgaria",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 1,
+    "premierLeagueMinutes": 1,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -21536,8 +21575,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-10-22",
     "nationality": "USA",
-    "appearances": 7,
-    "premierLeagueMinutes": 277,
+    "appearances": 10,
+    "premierLeagueMinutes": 320,
     "playedInPremierLeague": true
   },
   {
@@ -21549,8 +21588,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-03-16",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 683,
+    "appearances": 12,
+    "premierLeagueMinutes": 1029,
     "playedInPremierLeague": true
   },
   {
@@ -21562,8 +21601,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1998-12-14",
     "nationality": "Germany",
-    "appearances": 7,
-    "premierLeagueMinutes": 96,
+    "appearances": 10,
+    "premierLeagueMinutes": 210,
     "playedInPremierLeague": true
   },
   {
@@ -21575,8 +21614,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-11-10",
     "nationality": "Wales",
-    "appearances": 3,
-    "premierLeagueMinutes": 52,
+    "appearances": 4,
+    "premierLeagueMinutes": 116,
     "playedInPremierLeague": true
   },
   {
@@ -21588,8 +21627,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-03-22",
     "nationality": "Wales",
-    "appearances": 6,
-    "premierLeagueMinutes": 229,
+    "appearances": 10,
+    "premierLeagueMinutes": 346,
     "playedInPremierLeague": true
   },
   {
@@ -21601,8 +21640,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-05-24",
     "nationality": "Switzerland",
-    "appearances": 8,
-    "premierLeagueMinutes": 467,
+    "appearances": 11,
+    "premierLeagueMinutes": 621,
     "playedInPremierLeague": true
   },
   {
@@ -21627,8 +21666,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-05-07",
     "nationality": "France",
-    "appearances": 2,
-    "premierLeagueMinutes": 5,
+    "appearances": 3,
+    "premierLeagueMinutes": 11,
     "playedInPremierLeague": true
   },
   {
@@ -21653,8 +21692,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1995-11-09",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 360,
+    "appearances": 9,
+    "premierLeagueMinutes": 810,
     "playedInPremierLeague": true
   },
   {
@@ -21692,8 +21731,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1995-10-31",
     "nationality": "England",
-    "appearances": 1,
-    "premierLeagueMinutes": 17,
+    "appearances": 2,
+    "premierLeagueMinutes": 107,
     "playedInPremierLeague": true
   },
   {
@@ -21705,8 +21744,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-01-09",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 13,
+    "premierLeagueMinutes": 1170,
     "playedInPremierLeague": true
   },
   {
@@ -21718,8 +21757,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-03-04",
     "nationality": "Ireland",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 13,
+    "premierLeagueMinutes": 1170,
     "playedInPremierLeague": true
   },
   {
@@ -21744,8 +21783,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-12-31",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 13,
+    "premierLeagueMinutes": 1162,
     "playedInPremierLeague": true
   },
   {
@@ -21757,8 +21796,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-09-12",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 447,
+    "appearances": 6,
+    "premierLeagueMinutes": 454,
     "playedInPremierLeague": true
   },
   {
@@ -21770,8 +21809,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-10-22",
     "nationality": "Ivory Coast",
-    "appearances": 8,
-    "premierLeagueMinutes": 401,
+    "appearances": 13,
+    "premierLeagueMinutes": 810,
     "playedInPremierLeague": true
   },
   {
@@ -21796,8 +21835,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-04-28",
     "nationality": "Netherlands",
-    "appearances": 2,
-    "premierLeagueMinutes": 24,
+    "appearances": 4,
+    "premierLeagueMinutes": 48,
     "playedInPremierLeague": true
   },
   {
@@ -21809,8 +21848,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-10-05",
     "nationality": "Argentina",
-    "appearances": 7,
-    "premierLeagueMinutes": 482,
+    "appearances": 12,
+    "premierLeagueMinutes": 868,
     "playedInPremierLeague": true
   },
   {
@@ -21822,8 +21861,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-08-13",
     "nationality": "Serbia",
-    "appearances": 6,
-    "premierLeagueMinutes": 490,
+    "appearances": 9,
+    "premierLeagueMinutes": 755,
     "playedInPremierLeague": true
   },
   {
@@ -21835,8 +21874,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-08-19",
     "nationality": "Portugal",
-    "appearances": 5,
-    "premierLeagueMinutes": 246,
+    "appearances": 10,
+    "premierLeagueMinutes": 460,
     "playedInPremierLeague": true
   },
   {
@@ -21874,8 +21913,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-01-23",
     "nationality": "Paraguay",
-    "appearances": 8,
-    "premierLeagueMinutes": 645,
+    "appearances": 13,
+    "premierLeagueMinutes": 1095,
     "playedInPremierLeague": true
   },
   {
@@ -21887,8 +21926,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-11-23",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 227,
+    "appearances": 12,
+    "premierLeagueMinutes": 424,
     "playedInPremierLeague": true
   },
   {
@@ -21900,8 +21939,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1995-10-09",
     "nationality": "England",
-    "appearances": 6,
-    "premierLeagueMinutes": 113,
+    "appearances": 9,
+    "premierLeagueMinutes": 124,
     "playedInPremierLeague": true
   },
   {
@@ -21913,8 +21952,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-10-20",
     "nationality": "Japan",
-    "appearances": 8,
-    "premierLeagueMinutes": 426,
+    "appearances": 11,
+    "premierLeagueMinutes": 565,
     "playedInPremierLeague": true
   },
   {
@@ -21926,8 +21965,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1998-08-01",
     "nationality": "Netherlands",
-    "appearances": 6,
-    "premierLeagueMinutes": 121,
+    "appearances": 11,
+    "premierLeagueMinutes": 278,
     "playedInPremierLeague": true
   },
   {
@@ -21939,8 +21978,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-02-08",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 174,
+    "appearances": 8,
+    "premierLeagueMinutes": 368,
     "playedInPremierLeague": true
   },
   {
@@ -21952,8 +21991,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-07-16",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 523,
+    "appearances": 13,
+    "premierLeagueMinutes": 811,
     "playedInPremierLeague": true
   },
   {
@@ -21978,8 +22017,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-03-08",
     "nationality": "Ghana",
-    "appearances": 7,
-    "premierLeagueMinutes": 443,
+    "appearances": 12,
+    "premierLeagueMinutes": 751,
     "playedInPremierLeague": true
   },
   {
@@ -22017,8 +22056,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1992-02-26",
     "nationality": "Belgium",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -22043,8 +22082,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-10-12",
     "nationality": "Serbia",
-    "appearances": 4,
-    "premierLeagueMinutes": 360,
+    "appearances": 8,
+    "premierLeagueMinutes": 720,
     "playedInPremierLeague": true
   },
   {
@@ -22056,8 +22095,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1996-10-08",
     "nationality": "Nigeria",
-    "appearances": 5,
-    "premierLeagueMinutes": 388,
+    "appearances": 7,
+    "premierLeagueMinutes": 441,
     "playedInPremierLeague": true
   },
   {
@@ -22069,8 +22108,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1996-05-26",
     "nationality": "Colombia",
-    "appearances": 7,
-    "premierLeagueMinutes": 527,
+    "appearances": 11,
+    "premierLeagueMinutes": 807,
     "playedInPremierLeague": true
   },
   {
@@ -22082,8 +22121,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-04-13",
     "nationality": "Wales",
-    "appearances": 8,
-    "premierLeagueMinutes": 713,
+    "appearances": 12,
+    "premierLeagueMinutes": 1054,
     "playedInPremierLeague": true
   },
   {
@@ -22095,8 +22134,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-05-15",
     "nationality": "Germany",
-    "appearances": 4,
-    "premierLeagueMinutes": 33,
+    "appearances": 6,
+    "premierLeagueMinutes": 76,
     "playedInPremierLeague": true
   },
   {
@@ -22108,8 +22147,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2005-03-07",
     "nationality": "Brazil",
-    "appearances": 6,
-    "premierLeagueMinutes": 534,
+    "appearances": 10,
+    "premierLeagueMinutes": 894,
     "playedInPremierLeague": true
   },
   {
@@ -22134,8 +22173,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-07-04",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 719,
+    "appearances": 12,
+    "premierLeagueMinutes": 1079,
     "playedInPremierLeague": true
   },
   {
@@ -22147,8 +22186,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-01-27",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 11,
+    "premierLeagueMinutes": 990,
     "playedInPremierLeague": true
   },
   {
@@ -22160,9 +22199,9 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-11-21",
     "nationality": "England",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 4,
+    "premierLeagueMinutes": 169,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -22173,8 +22212,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-12-02",
     "nationality": "Ivory Coast",
-    "appearances": 5,
-    "premierLeagueMinutes": 145,
+    "appearances": 7,
+    "premierLeagueMinutes": 162,
     "playedInPremierLeague": true
   },
   {
@@ -22186,8 +22225,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-09-28",
     "nationality": "Austria",
-    "appearances": 8,
-    "premierLeagueMinutes": 621,
+    "appearances": 12,
+    "premierLeagueMinutes": 884,
     "playedInPremierLeague": true
   },
   {
@@ -22212,8 +22251,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-10-18",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 680,
+    "appearances": 12,
+    "premierLeagueMinutes": 995,
     "playedInPremierLeague": true
   },
   {
@@ -22238,8 +22277,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1991-12-07",
     "nationality": "New Zealand",
-    "appearances": 7,
-    "premierLeagueMinutes": 86,
+    "appearances": 10,
+    "premierLeagueMinutes": 135,
     "playedInPremierLeague": true
   },
   {
@@ -22251,8 +22290,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-10-25",
     "nationality": "Switzerland",
-    "appearances": 8,
-    "premierLeagueMinutes": 527,
+    "appearances": 12,
+    "premierLeagueMinutes": 679,
     "playedInPremierLeague": true
   },
   {
@@ -22264,8 +22303,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-01-20",
     "nationality": "France",
-    "appearances": 3,
-    "premierLeagueMinutes": 25,
+    "appearances": 4,
+    "premierLeagueMinutes": 50,
     "playedInPremierLeague": true
   },
   {
@@ -22277,8 +22316,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-02-08",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 528,
+    "appearances": 11,
+    "premierLeagueMinutes": 851,
     "playedInPremierLeague": true
   },
   {
@@ -22290,8 +22329,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-02-25",
     "nationality": "Brazil",
-    "appearances": 5,
-    "premierLeagueMinutes": 257,
+    "appearances": 8,
+    "premierLeagueMinutes": 376,
     "playedInPremierLeague": true
   },
   {
@@ -22303,8 +22342,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1997-03-12",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 270,
+    "appearances": 7,
+    "premierLeagueMinutes": 630,
     "playedInPremierLeague": true
   },
   {
@@ -22342,8 +22381,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-03-11",
     "nationality": "France",
-    "appearances": 4,
-    "premierLeagueMinutes": 229,
+    "appearances": 8,
+    "premierLeagueMinutes": 589,
     "playedInPremierLeague": true
   },
   {
@@ -22381,8 +22420,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-03-28",
     "nationality": "USA",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -22394,8 +22433,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-09-01",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 689,
+    "appearances": 12,
+    "premierLeagueMinutes": 1049,
     "playedInPremierLeague": true
   },
   {
@@ -22407,8 +22446,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-05-13",
     "nationality": "Spain",
-    "appearances": 2,
-    "premierLeagueMinutes": 16,
+    "appearances": 5,
+    "premierLeagueMinutes": 231,
     "playedInPremierLeague": true
   },
   {
@@ -22433,8 +22472,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-09-03",
     "nationality": "Israel",
-    "appearances": 8,
-    "premierLeagueMinutes": 649,
+    "appearances": 12,
+    "premierLeagueMinutes": 773,
     "playedInPremierLeague": true
   },
   {
@@ -22446,8 +22485,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2006-07-29",
     "nationality": "France",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 9,
+    "premierLeagueMinutes": 737,
     "playedInPremierLeague": true
   },
   {
@@ -22472,8 +22511,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1994-10-25",
     "nationality": "Colombia",
-    "appearances": 4,
-    "premierLeagueMinutes": 159,
+    "appearances": 8,
+    "premierLeagueMinutes": 313,
     "playedInPremierLeague": true
   },
   {
@@ -22485,8 +22524,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-08-05",
     "nationality": "Japan",
-    "appearances": 8,
-    "premierLeagueMinutes": 700,
+    "appearances": 12,
+    "premierLeagueMinutes": 1038,
     "playedInPremierLeague": true
   },
   {
@@ -22498,8 +22537,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1995-04-17",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 38,
+    "appearances": 4,
+    "premierLeagueMinutes": 40,
     "playedInPremierLeague": true
   },
   {
@@ -22524,8 +22563,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-06-17",
     "nationality": "Netherlands",
-    "appearances": 5,
-    "premierLeagueMinutes": 388,
+    "appearances": 8,
+    "premierLeagueMinutes": 564,
     "playedInPremierLeague": true
   },
   {
@@ -22537,9 +22576,22 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-06-02",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 706,
+    "appearances": 12,
+    "premierLeagueMinutes": 1063,
     "playedInPremierLeague": true
+  },
+  {
+    "season": 2026,
+    "teamId": 354,
+    "playerId": 303053,
+    "name": "Nathanael Kalembo",
+    "position": "Midfield",
+    "positionGroup": "MID",
+    "dateOfBirth": "2010-10-28",
+    "nationality": "England",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
   },
   {
     "season": 2026,
@@ -22550,8 +22602,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-06-28",
     "nationality": "France",
-    "appearances": 3,
-    "premierLeagueMinutes": 152,
+    "appearances": 4,
+    "premierLeagueMinutes": 164,
     "playedInPremierLeague": true
   },
   {
@@ -22576,8 +22628,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-05-30",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 239,
+    "appearances": 11,
+    "premierLeagueMinutes": 316,
     "playedInPremierLeague": true
   },
   {
@@ -22589,8 +22641,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-11-22",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 192,
+    "appearances": 9,
+    "premierLeagueMinutes": 430,
     "playedInPremierLeague": true
   },
   {
@@ -22602,8 +22654,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-07-01",
     "nationality": "Ivory Coast",
-    "appearances": 2,
-    "premierLeagueMinutes": 54,
+    "appearances": 4,
+    "premierLeagueMinutes": 146,
     "playedInPremierLeague": true
   },
   {
@@ -22615,8 +22667,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-10-20",
     "nationality": "Spain",
-    "appearances": 8,
-    "premierLeagueMinutes": 539,
+    "appearances": 11,
+    "premierLeagueMinutes": 762,
     "playedInPremierLeague": true
   },
   {
@@ -22628,8 +22680,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-01-24",
     "nationality": "Chile",
-    "appearances": 2,
-    "premierLeagueMinutes": 28,
+    "appearances": 6,
+    "premierLeagueMinutes": 90,
     "playedInPremierLeague": true
   },
   {
@@ -22641,8 +22693,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-02-06",
     "nationality": "Norway",
-    "appearances": 7,
-    "premierLeagueMinutes": 440,
+    "appearances": 10,
+    "premierLeagueMinutes": 679,
     "playedInPremierLeague": true
   },
   {
@@ -22654,9 +22706,22 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-03-22",
     "nationality": "USA",
-    "appearances": 2,
-    "premierLeagueMinutes": 28,
+    "appearances": 3,
+    "premierLeagueMinutes": 36,
     "playedInPremierLeague": true
+  },
+  {
+    "season": 2026,
+    "teamId": 354,
+    "playerId": 304343,
+    "name": "Charlie Walker-Smith",
+    "position": null,
+    "positionGroup": null,
+    "dateOfBirth": "2007-09-19",
+    "nationality": "Wales",
+    "appearances": 0,
+    "premierLeagueMinutes": 0,
+    "playedInPremierLeague": false
   },
   {
     "season": 2026,
@@ -22680,8 +22745,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2002-08-18",
     "nationality": "Netherlands",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -22706,8 +22771,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1997-11-18",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 629,
+    "appearances": 12,
+    "premierLeagueMinutes": 893,
     "playedInPremierLeague": true
   },
   {
@@ -22719,8 +22784,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-08-11",
     "nationality": "Netherlands",
-    "appearances": 4,
-    "premierLeagueMinutes": 154,
+    "appearances": 5,
+    "premierLeagueMinutes": 200,
     "playedInPremierLeague": true
   },
   {
@@ -22732,8 +22797,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1991-11-21",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 569,
+    "appearances": 10,
+    "premierLeagueMinutes": 839,
     "playedInPremierLeague": true
   },
   {
@@ -22745,8 +22810,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-10-07",
     "nationality": "Turkey",
-    "appearances": 7,
-    "premierLeagueMinutes": 517,
+    "appearances": 9,
+    "premierLeagueMinutes": 593,
     "playedInPremierLeague": true
   },
   {
@@ -22758,8 +22823,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-10-15",
     "nationality": "Austria",
-    "appearances": 2,
-    "premierLeagueMinutes": 5,
+    "appearances": 3,
+    "premierLeagueMinutes": 95,
     "playedInPremierLeague": true
   },
   {
@@ -22771,8 +22836,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1999-11-16",
     "nationality": "Netherlands",
-    "appearances": 2,
-    "premierLeagueMinutes": 156,
+    "appearances": 5,
+    "premierLeagueMinutes": 259,
     "playedInPremierLeague": true
   },
   {
@@ -22784,8 +22849,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-12-22",
     "nationality": "Belgium",
-    "appearances": 8,
-    "premierLeagueMinutes": 670,
+    "appearances": 12,
+    "premierLeagueMinutes": 1002,
     "playedInPremierLeague": true
   },
   {
@@ -22797,8 +22862,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-03-26",
     "nationality": "Algeria",
-    "appearances": 2,
-    "premierLeagueMinutes": 11,
+    "appearances": 3,
+    "premierLeagueMinutes": 37,
     "playedInPremierLeague": true
   },
   {
@@ -22810,8 +22875,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-03-26",
     "nationality": "Portugal",
-    "appearances": 7,
-    "premierLeagueMinutes": 174,
+    "appearances": 10,
+    "premierLeagueMinutes": 442,
     "playedInPremierLeague": true
   },
   {
@@ -22823,8 +22888,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2007-02-24",
     "nationality": "Croatia",
-    "appearances": 8,
-    "premierLeagueMinutes": 707,
+    "appearances": 12,
+    "premierLeagueMinutes": 1020,
     "playedInPremierLeague": true
   },
   {
@@ -22849,8 +22914,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1991-06-15",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 700,
+    "appearances": 12,
+    "premierLeagueMinutes": 1060,
     "playedInPremierLeague": true
   },
   {
@@ -22862,8 +22927,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-10-06",
     "nationality": "Sweden",
-    "appearances": 7,
-    "premierLeagueMinutes": 574,
+    "appearances": 11,
+    "premierLeagueMinutes": 897,
     "playedInPremierLeague": true
   },
   {
@@ -22875,8 +22940,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-03-27",
     "nationality": "Paraguay",
-    "appearances": 8,
-    "premierLeagueMinutes": 700,
+    "appearances": 12,
+    "premierLeagueMinutes": 1018,
     "playedInPremierLeague": true
   },
   {
@@ -22888,8 +22953,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-04-11",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 127,
+    "appearances": 6,
+    "premierLeagueMinutes": 180,
     "playedInPremierLeague": true
   },
   {
@@ -22901,8 +22966,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-11-18",
     "nationality": "Mali",
-    "appearances": 8,
-    "premierLeagueMinutes": 303,
+    "appearances": 10,
+    "premierLeagueMinutes": 322,
     "playedInPremierLeague": true
   },
   {
@@ -22914,8 +22979,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2005-04-25",
     "nationality": "Spain",
-    "appearances": 5,
-    "premierLeagueMinutes": 342,
+    "appearances": 9,
+    "premierLeagueMinutes": 630,
     "playedInPremierLeague": true
   },
   {
@@ -22940,8 +23005,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-04-20",
     "nationality": "France",
-    "appearances": 5,
-    "premierLeagueMinutes": 140,
+    "appearances": 9,
+    "premierLeagueMinutes": 310,
     "playedInPremierLeague": true
   },
   {
@@ -22979,9 +23044,9 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-07-22",
     "nationality": "Gambia",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 3,
+    "premierLeagueMinutes": 54,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -22992,8 +23057,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-12-14",
     "nationality": "Ghana",
-    "appearances": 3,
-    "premierLeagueMinutes": 40,
+    "appearances": 5,
+    "premierLeagueMinutes": 53,
     "playedInPremierLeague": true
   },
   {
@@ -23031,8 +23096,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2007-05-30",
     "nationality": "Greece",
-    "appearances": 8,
-    "premierLeagueMinutes": 572,
+    "appearances": 12,
+    "premierLeagueMinutes": 770,
     "playedInPremierLeague": true
   },
   {
@@ -23070,8 +23135,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1998-11-23",
     "nationality": "Ireland",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23109,8 +23174,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-12-20",
     "nationality": "Netherlands",
-    "appearances": 2,
-    "premierLeagueMinutes": 160,
+    "appearances": 6,
+    "premierLeagueMinutes": 498,
     "playedInPremierLeague": true
   },
   {
@@ -23122,8 +23187,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-04-17",
     "nationality": "Norway",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23135,8 +23200,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-01-01",
     "nationality": "Scotland",
-    "appearances": 8,
-    "premierLeagueMinutes": 277,
+    "appearances": 10,
+    "premierLeagueMinutes": 350,
     "playedInPremierLeague": true
   },
   {
@@ -23148,8 +23213,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-02-22",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 625,
+    "appearances": 12,
+    "premierLeagueMinutes": 936,
     "playedInPremierLeague": true
   },
   {
@@ -23161,8 +23226,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-04-30",
     "nationality": "Ireland",
-    "appearances": 3,
-    "premierLeagueMinutes": 196,
+    "appearances": 4,
+    "premierLeagueMinutes": 241,
     "playedInPremierLeague": true
   },
   {
@@ -23187,8 +23252,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2004-07-10",
     "nationality": "Italy",
-    "appearances": 8,
-    "premierLeagueMinutes": 564,
+    "appearances": 12,
+    "premierLeagueMinutes": 924,
     "playedInPremierLeague": true
   },
   {
@@ -23252,8 +23317,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-05-10",
     "nationality": "Germany",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 11,
+    "premierLeagueMinutes": 981,
     "playedInPremierLeague": true
   },
   {
@@ -23265,8 +23330,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1996-01-01",
     "nationality": "Denmark",
-    "appearances": 4,
-    "premierLeagueMinutes": 224,
+    "appearances": 8,
+    "premierLeagueMinutes": 352,
     "playedInPremierLeague": true
   },
   {
@@ -23278,8 +23343,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2000-07-03",
     "nationality": "Denmark",
-    "appearances": 7,
-    "premierLeagueMinutes": 324,
+    "appearances": 10,
+    "premierLeagueMinutes": 511,
     "playedInPremierLeague": true
   },
   {
@@ -23291,8 +23356,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-06-26",
     "nationality": "Mali",
-    "appearances": 8,
-    "premierLeagueMinutes": 494,
+    "appearances": 12,
+    "premierLeagueMinutes": 711,
     "playedInPremierLeague": true
   },
   {
@@ -23304,8 +23369,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2002-08-30",
     "nationality": "Portugal",
-    "appearances": 1,
-    "premierLeagueMinutes": 3,
+    "appearances": 3,
+    "premierLeagueMinutes": 15,
     "playedInPremierLeague": true
   },
   {
@@ -23330,8 +23395,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2004-03-01",
     "nationality": "Ukraine",
-    "appearances": 7,
-    "premierLeagueMinutes": 334,
+    "appearances": 9,
+    "premierLeagueMinutes": 452,
     "playedInPremierLeague": true
   },
   {
@@ -23343,8 +23408,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1992-02-27",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 30,
+    "appearances": 9,
+    "premierLeagueMinutes": 199,
     "playedInPremierLeague": true
   },
   {
@@ -23356,8 +23421,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-11-27",
     "nationality": "Germany",
-    "appearances": 8,
-    "premierLeagueMinutes": 604,
+    "appearances": 12,
+    "premierLeagueMinutes": 838,
     "playedInPremierLeague": true
   },
   {
@@ -23369,8 +23434,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-06-26",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 712,
+    "appearances": 10,
+    "premierLeagueMinutes": 824,
     "playedInPremierLeague": true
   },
   {
@@ -23382,8 +23447,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-12-01",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 455,
+    "appearances": 11,
+    "premierLeagueMinutes": 639,
     "playedInPremierLeague": true
   },
   {
@@ -23395,8 +23460,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2002-02-11",
     "nationality": "Burkina Faso",
-    "appearances": 8,
-    "premierLeagueMinutes": 324,
+    "appearances": 12,
+    "premierLeagueMinutes": 591,
     "playedInPremierLeague": true
   },
   {
@@ -23460,8 +23525,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "1999-10-08",
     "nationality": "Serbia",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23473,8 +23538,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1991-04-29",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 682,
+    "appearances": 12,
+    "premierLeagueMinutes": 1009,
     "playedInPremierLeague": true
   },
   {
@@ -23499,8 +23564,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2002-01-10",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23512,8 +23577,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-01-06",
     "nationality": "France",
-    "appearances": 2,
-    "premierLeagueMinutes": 4,
+    "appearances": 6,
+    "premierLeagueMinutes": 33,
     "playedInPremierLeague": true
   },
   {
@@ -23538,8 +23603,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-11-20",
     "nationality": "France",
-    "appearances": 8,
-    "premierLeagueMinutes": 713,
+    "appearances": 12,
+    "premierLeagueMinutes": 1073,
     "playedInPremierLeague": true
   },
   {
@@ -23577,8 +23642,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2003-10-31",
     "nationality": "Portugal",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23603,8 +23668,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-02-03",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 332,
+    "appearances": 11,
+    "premierLeagueMinutes": 398,
     "playedInPremierLeague": true
   },
   {
@@ -23616,8 +23681,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-05-05",
     "nationality": "Netherlands",
-    "appearances": 6,
-    "premierLeagueMinutes": 384,
+    "appearances": 10,
+    "premierLeagueMinutes": 616,
     "playedInPremierLeague": true
   },
   {
@@ -23629,8 +23694,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1995-02-22",
     "nationality": "Scotland",
-    "appearances": 7,
-    "premierLeagueMinutes": 279,
+    "appearances": 11,
+    "premierLeagueMinutes": 539,
     "playedInPremierLeague": true
   },
   {
@@ -23642,8 +23707,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-02-14",
     "nationality": "USA",
-    "appearances": 8,
-    "premierLeagueMinutes": 547,
+    "appearances": 12,
+    "premierLeagueMinutes": 885,
     "playedInPremierLeague": true
   },
   {
@@ -23655,8 +23720,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2003-08-21",
     "nationality": "England",
-    "appearances": 5,
-    "premierLeagueMinutes": 446,
+    "appearances": 7,
+    "premierLeagueMinutes": 497,
     "playedInPremierLeague": true
   },
   {
@@ -23681,8 +23746,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-07-08",
     "nationality": "Wales",
-    "appearances": 5,
-    "premierLeagueMinutes": 90,
+    "appearances": 6,
+    "premierLeagueMinutes": 103,
     "playedInPremierLeague": true
   },
   {
@@ -23694,8 +23759,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-03-22",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 660,
+    "appearances": 12,
+    "premierLeagueMinutes": 1020,
     "playedInPremierLeague": true
   },
   {
@@ -23707,8 +23772,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-10-06",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 678,
+    "appearances": 12,
+    "premierLeagueMinutes": 1011,
     "playedInPremierLeague": true
   },
   {
@@ -23720,8 +23785,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2000-05-10",
     "nationality": "Morocco",
-    "appearances": 2,
-    "premierLeagueMinutes": 14,
+    "appearances": 4,
+    "premierLeagueMinutes": 21,
     "playedInPremierLeague": true
   },
   {
@@ -23746,8 +23811,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2005-11-11",
     "nationality": "Scotland",
-    "appearances": 7,
-    "premierLeagueMinutes": 85,
+    "appearances": 8,
+    "premierLeagueMinutes": 86,
     "playedInPremierLeague": true
   },
   {
@@ -23759,8 +23824,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2004-07-14",
     "nationality": "Spain",
-    "appearances": 4,
-    "premierLeagueMinutes": 39,
+    "appearances": 7,
+    "premierLeagueMinutes": 63,
     "playedInPremierLeague": true
   },
   {
@@ -23772,8 +23837,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-08-03",
     "nationality": "Brazil",
-    "appearances": 8,
-    "premierLeagueMinutes": 702,
+    "appearances": 12,
+    "premierLeagueMinutes": 1039,
     "playedInPremierLeague": true
   },
   {
@@ -23785,8 +23850,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-06-23",
     "nationality": "France",
-    "appearances": 1,
-    "premierLeagueMinutes": 3,
+    "appearances": 5,
+    "premierLeagueMinutes": 127,
     "playedInPremierLeague": true
   },
   {
@@ -23824,8 +23889,8 @@
     "positionGroup": "GK",
     "dateOfBirth": "2001-07-02",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 720,
+    "appearances": 13,
+    "premierLeagueMinutes": 1170,
     "playedInPremierLeague": true
   },
   {
@@ -23863,8 +23928,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1993-05-29",
     "nationality": "Jamaica",
-    "appearances": 7,
-    "premierLeagueMinutes": 552,
+    "appearances": 12,
+    "premierLeagueMinutes": 1002,
     "playedInPremierLeague": true
   },
   {
@@ -23876,8 +23941,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "1998-04-22",
     "nationality": "Wales",
-    "appearances": 8,
-    "premierLeagueMinutes": 714,
+    "appearances": 11,
+    "premierLeagueMinutes": 984,
     "playedInPremierLeague": true
   },
   {
@@ -23889,8 +23954,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2000-09-08",
     "nationality": "Netherlands",
-    "appearances": 7,
-    "premierLeagueMinutes": 630,
+    "appearances": 12,
+    "premierLeagueMinutes": 1080,
     "playedInPremierLeague": true
   },
   {
@@ -23915,8 +23980,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2001-01-30",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 676,
+    "appearances": 11,
+    "premierLeagueMinutes": 946,
     "playedInPremierLeague": true
   },
   {
@@ -23954,8 +24019,8 @@
     "positionGroup": "DEF",
     "dateOfBirth": "2008-02-12",
     "nationality": "England",
-    "appearances": 3,
-    "premierLeagueMinutes": 127,
+    "appearances": 8,
+    "premierLeagueMinutes": 577,
     "playedInPremierLeague": true
   },
   {
@@ -23967,8 +24032,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1995-07-15",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 705,
+    "appearances": 13,
+    "premierLeagueMinutes": 897,
     "playedInPremierLeague": true
   },
   {
@@ -23980,8 +24045,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1997-06-24",
     "nationality": "Netherlands",
-    "appearances": 5,
-    "premierLeagueMinutes": 48,
+    "appearances": 9,
+    "premierLeagueMinutes": 152,
     "playedInPremierLeague": true
   },
   {
@@ -23993,8 +24058,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1999-07-30",
     "nationality": "Denmark",
-    "appearances": 4,
-    "premierLeagueMinutes": 60,
+    "appearances": 9,
+    "premierLeagueMinutes": 386,
     "playedInPremierLeague": true
   },
   {
@@ -24006,8 +24071,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "1998-01-01",
     "nationality": "Nigeria",
-    "appearances": 7,
-    "premierLeagueMinutes": 379,
+    "appearances": 10,
+    "premierLeagueMinutes": 473,
     "playedInPremierLeague": true
   },
   {
@@ -24032,8 +24097,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2001-06-14",
     "nationality": "England",
-    "appearances": 8,
-    "premierLeagueMinutes": 555,
+    "appearances": 13,
+    "premierLeagueMinutes": 972,
     "playedInPremierLeague": true
   },
   {
@@ -24045,8 +24110,8 @@
     "positionGroup": "MID",
     "dateOfBirth": "2006-01-15",
     "nationality": "Ghana",
-    "appearances": 8,
-    "premierLeagueMinutes": 467,
+    "appearances": 10,
+    "premierLeagueMinutes": 647,
     "playedInPremierLeague": true
   },
   {
@@ -24058,8 +24123,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1999-08-25",
     "nationality": "England",
-    "appearances": 7,
-    "premierLeagueMinutes": 326,
+    "appearances": 8,
+    "premierLeagueMinutes": 339,
     "playedInPremierLeague": true
   },
   {
@@ -24071,8 +24136,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1998-12-29",
     "nationality": "Ghana",
-    "appearances": 8,
-    "premierLeagueMinutes": 460,
+    "appearances": 13,
+    "premierLeagueMinutes": 631,
     "playedInPremierLeague": true
   },
   {
@@ -24084,8 +24149,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1997-08-12",
     "nationality": "Nigeria",
-    "appearances": 6,
-    "premierLeagueMinutes": 285,
+    "appearances": 9,
+    "premierLeagueMinutes": 487,
     "playedInPremierLeague": true
   },
   {
@@ -24110,9 +24175,9 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-01-14",
     "nationality": "France",
-    "appearances": 0,
-    "premierLeagueMinutes": 0,
-    "playedInPremierLeague": false
+    "appearances": 5,
+    "premierLeagueMinutes": 315,
+    "playedInPremierLeague": true
   },
   {
     "season": 2026,
@@ -24123,8 +24188,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "1996-10-22",
     "nationality": "Japan",
-    "appearances": 4,
-    "premierLeagueMinutes": 222,
+    "appearances": 9,
+    "premierLeagueMinutes": 641,
     "playedInPremierLeague": true
   },
   {
@@ -24136,8 +24201,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2001-01-05",
     "nationality": "England",
-    "appearances": 4,
-    "premierLeagueMinutes": 116,
+    "appearances": 5,
+    "premierLeagueMinutes": 143,
     "playedInPremierLeague": true
   },
   {
@@ -24149,8 +24214,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2003-09-08",
     "nationality": "France",
-    "appearances": 4,
-    "premierLeagueMinutes": 211,
+    "appearances": 5,
+    "premierLeagueMinutes": 215,
     "playedInPremierLeague": true
   },
   {
@@ -24162,8 +24227,8 @@
     "positionGroup": "FWD",
     "dateOfBirth": "2006-12-15",
     "nationality": "Guinea",
-    "appearances": 4,
-    "premierLeagueMinutes": 232,
+    "appearances": 9,
+    "premierLeagueMinutes": 361,
     "playedInPremierLeague": true
   }
 ]

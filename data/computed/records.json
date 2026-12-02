@@ -173,15 +173,15 @@
   },
   {
     "season": 2026,
-    "matchesPlayed": 80,
-    "goals": 222,
-    "goalsPerMatch": 2.78,
-    "homeWinPercent": 38.75,
-    "drawPercent": 28.75,
-    "awayWinPercent": 32.5,
-    "bothTeamsScoredPercent": 50,
-    "over2_5GoalsPercent": 50,
-    "goallessDraws": 6,
+    "matchesPlayed": 121,
+    "goals": 338,
+    "goalsPerMatch": 2.79,
+    "homeWinPercent": 42.15,
+    "drawPercent": 27.27,
+    "awayWinPercent": 30.58,
+    "bothTeamsScoredPercent": 48.76,
+    "over2_5GoalsPercent": 48.76,
+    "goallessDraws": 7,
     "biggestWins": [
       {
         "matchId": 560578,
@@ -212,11 +212,11 @@
         "awayGoals": 0
       },
       {
-        "matchId": 560553,
-        "homeTeamId": 66,
-        "awayTeamId": 349,
-        "homeGoals": 5,
-        "awayGoals": 2
+        "matchId": 560645,
+        "homeTeamId": 64,
+        "awayTeamId": 66,
+        "homeGoals": 4,
+        "awayGoals": 0
       }
     ],
     "highestScoring": [
@@ -226,6 +226,13 @@
         "awayTeamId": 71,
         "homeGoals": 5,
         "awayGoals": 3
+      },
+      {
+        "matchId": 560639,
+        "homeTeamId": 66,
+        "awayTeamId": 58,
+        "homeGoals": 4,
+        "awayGoals": 4
       },
       {
         "matchId": 560556,
@@ -247,13 +254,6 @@
         "awayTeamId": 1044,
         "homeGoals": 5,
         "awayGoals": 1
-      },
-      {
-        "matchId": 560551,
-        "homeTeamId": 63,
-        "awayTeamId": 61,
-        "homeGoals": 2,
-        "awayGoals": 3
       }
     ]
   }

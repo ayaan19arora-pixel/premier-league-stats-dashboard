@@ -2162,19 +2162,19 @@
   {
     "season": 2026,
     "teamId": 1044,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 2,
+      "longest": 6,
       "longestFromMatchId": 560604,
-      "longestToMatchId": 560615,
-      "current": 2,
+      "longestToMatchId": 560657,
+      "current": 6,
       "currentFromMatchId": 560604
     },
     "unbeaten": {
-      "longest": 3,
-      "longestFromMatchId": 560560,
-      "longestToMatchId": 560576,
-      "current": 2,
+      "longest": 6,
+      "longestFromMatchId": 560604,
+      "longestToMatchId": 560657,
+      "current": 6,
       "currentFromMatchId": 560604
     },
     "loss": {
@@ -2192,17 +2192,17 @@
       "currentFromMatchId": null
     },
     "cleanSheet": {
-      "longest": 2,
+      "longest": 3,
       "longestFromMatchId": 560604,
-      "longestToMatchId": 560615,
-      "current": 2,
-      "currentFromMatchId": 560604
+      "longestToMatchId": 560624,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "scored": {
-      "longest": 4,
-      "longestFromMatchId": 560548,
-      "longestToMatchId": 560576,
-      "current": 3,
+      "longest": 7,
+      "longestFromMatchId": 560595,
+      "longestToMatchId": 560657,
+      "current": 7,
       "currentFromMatchId": 560595
     },
     "failedToScore": {
@@ -2216,19 +2216,19 @@
   {
     "season": 2026,
     "teamId": 57,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 4,
-      "longestFromMatchId": 560542,
-      "longestToMatchId": 560577,
-      "current": 3,
-      "currentFromMatchId": 560593
+      "longest": 5,
+      "longestFromMatchId": 560593,
+      "longestToMatchId": 560640,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "unbeaten": {
-      "longest": 4,
-      "longestFromMatchId": 560542,
-      "longestToMatchId": 560577,
-      "current": 3,
+      "longest": 7,
+      "longestFromMatchId": 560593,
+      "longestToMatchId": 560654,
+      "current": 7,
       "currentFromMatchId": 560593
     },
     "loss": {
@@ -2239,24 +2239,24 @@
       "currentFromMatchId": null
     },
     "winless": {
-      "longest": 1,
-      "longestFromMatchId": 560586,
-      "longestToMatchId": 560586,
+      "longest": 2,
+      "longestFromMatchId": 560651,
+      "longestToMatchId": 560654,
+      "current": 2,
+      "currentFromMatchId": 560651
+    },
+    "cleanSheet": {
+      "longest": 4,
+      "longestFromMatchId": 560608,
+      "longestToMatchId": 560640,
       "current": 0,
       "currentFromMatchId": null
     },
-    "cleanSheet": {
-      "longest": 2,
-      "longestFromMatchId": 560542,
-      "longestToMatchId": 560557,
-      "current": 2,
-      "currentFromMatchId": 560608
-    },
     "scored": {
-      "longest": 4,
-      "longestFromMatchId": 560542,
-      "longestToMatchId": 560577,
-      "current": 3,
+      "longest": 7,
+      "longestFromMatchId": 560593,
+      "longestToMatchId": 560654,
+      "current": 7,
       "currentFromMatchId": 560593
     },
     "failedToScore": {
@@ -2270,19 +2270,19 @@
   {
     "season": 2026,
     "teamId": 58,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560607,
       "longestToMatchId": 560614,
-      "current": 2,
-      "currentFromMatchId": 560607
+      "current": 0,
+      "currentFromMatchId": null
     },
     "unbeaten": {
-      "longest": 4,
+      "longest": 8,
       "longestFromMatchId": 560587,
-      "longestToMatchId": 560614,
-      "current": 4,
+      "longestToMatchId": 560653,
+      "current": 8,
       "currentFromMatchId": 560587
     },
     "loss": {
@@ -2296,8 +2296,8 @@
       "longest": 4,
       "longestFromMatchId": 560549,
       "longestToMatchId": 560574,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 4,
+      "currentFromMatchId": 560628
     },
     "cleanSheet": {
       "longest": 1,
@@ -2307,11 +2307,11 @@
       "currentFromMatchId": null
     },
     "scored": {
-      "longest": 5,
+      "longest": 7,
       "longestFromMatchId": 560574,
-      "longestToMatchId": 560614,
-      "current": 5,
-      "currentFromMatchId": 560574
+      "longestToMatchId": 560639,
+      "current": 1,
+      "currentFromMatchId": 560653
     },
     "failedToScore": {
       "longest": 3,
@@ -2324,20 +2324,20 @@
   {
     "season": 2026,
     "teamId": 402,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 1,
-      "longestFromMatchId": 560547,
-      "longestToMatchId": 560547,
-      "current": 0,
-      "currentFromMatchId": null
+      "longest": 2,
+      "longestFromMatchId": 560649,
+      "longestToMatchId": 560655,
+      "current": 2,
+      "currentFromMatchId": 560649
     },
     "unbeaten": {
       "longest": 6,
       "longestFromMatchId": 560547,
       "longestToMatchId": 560601,
-      "current": 1,
-      "currentFromMatchId": 560619
+      "current": 2,
+      "currentFromMatchId": 560649
     },
     "loss": {
       "longest": 1,
@@ -2350,27 +2350,27 @@
       "longest": 3,
       "longestFromMatchId": 560559,
       "longestToMatchId": 560576,
-      "current": 3,
-      "currentFromMatchId": 560601
-    },
-    "cleanSheet": {
-      "longest": 1,
-      "longestFromMatchId": 560547,
-      "longestToMatchId": 560547,
       "current": 0,
       "currentFromMatchId": null
     },
+    "cleanSheet": {
+      "longest": 2,
+      "longestFromMatchId": 560649,
+      "longestToMatchId": 560655,
+      "current": 2,
+      "currentFromMatchId": 560649
+    },
     "scored": {
-      "longest": 8,
+      "longest": 9,
       "longestFromMatchId": 560547,
-      "longestToMatchId": 560619,
-      "current": 8,
-      "currentFromMatchId": 560547
+      "longestToMatchId": 560630,
+      "current": 2,
+      "currentFromMatchId": 560649
     },
     "failedToScore": {
-      "longest": 0,
-      "longestFromMatchId": null,
-      "longestToMatchId": null,
+      "longest": 1,
+      "longestFromMatchId": 560638,
+      "longestToMatchId": 560638,
       "current": 0,
       "currentFromMatchId": null
     }
@@ -2378,7 +2378,7 @@
   {
     "season": 2026,
     "teamId": 397,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 4,
       "longestFromMatchId": 560578,
@@ -2394,18 +2394,18 @@
       "currentFromMatchId": null
     },
     "loss": {
-      "longest": 1,
-      "longestFromMatchId": 560556,
-      "longestToMatchId": 560556,
-      "current": 1,
-      "currentFromMatchId": 560612
+      "longest": 2,
+      "longestFromMatchId": 560646,
+      "longestToMatchId": 560659,
+      "current": 2,
+      "currentFromMatchId": 560646
     },
     "winless": {
       "longest": 2,
       "longestFromMatchId": 560556,
       "longestToMatchId": 560564,
-      "current": 1,
-      "currentFromMatchId": 560612
+      "current": 2,
+      "currentFromMatchId": 560646
     },
     "cleanSheet": {
       "longest": 4,
@@ -2422,17 +2422,17 @@
       "currentFromMatchId": null
     },
     "failedToScore": {
-      "longest": 1,
-      "longestFromMatchId": 560612,
-      "longestToMatchId": 560612,
-      "current": 1,
-      "currentFromMatchId": 560612
+      "longest": 2,
+      "longestFromMatchId": 560646,
+      "longestToMatchId": 560659,
+      "current": 2,
+      "currentFromMatchId": 560646
     }
   },
   {
     "season": 2026,
     "teamId": 61,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560551,
@@ -2448,18 +2448,18 @@
       "currentFromMatchId": null
     },
     "loss": {
-      "longest": 1,
-      "longestFromMatchId": 560570,
-      "longestToMatchId": 560570,
-      "current": 1,
-      "currentFromMatchId": 560617
+      "longest": 3,
+      "longestFromMatchId": 560636,
+      "longestToMatchId": 560658,
+      "current": 3,
+      "currentFromMatchId": 560636
     },
     "winless": {
       "longest": 3,
       "longestFromMatchId": 560570,
       "longestToMatchId": 560591,
-      "current": 1,
-      "currentFromMatchId": 560617
+      "current": 3,
+      "currentFromMatchId": 560636
     },
     "cleanSheet": {
       "longest": 1,
@@ -2472,75 +2472,75 @@
       "longest": 4,
       "longestFromMatchId": 560551,
       "longestToMatchId": 560581,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 2,
+      "currentFromMatchId": 560642
     },
     "failedToScore": {
       "longest": 1,
       "longestFromMatchId": 560591,
       "longestToMatchId": 560591,
-      "current": 1,
-      "currentFromMatchId": 560617
+      "current": 0,
+      "currentFromMatchId": null
     }
   },
   {
     "season": 2026,
     "teamId": 1076,
-    "played": 8,
+    "played": 13,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560589,
       "longestToMatchId": 560597,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     },
     "unbeaten": {
       "longest": 2,
       "longestFromMatchId": 560589,
       "longestToMatchId": 560597,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     },
     "loss": {
       "longest": 4,
       "longestFromMatchId": 560542,
       "longestToMatchId": 560578,
-      "current": 2,
-      "currentFromMatchId": 560606
+      "current": 0,
+      "currentFromMatchId": null
     },
     "winless": {
       "longest": 4,
       "longestFromMatchId": 560542,
       "longestToMatchId": 560578,
-      "current": 2,
-      "currentFromMatchId": 560606
+      "current": 0,
+      "currentFromMatchId": null
     },
     "cleanSheet": {
       "longest": 1,
       "longestFromMatchId": 560589,
       "longestToMatchId": 560589,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     },
     "scored": {
       "longest": 3,
       "longestFromMatchId": 560589,
       "longestToMatchId": 560606,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     },
     "failedToScore": {
       "longest": 4,
       "longestFromMatchId": 560542,
       "longestToMatchId": 560578,
-      "current": 1,
-      "currentFromMatchId": 560618
+      "current": 0,
+      "currentFromMatchId": null
     }
   },
   {
     "season": 2026,
     "teamId": 354,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560568,
@@ -2556,17 +2556,17 @@
       "currentFromMatchId": null
     },
     "loss": {
-      "longest": 2,
-      "longestFromMatchId": 560546,
-      "longestToMatchId": 560555,
-      "current": 2,
+      "longest": 6,
+      "longestFromMatchId": 560609,
+      "longestToMatchId": 560661,
+      "current": 6,
       "currentFromMatchId": 560609
     },
     "winless": {
-      "longest": 2,
-      "longestFromMatchId": 560546,
-      "longestToMatchId": 560555,
-      "current": 2,
+      "longest": 6,
+      "longestFromMatchId": 560609,
+      "longestToMatchId": 560661,
+      "current": 6,
       "currentFromMatchId": 560609
     },
     "cleanSheet": {
@@ -2580,25 +2580,25 @@
       "longest": 3,
       "longestFromMatchId": 560555,
       "longestToMatchId": 560572,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 3,
+      "currentFromMatchId": 560635
     },
     "failedToScore": {
-      "longest": 2,
+      "longest": 3,
       "longestFromMatchId": 560609,
-      "longestToMatchId": 560613,
-      "current": 2,
-      "currentFromMatchId": 560609
+      "longestToMatchId": 560627,
+      "current": 0,
+      "currentFromMatchId": null
     }
   },
   {
     "season": 2026,
     "teamId": 62,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 1,
-      "longestFromMatchId": 560546,
-      "longestToMatchId": 560546,
+      "longest": 2,
+      "longestFromMatchId": 560622,
+      "longestToMatchId": 560634,
       "current": 0,
       "currentFromMatchId": null
     },
@@ -2606,22 +2606,22 @@
       "longest": 6,
       "longestFromMatchId": 560546,
       "longestToMatchId": 560594,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560656
     },
     "loss": {
       "longest": 2,
       "longestFromMatchId": 560603,
       "longestToMatchId": 560616,
-      "current": 2,
-      "currentFromMatchId": 560603
+      "current": 0,
+      "currentFromMatchId": null
     },
     "winless": {
       "longest": 3,
       "longestFromMatchId": 560560,
       "longestToMatchId": 560575,
-      "current": 3,
-      "currentFromMatchId": 560594
+      "current": 2,
+      "currentFromMatchId": 560649
     },
     "cleanSheet": {
       "longest": 2,
@@ -2634,61 +2634,61 @@
       "longest": 3,
       "longestFromMatchId": 560546,
       "longestToMatchId": 560567,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560656
     },
     "failedToScore": {
       "longest": 2,
       "longestFromMatchId": 560603,
       "longestToMatchId": 560616,
-      "current": 2,
-      "currentFromMatchId": 560603
+      "current": 0,
+      "currentFromMatchId": null
     }
   },
   {
     "season": 2026,
     "teamId": 63,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560602,
       "longestToMatchId": 560618,
-      "current": 2,
-      "currentFromMatchId": 560602
+      "current": 0,
+      "currentFromMatchId": null
     },
     "unbeaten": {
-      "longest": 2,
-      "longestFromMatchId": 560573,
-      "longestToMatchId": 560583,
-      "current": 2,
-      "currentFromMatchId": 560602
+      "longest": 5,
+      "longestFromMatchId": 560602,
+      "longestToMatchId": 560643,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "loss": {
       "longest": 3,
       "longestFromMatchId": 560551,
       "longestToMatchId": 560568,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560657
     },
     "winless": {
       "longest": 6,
       "longestFromMatchId": 560551,
       "longestToMatchId": 560599,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 4,
+      "currentFromMatchId": 560628
     },
     "cleanSheet": {
       "longest": 2,
       "longestFromMatchId": 560602,
       "longestToMatchId": 560618,
-      "current": 2,
-      "currentFromMatchId": 560602
+      "current": 0,
+      "currentFromMatchId": null
     },
     "scored": {
-      "longest": 4,
+      "longest": 8,
       "longestFromMatchId": 560583,
-      "longestToMatchId": 560618,
-      "current": 4,
+      "longestToMatchId": 560657,
+      "current": 8,
       "currentFromMatchId": 560583
     },
     "failedToScore": {
@@ -2702,20 +2702,20 @@
   {
     "season": 2026,
     "teamId": 322,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560543,
       "longestToMatchId": 560561,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 2,
+      "currentFromMatchId": 560646
     },
     "unbeaten": {
       "longest": 4,
       "longestFromMatchId": 560543,
       "longestToMatchId": 560581,
-      "current": 1,
-      "currentFromMatchId": 560619
+      "current": 2,
+      "currentFromMatchId": 560646
     },
     "loss": {
       "longest": 1,
@@ -2725,11 +2725,11 @@
       "currentFromMatchId": null
     },
     "winless": {
-      "longest": 6,
+      "longest": 8,
       "longestFromMatchId": 560569,
-      "longestToMatchId": 560619,
-      "current": 6,
-      "currentFromMatchId": 560569
+      "longestToMatchId": 560640,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "cleanSheet": {
       "longest": 3,
@@ -2742,8 +2742,8 @@
       "longest": 3,
       "longestFromMatchId": 560581,
       "longestToMatchId": 560594,
-      "current": 1,
-      "currentFromMatchId": 560619
+      "current": 2,
+      "currentFromMatchId": 560646
     },
     "failedToScore": {
       "longest": 1,
@@ -2756,7 +2756,7 @@
   {
     "season": 2026,
     "teamId": 349,
-    "played": 8,
+    "played": 13,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560544,
@@ -2765,24 +2765,24 @@
       "currentFromMatchId": null
     },
     "unbeaten": {
-      "longest": 1,
-      "longestFromMatchId": 560544,
-      "longestToMatchId": 560544,
-      "current": 1,
-      "currentFromMatchId": 560620
+      "longest": 2,
+      "longestFromMatchId": 560620,
+      "longestToMatchId": 560629,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "loss": {
       "longest": 2,
       "longestFromMatchId": 560553,
       "longestToMatchId": 560566,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     },
     "winless": {
-      "longest": 2,
-      "longestFromMatchId": 560553,
-      "longestToMatchId": 560566,
-      "current": 2,
+      "longest": 7,
+      "longestFromMatchId": 560610,
+      "longestToMatchId": 560668,
+      "current": 7,
       "currentFromMatchId": 560610
     },
     "cleanSheet": {
@@ -2793,37 +2793,37 @@
       "currentFromMatchId": null
     },
     "scored": {
-      "longest": 3,
+      "longest": 5,
       "longestFromMatchId": 560599,
-      "longestToMatchId": 560620,
-      "current": 3,
-      "currentFromMatchId": 560599
+      "longestToMatchId": 560637,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "failedToScore": {
       "longest": 1,
       "longestFromMatchId": 560566,
       "longestToMatchId": 560566,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560668
     }
   },
   {
     "season": 2026,
     "teamId": 341,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 1,
-      "longestFromMatchId": 560545,
-      "longestToMatchId": 560545,
-      "current": 0,
-      "currentFromMatchId": null
+      "longest": 3,
+      "longestFromMatchId": 560632,
+      "longestToMatchId": 560652,
+      "current": 3,
+      "currentFromMatchId": 560632
     },
     "unbeaten": {
       "longest": 5,
       "longestFromMatchId": 560545,
       "longestToMatchId": 560585,
-      "current": 2,
-      "currentFromMatchId": 560605
+      "current": 3,
+      "currentFromMatchId": 560632
     },
     "loss": {
       "longest": 1,
@@ -2833,51 +2833,51 @@
       "currentFromMatchId": null
     },
     "winless": {
-      "longest": 4,
+      "longest": 5,
       "longestFromMatchId": 560585,
-      "longestToMatchId": 560621,
-      "current": 4,
-      "currentFromMatchId": 560585
+      "longestToMatchId": 560624,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "cleanSheet": {
       "longest": 1,
       "longestFromMatchId": 560545,
       "longestToMatchId": 560545,
       "current": 1,
-      "currentFromMatchId": 560621
+      "currentFromMatchId": 560652
     },
     "scored": {
       "longest": 4,
       "longestFromMatchId": 560545,
       "longestToMatchId": 560579,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 3,
+      "currentFromMatchId": 560632
     },
     "failedToScore": {
-      "longest": 1,
-      "longestFromMatchId": 560585,
-      "longestToMatchId": 560585,
-      "current": 1,
-      "currentFromMatchId": 560621
+      "longest": 2,
+      "longestFromMatchId": 560621,
+      "longestToMatchId": 560624,
+      "current": 0,
+      "currentFromMatchId": null
     }
   },
   {
     "season": 2026,
     "teamId": 64,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 2,
       "longestFromMatchId": 560611,
       "longestToMatchId": 560612,
-      "current": 2,
-      "currentFromMatchId": 560611
+      "current": 0,
+      "currentFromMatchId": null
     },
     "unbeaten": {
       "longest": 5,
       "longestFromMatchId": 560550,
       "longestToMatchId": 560582,
-      "current": 2,
-      "currentFromMatchId": 560611
+      "current": 3,
+      "currentFromMatchId": 560635
     },
     "loss": {
       "longest": 1,
@@ -2890,22 +2890,22 @@
       "longest": 2,
       "longestFromMatchId": 560550,
       "longestToMatchId": 560552,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560656
     },
     "cleanSheet": {
       "longest": 3,
       "longestFromMatchId": 560566,
       "longestToMatchId": 560582,
-      "current": 1,
-      "currentFromMatchId": 560612
+      "current": 0,
+      "currentFromMatchId": null
     },
     "scored": {
       "longest": 3,
       "longestFromMatchId": 560550,
       "longestToMatchId": 560566,
-      "current": 2,
-      "currentFromMatchId": 560611
+      "current": 3,
+      "currentFromMatchId": 560635
     },
     "failedToScore": {
       "longest": 1,
@@ -2918,7 +2918,7 @@
   {
     "season": 2026,
     "teamId": 65,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 7,
       "longestFromMatchId": 560548,
@@ -2930,21 +2930,21 @@
       "longest": 7,
       "longestFromMatchId": 560548,
       "longestToMatchId": 560610,
+      "current": 2,
+      "currentFromMatchId": 560643
+    },
+    "loss": {
+      "longest": 3,
+      "longestFromMatchId": 560614,
+      "longestToMatchId": 560641,
       "current": 0,
       "currentFromMatchId": null
     },
-    "loss": {
-      "longest": 1,
-      "longestFromMatchId": 560614,
-      "longestToMatchId": 560614,
-      "current": 1,
-      "currentFromMatchId": 560614
-    },
     "winless": {
-      "longest": 1,
+      "longest": 5,
       "longestFromMatchId": 560614,
-      "longestToMatchId": 560614,
-      "current": 1,
+      "longestToMatchId": 560654,
+      "current": 5,
       "currentFromMatchId": 560614
     },
     "cleanSheet": {
@@ -2958,13 +2958,13 @@
       "longest": 8,
       "longestFromMatchId": 560548,
       "longestToMatchId": 560614,
-      "current": 8,
-      "currentFromMatchId": 560548
+      "current": 3,
+      "currentFromMatchId": 560641
     },
     "failedToScore": {
-      "longest": 0,
-      "longestFromMatchId": null,
-      "longestToMatchId": null,
+      "longest": 1,
+      "longestFromMatchId": 560623,
+      "longestToMatchId": 560623,
       "current": 0,
       "currentFromMatchId": null
     }
@@ -2972,7 +2972,7 @@
   {
     "season": 2026,
     "teamId": 66,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560553,
@@ -2988,17 +2988,17 @@
       "currentFromMatchId": null
     },
     "loss": {
-      "longest": 1,
-      "longestFromMatchId": 560543,
-      "longestToMatchId": 560543,
-      "current": 1,
-      "currentFromMatchId": 560615
+      "longest": 2,
+      "longestFromMatchId": 560615,
+      "longestToMatchId": 560626,
+      "current": 2,
+      "currentFromMatchId": 560645
     },
     "winless": {
-      "longest": 6,
+      "longest": 10,
       "longestFromMatchId": 560567,
-      "longestToMatchId": 560615,
-      "current": 6,
+      "longestToMatchId": 560655,
+      "current": 10,
       "currentFromMatchId": 560567
     },
     "cleanSheet": {
@@ -3016,30 +3016,30 @@
       "currentFromMatchId": null
     },
     "failedToScore": {
-      "longest": 1,
-      "longestFromMatchId": 560543,
-      "longestToMatchId": 560543,
-      "current": 1,
-      "currentFromMatchId": 560615
+      "longest": 2,
+      "longestFromMatchId": 560615,
+      "longestToMatchId": 560626,
+      "current": 2,
+      "currentFromMatchId": 560645
     }
   },
   {
     "season": 2026,
     "teamId": 67,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560558,
       "longestToMatchId": 560558,
       "current": 1,
-      "currentFromMatchId": 560613
+      "currentFromMatchId": 560659
     },
     "unbeaten": {
       "longest": 3,
       "longestFromMatchId": 560550,
       "longestToMatchId": 560571,
-      "current": 1,
-      "currentFromMatchId": 560613
+      "current": 3,
+      "currentFromMatchId": 560633
     },
     "loss": {
       "longest": 2,
@@ -3049,9 +3049,9 @@
       "currentFromMatchId": null
     },
     "winless": {
-      "longest": 2,
-      "longestFromMatchId": 560571,
-      "longestToMatchId": 560579,
+      "longest": 3,
+      "longestFromMatchId": 560622,
+      "longestToMatchId": 560651,
       "current": 0,
       "currentFromMatchId": null
     },
@@ -3060,14 +3060,14 @@
       "longestFromMatchId": 560558,
       "longestToMatchId": 560558,
       "current": 1,
-      "currentFromMatchId": 560613
+      "currentFromMatchId": 560659
     },
     "scored": {
       "longest": 6,
       "longestFromMatchId": 560550,
       "longestToMatchId": 560597,
-      "current": 1,
-      "currentFromMatchId": 560613
+      "current": 3,
+      "currentFromMatchId": 560633
     },
     "failedToScore": {
       "longest": 1,
@@ -3080,20 +3080,20 @@
   {
     "season": 2026,
     "teamId": 351,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560574,
       "longestToMatchId": 560574,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560658
     },
     "unbeaten": {
       "longest": 3,
       "longestFromMatchId": 560552,
       "longestToMatchId": 560574,
       "current": 1,
-      "currentFromMatchId": 560620
+      "currentFromMatchId": 560658
     },
     "loss": {
       "longest": 3,
@@ -3103,11 +3103,11 @@
       "currentFromMatchId": null
     },
     "winless": {
-      "longest": 4,
+      "longest": 5,
       "longestFromMatchId": 560589,
-      "longestToMatchId": 560620,
-      "current": 4,
-      "currentFromMatchId": 560589
+      "longestToMatchId": 560630,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "cleanSheet": {
       "longest": 1,
@@ -3121,7 +3121,7 @@
       "longestFromMatchId": 560552,
       "longestToMatchId": 560552,
       "current": 1,
-      "currentFromMatchId": 560620
+      "currentFromMatchId": 560658
     },
     "failedToScore": {
       "longest": 1,
@@ -3134,7 +3134,7 @@
   {
     "season": 2026,
     "teamId": 71,
-    "played": 8,
+    "played": 12,
     "win": {
       "longest": 1,
       "longestFromMatchId": 560554,
@@ -3146,29 +3146,29 @@
       "longest": 2,
       "longestFromMatchId": 560554,
       "longestToMatchId": 560565,
-      "current": 1,
-      "currentFromMatchId": 560621
+      "current": 0,
+      "currentFromMatchId": null
     },
     "loss": {
       "longest": 4,
       "longestFromMatchId": 560577,
       "longestToMatchId": 560604,
-      "current": 0,
-      "currentFromMatchId": null
+      "current": 1,
+      "currentFromMatchId": 560660
     },
     "winless": {
-      "longest": 6,
+      "longest": 7,
       "longestFromMatchId": 560565,
-      "longestToMatchId": 560621,
-      "current": 6,
-      "currentFromMatchId": 560565
+      "longestToMatchId": 560625,
+      "current": 2,
+      "currentFromMatchId": 560644
     },
     "cleanSheet": {
-      "longest": 1,
-      "longestFromMatchId": 560554,
-      "longestToMatchId": 560554,
-      "current": 1,
-      "currentFromMatchId": 560621
+      "longest": 2,
+      "longestFromMatchId": 560636,
+      "longestToMatchId": 560644,
+      "current": 0,
+      "currentFromMatchId": null
     },
     "scored": {
       "longest": 3,
@@ -3181,27 +3181,27 @@
       "longest": 3,
       "longestFromMatchId": 560592,
       "longestToMatchId": 560621,
-      "current": 3,
-      "currentFromMatchId": 560592
+      "current": 2,
+      "currentFromMatchId": 560644
     }
   },
   {
     "season": 2026,
     "teamId": 73,
-    "played": 8,
+    "played": 12,
     "win": {
-      "longest": 2,
+      "longest": 3,
       "longestFromMatchId": 560606,
-      "longestToMatchId": 560617,
+      "longestToMatchId": 560627,
       "current": 2,
-      "currentFromMatchId": 560606
+      "currentFromMatchId": 560648
     },
     "unbeaten": {
-      "longest": 3,
+      "longest": 4,
       "longestFromMatchId": 560600,
-      "longestToMatchId": 560617,
-      "current": 3,
-      "currentFromMatchId": 560600
+      "longestToMatchId": 560627,
+      "current": 2,
+      "currentFromMatchId": 560648
     },
     "loss": {
       "longest": 2,
@@ -3221,15 +3221,15 @@
       "longest": 2,
       "longestFromMatchId": 560562,
       "longestToMatchId": 560575,
-      "current": 1,
-      "currentFromMatchId": 560617
+      "current": 2,
+      "currentFromMatchId": 560648
     },
     "scored": {
-      "longest": 4,
+      "longest": 5,
       "longestFromMatchId": 560587,
-      "longestToMatchId": 560617,
-      "current": 4,
-      "currentFromMatchId": 560587
+      "longestToMatchId": 560627,
+      "current": 2,
+      "currentFromMatchId": 560648
     },
     "failedToScore": {
       "longest": 4,

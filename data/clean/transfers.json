@@ -369,10 +369,10 @@
     "fromTeamId": null,
     "toTeamId": 58,
     "lastMatchForOldClub": null,
-    "firstMatchForNewClub": null,
+    "firstMatchForNewClub": "2026-11-08T16:30:00Z",
     "lastSeasonWithOldClub": null,
-    "firstSeasonWithNewClub": null,
-    "window": "unknown"
+    "firstSeasonWithNewClub": 2026,
+    "window": "between_seasons"
   },
   {
     "fplCode": 432987,
