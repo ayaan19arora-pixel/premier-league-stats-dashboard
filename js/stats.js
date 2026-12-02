@@ -6,7 +6,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const signed1 = (n) => (n > 0 ? `+${n.toFixed(1)}` : n < 0 ? `−${Math.abs(n).toFixed(1)}` : '0.0');
   const TZ = 'Europe/London';
   const dayFmt = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, day: 'numeric', month: 'short' });
@@ -18,14 +17,14 @@
   async function getData() {
     if (d) return d;
     const [teams, players, seasons, stats, streaks, form, records, matches] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/clean/players.json'),
-      getJson('/data/clean/player_seasons.json'),
-      getJson('/data/computed/team_season_stats.json'),
-      getJson('/data/computed/streaks.json'),
-      getJson('/data/computed/form.json'),
-      getJson('/data/computed/records.json'),
-      getJson('/data/clean/matches.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/players.json'),
+      getJson('data/clean/player_seasons.json'),
+      getJson('data/computed/team_season_stats.json'),
+      getJson('data/computed/streaks.json'),
+      getJson('data/computed/form.json'),
+      getJson('data/computed/records.json'),
+      getJson('data/clean/matches.json'),
     ]);
     d = {
       teams: Object.fromEntries(teams.map((t) => [t.id, t])),
@@ -102,13 +101,13 @@
     const photos = [bigPhoto(p?.photoUrl), p?.photoUrl, p?.photoUrlFallback].filter(Boolean);
     const sub = (r) => (b.sub ? b.sub(r) : team(r.lastTeamId).shortName);
     return `${head}
-      <a class="board-lead" href="/players.html?player=${lead.fplCode}&season=${season}">
+      <a class="board-lead" href="players.html?player=${lead.fplCode}&season=${season}">
         <span class="relative z-10 flex min-w-0 flex-col">
           <span class="text-xs text-muted">${lead.tied ? 'Joint leader' : 'Leader'}</span>
           <span class="mt-1 truncate font-display text-2xl font-bold leading-tight">${esc(lead.displayName || lead.name)}</span>
           <span class="mt-1 flex items-center gap-1.5 text-xs text-muted">${crest(lead.lastTeamId, 14)}<span class="truncate">${esc(team(lead.lastTeamId).shortName)}</span></span>
           <span class="mt-auto pt-4">
-            <span class="text-metal block font-display text-6xl font-extrabold leading-none tabular-nums">${b.show(lead)}</span>
+            <span class="board-lead-num text-metal block font-display text-6xl font-extrabold leading-none tabular-nums">${b.show(lead)}</span>
             <span class="text-xs text-muted">${b.sub ? esc(sub(lead)) : b.unit}</span>
           </span>
         </span>
@@ -117,7 +116,7 @@
       <ol class="board-list">${rest.map((r) => {
         const rp = d.players[r.fplCode];
         // One line per player; the detail (club, or e.g. "4 goals from 6.1 xG") shows on hover.
-        return `<li><a class="board-row is-compact" href="/players.html?player=${r.fplCode}&season=${season}" data-tooltip="${esc(r.name)}" data-tooltip-description="${esc(b.sub ? `${team(r.lastTeamId).shortName}, ${sub(r)}` : sub(r))}" data-tooltip-delay="250">
+        return `<li><a class="board-row is-compact" href="players.html?player=${r.fplCode}&season=${season}" data-tooltip="${esc(r.name)}" data-tooltip-description="${esc(b.sub ? `${team(r.lastTeamId).shortName}, ${sub(r)}` : sub(r))}" data-tooltip-delay="250">
           <span class="w-6 shrink-0 text-right text-xs text-muted tabular-nums">${placeText(r)}</span>
           ${Avatar.player({ name: r.name, photos: [rp?.photoUrl, rp?.photoUrlFallback], size: 26, tooltip: false })}
           <span class="min-w-0 flex-1 truncate text-sm font-medium">${esc(r.displayName || r.name)}</span>
@@ -179,7 +178,7 @@
         <h2 class="font-display text-2xl font-bold">${title}</h2>
         ${note ? `<p class="mt-1 text-xs text-muted">${esc(note)}</p>` : ''}
         <ol class="mt-3 flex flex-col">${top.map((r, i) => `
-          <li><a class="board-row${i === 0 ? ' is-first' : ''}" href="/teams.html?team=${r.teamId}&season=${season}">
+          <li><a class="board-row${i === 0 ? ' is-first' : ''}" href="teams.html?team=${r.teamId}&season=${season}">
             <span class="w-6 text-right text-xs text-muted tabular-nums">${placeText(r)}</span>
             ${crest(r.teamId, i === 0 ? 30 : 24)}
             <span class="min-w-0 flex-1">
@@ -208,7 +207,7 @@
         <p class="text-sm text-muted">Points from each club's last five games${finished() ? ' of the season' : ''}, newest on the right</p>
       </div>
       <ol class="form-table mt-4">${rankedForm.map((f) => `
-        <li><a class="form-table-row" href="/teams.html?team=${f.teamId}&season=${season}">
+        <li><a class="form-table-row" href="teams.html?team=${f.teamId}&season=${season}">
           <span class="text-right text-sm text-muted tabular-nums">${placeText(f)}</span>
           ${crest(f.teamId, 22)}
           <span class="truncate text-sm font-medium">${esc(team(f.teamId).shortName)}</span>
@@ -304,9 +303,9 @@
           return `<li class="record-game">
             <span class="text-xs text-muted">${m ? `${dayFmt.format(new Date(m.date))}, matchday ${m.matchday}` : ''}</span>
             <span class="record-score">
-              <a href="/teams.html?team=${g.homeTeamId}&season=${season}" class="record-team justify-end"><span class="truncate">${esc(team(g.homeTeamId).shortName)}</span>${crest(g.homeTeamId, 26)}</a>
+              <a href="teams.html?team=${g.homeTeamId}&season=${season}" class="record-team justify-end"><span class="truncate">${esc(team(g.homeTeamId).shortName)}</span>${crest(g.homeTeamId, 26)}</a>
               <span class="font-display text-3xl font-bold tabular-nums">${g.homeGoals}–${g.awayGoals}</span>
-              <a href="/teams.html?team=${g.awayTeamId}&season=${season}" class="record-team">${crest(g.awayTeamId, 26)}<span class="truncate">${esc(team(g.awayTeamId).shortName)}</span></a>
+              <a href="teams.html?team=${g.awayTeamId}&season=${season}" class="record-team">${crest(g.awayTeamId, 26)}<span class="truncate">${esc(team(g.awayTeamId).shortName)}</span></a>
             </span>
           </li>`;
         }).join('')}</ol>`;

@@ -6,7 +6,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const signed = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : '0');
   const ordinal = (n) => {
     const s = ['th', 'st', 'nd', 'rd'];
@@ -24,20 +23,20 @@
   async function getData() {
     if (d) return d;
     const files = {
-      teams: '/data/clean/teams.json',
-      standings: '/data/clean/standings.json',
-      matches: '/data/clean/matches.json',
-      players: '/data/clean/players.json',
-      playerStats: '/data/clean/player_stats.json',
-      coaches: '/data/clean/coaches.json',
-      referees: '/data/clean/referees.json',
-      difficulty: '/data/clean/fixture_difficulty.json',
-      transfers: '/data/clean/transfers.json',
-      form: '/data/computed/form.json',
-      stats: '/data/computed/team_season_stats.json',
-      streaks: '/data/computed/streaks.json',
-      positions: '/data/computed/position_by_matchday.json',
-      fixtureRun: '/data/computed/fixture_run.json',
+      teams: 'data/clean/teams.json',
+      standings: 'data/clean/standings.json',
+      matches: 'data/clean/matches.json',
+      players: 'data/clean/players.json',
+      playerStats: 'data/clean/player_stats.json',
+      coaches: 'data/clean/coaches.json',
+      referees: 'data/clean/referees.json',
+      difficulty: 'data/clean/fixture_difficulty.json',
+      transfers: 'data/clean/transfers.json',
+      form: 'data/computed/form.json',
+      stats: 'data/computed/team_season_stats.json',
+      streaks: 'data/computed/streaks.json',
+      positions: 'data/computed/position_by_matchday.json',
+      fixtureRun: 'data/computed/fixture_run.json',
     };
     const loaded = await Promise.all(Object.values(files).map(getJson));
     d = Object.fromEntries(Object.keys(files).map((k, i) => [k, loaded[i]]));
@@ -67,7 +66,7 @@
       : `The ${rows.length} clubs of ${Season.label(season)}, in table order so far. Pick one to see its season.`;
     $('club-grid').innerHTML = rows.map((s) => {
       const t = team(s.teamId);
-      return `<a class="card club-tile" href="/teams.html?team=${t.id}&season=${season}">
+      return `<a class="card club-tile" href="teams.html?team=${t.id}&season=${season}">
         <span class="club-tile-pos tabular-nums">${s.position}</span>
         <img src="${esc(t.crest)}" alt="" class="club-tile-crest" loading="lazy">
         <span class="mt-auto block">
@@ -91,10 +90,10 @@
   function showTeam(season) {
     $('clubs-view').hidden = true;
     $('team-view').hidden = false;
-    $('back-link').href = `/teams.html?season=${season}`;
+    $('back-link').href = `teams.html?season=${season}`;
     const t = d.teamById[teamId];
 
-    if (!t) return missing({ title: 'Club not found', description: 'This link points to a club that isn\'t in the data. Pick one from the full list.', icon: 'shield', action: { label: 'All clubs', href: `/teams.html?season=${season}` } });
+    if (!t) return missing({ title: 'Club not found', description: 'This link points to a club that isn\'t in the data. Pick one from the full list.', icon: 'shield', action: { label: 'All clubs', href: `teams.html?season=${season}` } });
     document.title = `${t.shortName} · Teams · Premier League Stats`;
 
     const st = table(season).find((s) => s.teamId === teamId);
@@ -105,8 +104,8 @@
         title: `${t.shortName} weren't in the league in ${Season.label(season)}`,
         description: `They played in ${played.map(Season.label).join(' and ')}. Switch season to see them.`,
         icon: 'shield',
-        action: { label: `Show ${Season.label(latest)}`, href: `/teams.html?team=${teamId}&season=${latest}` },
-        secondary: { label: 'All clubs', href: `/teams.html?season=${season}` },
+        action: { label: `Show ${Season.label(latest)}`, href: `teams.html?team=${teamId}&season=${latest}` },
+        secondary: { label: 'All clubs', href: `teams.html?season=${season}` },
       });
     }
 
@@ -233,7 +232,7 @@
             ${Badge.pill(f.home ? 'Home' : 'Away', { tone: f.home ? 'accent' : 'muted', size: 'sm' })}
             <span class="text-xs text-muted">MD ${f.gameweek}</span>
           </div>
-          <a href="/teams.html?team=${f.opponentId}&season=${ctx.season}" class="fixture-tile-team">
+          <a href="teams.html?team=${f.opponentId}&season=${ctx.season}" class="fixture-tile-team">
             ${crest(f.opponentId, 48)}
             <span class="truncate font-semibold">${esc(team(f.opponentId).shortName)}</span>
           </a>
@@ -437,7 +436,7 @@
       if (!p) { el.innerHTML = ''; return; }
       const photos = [bigPhoto(p.photo?.photoUrl), p.photo?.photoUrl, p.photo?.photoUrlFallback].filter(Boolean);
       el.innerHTML = `
-        <a href="/players.html?player=${p.fplCode}&season=${ctx.season}" class="squad-star-link">
+        <a href="players.html?player=${p.fplCode}&season=${ctx.season}" class="squad-star-link">
           <span class="relative z-10 flex flex-col">
             <span class="text-sm text-muted">${i === 0 ? 'Most goals and assists' : `${ordinal(i + 1)} most involved`}</span>
             <span class="mt-1 font-display text-3xl font-bold leading-tight">${esc(p.displayName || p.name)}</span>
@@ -457,7 +456,7 @@
     const columns = [
       {
         id: 'player', header: 'Player', width: 'minmax(200px, 2.4fr)', value: (r) => r.name,
-        cell: (r) => `<a href="/players.html?player=${r.fplCode}&season=${Season.get()}" class="squad-player-link">${DataTable.person({ name: shortName(r), sub: esc(shortName(r) !== r.name ? r.name : ''), photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
+        cell: (r) => `<a href="players.html?player=${r.fplCode}&season=${Season.get()}" class="squad-player-link">${DataTable.person({ name: shortName(r), sub: esc(shortName(r) !== r.name ? r.name : ''), photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
       },
       { id: 'pos', header: 'Pos', width: '64px', value: (r) => ['GK', 'DEF', 'MID', 'FWD'].indexOf(r.positionGroup), cell: (r) => DataTable.badge(r.positionGroup || '?', 'muted') },
       { id: 'apps', header: 'Apps', width: '64px', align: 'end', numeric: true, value: (r) => r.appearances },
@@ -465,6 +464,18 @@
       { id: 'goals', header: 'Goals', width: '68px', align: 'end', numeric: true, value: (r) => r.goals },
       { id: 'assists', header: 'Assists', width: '72px', align: 'end', numeric: true, value: (r) => r.assists },
     ];
+    $('sq-phone').innerHTML = `<ul class="squad-phone-list">${DataTable.sortRows(rows, columns, { columnId: 'mins', direction: 'desc' }).map((r) => {
+      const name = shortName(r);
+      return `<li><a class="squad-phone-card" href="players.html?player=${r.fplCode}&season=${Season.get()}">
+        ${Avatar.player({ name, photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback], size: 38, tooltip: false })}
+        <span class="sq-main">
+          <span class="sq-name">${esc(name)}</span>
+          ${r.name !== name ? `<span class="sq-sub">${esc(r.name)}</span>` : ''}
+        </span>
+        <span class="sq-pos">${DataTable.badge(r.positionGroup || '?', 'muted')}</span>
+        <span class="sq-meta"><span><b>${r.appearances}</b> apps</span><span><b>${r.minutes.toLocaleString('en-GB')}</b> mins</span><span><b>${r.goals}</b> G</span><span><b>${r.assists}</b> A</span></span>
+      </a></li>`;
+    }).join('')}</ul>`;
     if (squadTable) return squadTable.setRows(rows);
     squadTable = DataTable.create($('sq-table'), {
       label: `${ctx.t.shortName} squad`, rows, columns,
@@ -622,7 +633,7 @@
       const p = d.playerByCode[x.fplCode];
       const when = x.window === 'same_season' ? 'During the season' : x.window === 'between_seasons' ? 'In the summer' : '';
       return `<li>
-        <a href="/players.html?player=${x.fplCode}&season=${ctx.season}" class="transfer-row">
+        <a href="players.html?player=${x.fplCode}&season=${ctx.season}" class="transfer-row">
           ${Avatar.player({ name: x.name, photos: [p?.photoUrl, p?.photoUrlFallback], size: 44, tooltip: false })}
           <span class="min-w-0 flex-1">
             <span class="block truncate font-semibold">${esc(p?.displayName || x.name)}</span>

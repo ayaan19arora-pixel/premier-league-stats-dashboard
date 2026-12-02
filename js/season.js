@@ -115,8 +115,8 @@ let freshness = null; // { [season]: { lastResult: Date, overdue: number } }
 async function loadProgress() {
   if (played) return played;
   const [standings, matches] = await Promise.all([
-    fetch('/data/clean/standings.json').then((r) => r.json()),
-    fetch('/data/clean/matches.json').then((r) => r.json()),
+    getJson('data/clean/standings.json'),
+    getJson('data/clean/matches.json'),
   ]);
   played = {};
   standings.filter((r) => r.type === 'total').forEach((r) => { played[r.season] = Math.max(played[r.season] || 0, r.played); });

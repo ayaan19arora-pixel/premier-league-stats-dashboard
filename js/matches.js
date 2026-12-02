@@ -95,6 +95,18 @@ function create(host, opts = {}) {
     const centre = m.finished
       ? `<span class="matchlist-score">${m.homeGoals}<span class="matchlist-dash">–</span>${m.awayGoals}</span>`
       : `<span class="matchlist-kickoff">${clockFmt.format(t)}</span>`;
+    // Very narrow boxes: two stacked team lines and one score/time block on the right.
+    const compactSide = (tid, fd) => {
+      const tm = team(tid);
+      const chip = fd ? `<span class="matchlist-fd" data-fd="${fd}" data-tooltip="FPL difficulty for ${esc(tm.shortName)}: ${fd} of 5">${fd}</span>` : '';
+      return `<span class="matchlist-compact-team${o.teamId === tid ? ' is-focus' : ''}">${Avatar.crest({ src: tm.crest, name: tm.shortName, size: 20 })}<span class="matchlist-compact-name">${esc(tm.shortName)}</span>${chip}</span>`;
+    };
+    const compact = `<span class="matchlist-compact">
+      <span class="matchlist-compact-teams">${compactSide(m.homeTeamId, fdFor(m, 'home'))}${compactSide(m.awayTeamId, fdFor(m, 'away'))}</span>
+      ${m.finished
+        ? `<span class="matchlist-compact-nums"><span>${m.homeGoals}</span><span>${m.awayGoals}</span></span>`
+        : `<span class="matchlist-compact-time">${clockFmt.format(t)}</span>`}
+    </span>`;
     const label = `${team(m.homeTeamId).shortName} ${m.finished ? `${m.homeGoals}, ${team(m.awayTeamId).shortName} ${m.awayGoals}` : `against ${team(m.awayTeamId).shortName}, kick-off ${clockFmt.format(t)}`}`;
     return `<li class="matchlist-item" data-match="${m.id}">
       ${marker(m)}
@@ -104,6 +116,7 @@ function create(host, opts = {}) {
           ${side(m.homeTeamId, 'home', fdFor(m, 'home'))}${centre}${side(m.awayTeamId, 'away', fdFor(m, 'away'))}
           <span class="matchlist-status">${m.finished ? 'FT' : o.showMatchday === false ? '' : `MD ${m.matchday}`}</span>
           <span class="matchlist-chevron">${chevron}</span>
+          ${compact}
         </button>
         <div class="matchlist-detail" id="${id}" ${open.has(m.id) ? '' : 'hidden'}><div class="matchlist-detail-inner">${detail(m)}</div></div>
       </div>

@@ -6,6 +6,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "concurrently -n css,server -c cyan,green \"npm:dev:css\" \"npm:serve\"",
     "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "build:static": "npm run build && node scripts/build-static.js",
     "fetch": "node --env-file=.env scripts/fetch.js",
     "clean": "node scripts/clean.js && node scripts/clean-players.js && node scripts/clean-fixtures.js",
     "validate": "node scripts/validate.js",

@@ -7,7 +7,6 @@
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ø/gi, 'o').toLowerCase();
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const ordinal = (n) => {
     const s = ['th', 'st', 'nd', 'rd'];
     const v = n % 100;
@@ -25,12 +24,12 @@
   async function getData() {
     if (d) return d;
     const [teams, players, seasons, stats, standings, matches] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/clean/players.json'),
-      getJson('/data/clean/player_seasons.json'),
-      getJson('/data/clean/player_stats.json'),
-      getJson('/data/clean/standings.json'),
-      getJson('/data/clean/matches.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/players.json'),
+      getJson('data/clean/player_seasons.json'),
+      getJson('data/clean/player_stats.json'),
+      getJson('data/clean/standings.json'),
+      getJson('data/clean/matches.json'),
     ]);
     d = {
       teams: Object.fromEntries(teams.map((t) => [t.id, t])),
@@ -40,7 +39,7 @@
     };
     return d;
   }
-  const playerMatches = (season) => (matchFiles[season] ??= getJson(`/data/clean/player_matches_${season}.json`));
+  const playerMatches = (season) => (matchFiles[season] ??= getJson(`data/clean/player_matches_${season}.json`));
 
   const team = (id) => d.teams[id] || { shortName: 'Unknown', crest: null };
   const crest = (id, size) => Avatar.crest({ src: team(id).crest, name: team(id).shortName, size });
@@ -50,9 +49,27 @@
   // All players
   // ======================================================================
   let paged = null;
+  let narrowMode = false;
   let clubPick = null;
   const PAGE_SIZE = 50;
+  const PAGE_PHONE = 20;
   const DEFAULT_SORT = { columnId: 'fpl', direction: 'desc' };
+  const listCardsQ = matchMedia('(max-width: 960px)');
+  let phoneShown = PAGE_PHONE;
+  // The phone list keeps the same sort state as the table; the select picks a column,
+  // the arrow flips it. These mirror the table's columns so DataTable.sortRows can sort it.
+  const PHONE_SORTS = [['fpl', 'FPL points'], ['goals', 'Goals'], ['assists', 'Assists'], ['mins', 'Minutes'], ['xg', 'xG'], ['apps', 'Apps'], ['player', 'Name'], ['club', 'Club'], ['pos', 'Position']];
+  const PHONE_SORT_COLUMNS = [
+    { id: 'player', value: (r) => r.displayName || r.name },
+    { id: 'club', value: (r) => r.team.shortName },
+    { id: 'pos', value: (r) => POSITIONS.indexOf(r.positionGroup) },
+    { id: 'apps', value: (r) => r.appearances },
+    { id: 'mins', value: (r) => r.minutes },
+    { id: 'goals', value: (r) => r.goals },
+    { id: 'assists', value: (r) => r.assists },
+    { id: 'xg', value: (r) => r.xG },
+    { id: 'fpl', value: (r) => r.fplPoints },
+  ];
 
   // The list view is kept in the address (?sort=goals&dir=desc&page=2&pos=FWD&club=65&q=haa),
   // so going back from a player, or the "All players" link, returns to the same sort, filters and page.
@@ -71,7 +88,7 @@
   function saveView() {
     const next = new URL(location.href);
     const set = (k, v) => (v ? next.searchParams.set(k, v) : next.searchParams.delete(k));
-    const s = paged?.sort || sort;
+    const s = listCardsQ.matches ? sort : (paged?.sort || sort);
     const custom = s && (s.columnId !== DEFAULT_SORT.columnId || s.direction !== DEFAULT_SORT.direction);
     set('sort', custom ? s.columnId : '');
     set('dir', custom ? s.direction : '');
@@ -90,7 +107,7 @@
     const back = new URLSearchParams(saved);
     back.delete('player');
     back.set('season', season);
-    return `/players.html?${back}`;
+    return `players.html?${back}`;
   }
 
   function setupFilters() {
@@ -117,7 +134,7 @@
     let timer = null;
     $('name-filter').addEventListener('input', (e) => {
       clearTimeout(timer);
-      timer = setTimeout(() => { filters.q = e.target.value; filters.name = norm(filters.q.trim()); applyFilters(); }, 120);
+      timer = setTimeout(() => { filters.q = e.target.value; filters.name = norm(filters.q.trim()); phoneShown = PAGE_PHONE; applyFilters(); }, 120);
     });
     $('name-filter').value = filters.q;
     Badge.icons($('list-view'));
@@ -126,6 +143,7 @@
   function setPos(v) {
     if (filters.pos === v) return;
     filters.pos = v;
+    phoneShown = PAGE_PHONE;
     syncPos();
     applyFilters();
   }
@@ -143,6 +161,7 @@
     $('list-view').hidden = false;
     $('player-view').hidden = true;
     document.title = 'Players · Premier League Stats';
+    phoneShown = PAGE_PHONE;
 
     allRows = d.seasons
       .filter((p) => p.season === season && p.minutes > 0)
@@ -159,7 +178,7 @@
     if (!clubPick) {
       clubPick = Combobox.create($('club-filter'), {
         label: 'Club', placeholder: 'All clubs', options: clubOptions, value: filters.club,
-        onChange: (value) => { filters.club = Number(value) || 0; applyFilters(); },
+        onChange: (value) => { filters.club = Number(value) || 0; phoneShown = PAGE_PHONE; applyFilters(); },
       });
     } else {
       clubPick.setOptions(clubOptions);
@@ -168,28 +187,120 @@
     applyFilters();
   }
 
-  function applyFilters() {
-    const rows = allRows.filter((r) => (filters.pos === 'all' || r.positionGroup === filters.pos)
+  function filteredRows() {
+    return allRows.filter((r) => (filters.pos === 'all' || r.positionGroup === filters.pos)
       && (!filters.club || r.teamIds.includes(filters.club))
       && (!filters.name || norm(`${r.name} ${r.displayName}`).includes(filters.name)));
+  }
+
+  // Phone list: one card per player, the FPL haul on the right, sort and "show more" below the filters.
+  function renderPhone(rows) {
+    const host = $('players-phone');
+    const s = sort || DEFAULT_SORT;
+    const sorted = DataTable.sortRows(rows, PHONE_SORT_COLUMNS, s);
+    const shown = sorted.slice(0, phoneShown);
+    const left = sorted.length - shown.length;
+    const cards = shown.map((r) => {
+      const name = r.displayName || r.name;
+      return `<li class="phone-player">
+        <a class="phone-player-link" href="players.html?player=${r.fplCode}&season=${Season.get()}">
+          <span class="phone-player-top">
+            ${Avatar.player({ name, photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback], size: 40, tooltip: false })}
+            <span class="phone-player-id">
+              <span class="phone-player-name">${esc(name)}</span>
+              <span class="phone-player-sub">${crest(r.lastTeamId, 14)}${esc(r.team.shortName)}<span class="phone-dot">·</span>${r.positionGroup}${r.teamIds.length > 1 ? `<span class="phone-dot">·</span>+${r.teamIds.length - 1}` : ''}</span>
+            </span>
+            <span class="phone-player-fpl"><span class="phone-player-fpl-n">${r.fplPoints}</span><span class="phone-player-fpl-l">FPL</span></span>
+          </span>
+          <span class="phone-player-meta"><span><b>${r.appearances}</b> apps</span><span><b>${r.goals}</b> G</span><span><b>${r.assists}</b> A</span><span><b>${r.xG.toFixed(1)}</b> xG</span></span>
+        </a>
+      </li>`;
+    }).join('');
+
+    host.innerHTML = `
+      <div class="phone-list-bar">
+        <label class="phone-list-label" for="phone-sort">Sort</label>
+        <select id="phone-sort" class="phone-sort">
+          ${PHONE_SORTS.map(([v, label]) => `<option value="${v}"${v === s.columnId ? ' selected' : ''}>${label}</option>`).join('')}
+        </select>
+        <button type="button" id="phone-dir" class="phone-dir" aria-label="Reverse sort order, currently ${s.direction === 'asc' ? 'low to high' : 'high to low'}" data-tooltip="Reverse order">${s.direction === 'asc' ? '↑' : '↓'}</button>
+      </div>
+      <ul class="phone-players">${cards}</ul>
+      <div class="phone-list-foot">
+        <span role="status" aria-live="polite">Showing <b>${shown.length}</b> of <b>${sorted.length}</b></span>
+        ${left ? `<button type="button" id="phone-more" class="phone-more">Show ${Math.min(PAGE_PHONE, left)} more</button>` : ''}
+      </div>`;
+  }
+
+  function setupPhone() {
+    const host = $('players-phone');
+    host.addEventListener('change', (e) => {
+      if (e.target.id !== 'phone-sort') return;
+      const columnId = e.target.value;
+      sort = { columnId, direction: ['player', 'club', 'pos'].includes(columnId) ? 'asc' : 'desc' };
+      phoneShown = PAGE_PHONE;
+      saveView();
+      renderPhone(filteredRows());
+      document.getElementById('phone-sort')?.focus({ preventScroll: true });
+    });
+    host.addEventListener('click', (e) => {
+      if (e.target.closest('#phone-dir')) {
+        const s = sort || DEFAULT_SORT;
+        sort = { ...s, direction: s.direction === 'asc' ? 'desc' : 'asc' };
+        phoneShown = PAGE_PHONE;
+        saveView();
+        renderPhone(filteredRows());
+        document.getElementById('phone-dir')?.focus({ preventScroll: true });
+        return;
+      }
+      if (e.target.closest('#phone-more')) {
+        phoneShown += PAGE_PHONE;
+        renderPhone(filteredRows());
+        document.getElementById('phone-more')?.focus({ preventScroll: true });
+      }
+    });
+  }
+
+  function applyFilters() {
+    const rows = filteredRows();
 
     if (!restoring) page = 1; // new filters start on page 1
     const startPage = page;
     restoring = false;
 
     $('players-empty').hidden = rows.length > 0;
-    $('players-table').hidden = rows.length === 0;
     if (!rows.length) {
+      $('players-table').hidden = true;
+      $('players-phone').hidden = true;
       EmptyState.render($('players-empty'), { title: 'No players match', description: 'Try another position or club, or clear the name box.', icon: 'users' });
       saveView();
       return;
     }
+    if (listCardsQ.matches) {
+      $('players-table').hidden = true;
+      $('players-phone').hidden = false;
+      renderPhone(rows);
+      saveView();
+      return;
+    }
+    $('players-phone').hidden = true;
+    $('players-table').hidden = false;
+    // Choose the 8-column, 10-row table when the card is too narrow for the full one
+    // (the 1000px laptop, even with the rail expanded); otherwise the 50-row desktop table.
+    const host = $('players-table');
+    const narrow = host.clientWidth > 0 && host.clientWidth < 860;
+    host.classList.toggle('dt-narrow', narrow);
+    narrowMode = narrow;
     if (paged) { paged.setRows(rows, { page: startPage }); saveView(); return; }
+    if (narrow && sort?.columnId === 'mins') sort = { ...DEFAULT_SORT };
+    const colW = (wide, tight) => (narrow ? tight : wide);
     paged = Pagination.table($('players-table'), {
-      label: 'All players', noun: 'players', rows, pageSize: PAGE_SIZE, page: startPage,
-      getRowId: (r) => r.fplCode, rowHeight: 56, minWidth: 760,
-      // 50 rows per page, scrolled inside the card; the box fits the window so the whole card stays on screen.
-      maxHeight: 'max(300px, calc(100dvh - 300px))',
+      label: 'All players', noun: 'players', rows,
+      pageSize: narrow ? 10 : PAGE_SIZE, page: startPage,
+      getRowId: (r) => r.fplCode, rowHeight: 56, minWidth: narrow ? 700 : 760,
+      // The narrow laptop shows 10 whole rows and lets the page scroll; the wide desktop
+      // keeps 50 rows in a window-height box.
+      ...(narrow ? {} : { maxHeight: 'max(300px, calc(100dvh - 300px))' }),
       defaultSort: DEFAULT_SORT,
       sort: sort || DEFAULT_SORT,
       onSortChange: (next) => { sort = next; },
@@ -197,25 +308,25 @@
         const moved = p !== page;
         page = p;
         saveView();
-        // A new page of 50 starts at the top of the table, not wherever the old one was scrolled to.
+        // A new page starts at the top of the table, not wherever the old one was scrolled to.
         if (moved && $('players-table').getBoundingClientRect().top < 0) $('players-table').scrollIntoView({ block: 'start' });
       },
       columns: [
         {
-          id: 'player', header: 'Player', width: 'minmax(190px, 2.4fr)', value: (r) => r.displayName || r.name,
-          cell: (r) => `<a class="squad-player-link" href="/players.html?player=${r.fplCode}&season=${Season.get()}">${DataTable.person({ name: r.displayName || r.name, sub: esc(r.name !== r.displayName ? r.name : ''), photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
+          id: 'player', header: 'Player', width: colW('minmax(190px, 2.4fr)', 'minmax(150px, 2.4fr)'), value: (r) => r.displayName || r.name,
+          cell: (r) => `<a class="squad-player-link" href="players.html?player=${r.fplCode}&season=${Season.get()}">${DataTable.person({ name: r.displayName || r.name, sub: esc(r.name !== r.displayName ? r.name : ''), photos: [r.photo?.photoUrl, r.photo?.photoUrlFallback] })}</a>`,
         },
         {
-          id: 'club', header: 'Club', width: 'minmax(130px, 1.2fr)', value: (r) => r.team.shortName,
+          id: 'club', header: 'Club', width: colW('minmax(130px, 1.2fr)', 'minmax(132px, 1.2fr)'), value: (r) => r.team.shortName,
           cell: (r) => `<span class="flex min-w-0 items-center gap-2">${crest(r.lastTeamId, 20)}<span class="truncate">${esc(r.team.shortName)}</span>${r.teamIds.length > 1 ? `<span class="text-xs text-muted" data-tooltip="Played for ${r.teamIds.length} clubs this season" data-tooltip-description="${esc(r.teamIds.map((id) => team(id).shortName).join(', '))}">+${r.teamIds.length - 1}</span>` : ''}</span>`,
         },
-        { id: 'pos', header: 'Pos', width: '64px', value: (r) => POSITIONS.indexOf(r.positionGroup), cell: (r) => DataTable.badge(r.positionGroup, 'muted') },
-        { id: 'apps', header: 'Apps', width: '60px', align: 'end', numeric: true, value: (r) => r.appearances },
-        { id: 'mins', header: 'Mins', width: '72px', align: 'end', numeric: true, value: (r) => r.minutes, cell: (r) => r.minutes.toLocaleString('en-GB') },
-        { id: 'goals', header: 'Goals', width: '64px', align: 'end', numeric: true, value: (r) => r.goals },
-        { id: 'assists', header: 'Assists', width: '70px', align: 'end', numeric: true, value: (r) => r.assists },
-        { id: 'xg', header: 'xG', width: '60px', align: 'end', numeric: true, value: (r) => r.xG, cell: (r) => r.xG.toFixed(1) },
-        { id: 'fpl', header: 'FPL pts', width: '76px', align: 'end', numeric: true, value: (r) => r.fplPoints },
+        { id: 'pos', header: 'Pos', width: colW('64px', '56px'), value: (r) => POSITIONS.indexOf(r.positionGroup), cell: (r) => DataTable.badge(r.positionGroup, 'muted') },
+        { id: 'apps', header: 'Apps', width: colW('60px', '58px'), align: 'end', numeric: true, value: (r) => r.appearances },
+        ...(narrow ? [] : [{ id: 'mins', header: 'Mins', width: '72px', align: 'end', numeric: true, value: (r) => r.minutes, cell: (r) => r.minutes.toLocaleString('en-GB') }]),
+        { id: 'goals', header: 'Goals', width: colW('64px', '64px'), align: 'end', numeric: true, value: (r) => r.goals },
+        { id: 'assists', header: 'Assists', width: colW('70px', '68px'), align: 'end', numeric: true, value: (r) => r.assists },
+        { id: 'xg', header: 'xG', width: colW('60px', '56px'), align: 'end', numeric: true, value: (r) => r.xG, cell: (r) => r.xG.toFixed(1) },
+        { id: 'fpl', header: 'FPL pts', width: colW('76px', '70px'), align: 'end', numeric: true, value: (r) => r.fplPoints },
       ],
     });
     saveView();
@@ -244,7 +355,7 @@
         title: `${person.displayName || person.name} didn't play in the league in ${Season.label(season)}`,
         description: `They played in ${played.map(Season.label).join(' and ')}. Switch season to see those numbers.`,
         icon: 'users',
-        action: { label: `Show ${Season.label(latest)}`, href: `/players.html?player=${code}&season=${latest}` },
+        action: { label: `Show ${Season.label(latest)}`, href: `players.html?player=${code}&season=${latest}` },
         secondary: { label: 'All players', href: listHref(season) },
       } : {
         title: `${person.displayName || person.name} hasn't played a league minute yet`,
@@ -297,7 +408,7 @@
       photos: [person.photoUrl, person.photoUrlFallback],
       watermark: club?.crest,
       meta: [
-        club ? `<a href="/teams.html?team=${club.id}&season=${season}" class="inline-flex items-center gap-2 rounded-full px-2 py-1 text-sm font-medium text-accent hover:bg-white/5">${Avatar.crest({ src: club.crest, name: club.shortName, size: 20 })}${esc(club.shortName)}</a>` : '',
+        club ? `<a href="teams.html?team=${club.id}&season=${season}" class="inline-flex items-center gap-2 rounded-full px-2 py-1 text-sm font-medium text-accent hover:bg-white/5">${Avatar.crest({ src: club.crest, name: club.shortName, size: 20 })}${esc(club.shortName)}</a>` : '',
         person.positionGroup ? Badge.pill(POSITION_NAMES[person.positionGroup] || person.positionGroup) : '',
         years ? Badge.pill(`Age ${years}`) : '',
         ps && !finished ? Badge.pill('Partial season', { tone: 'silver', icon: 'hourglass' }) : '',
@@ -438,11 +549,28 @@
       r.yellowCards ? `<span class="card-chip is-yellow" data-tooltip="Yellow card"></span>` : '',
       r.redCards ? `<span class="card-chip is-red" data-tooltip="Red card"></span>` : '',
     ].join('') || '<span class="text-muted">–</span>';
+
+    // Phone: one compact card per game (the table needs nine columns).
+    $('match-log-phone').innerHTML = [...rows].sort((a, b) => b.date.localeCompare(a.date)).map((r) => {
+      const res = r.score.result;
+      return `<div class="log-item">
+        <div class="log-top">
+          <span class="log-date">${dayMonth.format(new Date(r.date))}</span>
+          <a class="log-opp" href="teams.html?team=${r.opponentId}&season=${season}"><span class="log-ha">${r.home ? 'H' : 'A'}</span>${crest(r.opponentId, 20)}<span class="log-opp-name">${esc(team(r.opponentId).shortName)}</span></a>
+          <span class="log-result">${res ? Badge.form(res) : ''}<span>${r.score.text}</span></span>
+        </div>
+        <div class="log-meta">
+          <span>${r.minutes} mins</span><span><b>${r.goals}</b> G</span><span><b>${r.assists}</b> A</span><span class="log-cards">${cards(r)}</span>
+          <span class="log-fpl"><b>${r.fplPoints}</b><span>FPL</span></span>
+        </div>
+      </div>`;
+    }).join('');
+
     const columns = [
       { id: 'date', header: 'Date', width: '88px', value: (r) => r.date, cell: (r) => `<span class="tabular-nums">${dayMonth.format(new Date(r.date))}</span>` },
       {
         id: 'opp', header: 'Opponent', width: 'minmax(170px, 2fr)', value: (r) => team(r.opponentId).shortName,
-        cell: (r) => `<a href="/teams.html?team=${r.opponentId}&season=${season}" class="opp-link"><span class="w-5 shrink-0 text-xs text-muted">${r.home ? 'H' : 'A'}</span>${crest(r.opponentId, 22)}<span class="truncate">${esc(team(r.opponentId).shortName)}</span></a>`,
+        cell: (r) => `<a href="teams.html?team=${r.opponentId}&season=${season}" class="opp-link"><span class="w-5 shrink-0 text-xs text-muted">${r.home ? 'H' : 'A'}</span>${crest(r.opponentId, 22)}<span class="truncate">${esc(team(r.opponentId).shortName)}</span></a>`,
       },
       { id: 'result', header: 'Result', width: '92px', value: (r) => (r.score.result === 'W' ? 3 : r.score.result === 'D' ? 1 : 0), cell: (r) => (r.score.result ? `<span class="flex items-center gap-2">${Badge.form(r.score.result)}<span class="tabular-nums">${r.score.text}</span></span>` : '') },
       { id: 'mins', header: 'Mins', width: '60px', align: 'end', numeric: true, value: (r) => r.minutes },
@@ -465,7 +593,7 @@
         .sort((a, b) => (a.firstMatchDate || '').localeCompare(b.firstMatchDate || ''));
       const current = season === Season.get();
       const body = clubs.length ? clubs.map((s) => `
-        <a href="/teams.html?team=${s.teamId}&season=${season}" class="career-club">
+        <a href="teams.html?team=${s.teamId}&season=${season}" class="career-club">
           <span class="flex items-center gap-2">${crest(s.teamId, 24)}<span class="truncate font-semibold">${esc(team(s.teamId).shortName)}</span></span>
           <span class="career-stats">
             <span><b class="tabular-nums">${s.appearances}</b> apps</span>
@@ -492,7 +620,27 @@
   }
 
   Badge.icons($('back-link'));
-  if (!code) setupFilters();
+  if (!code) {
+    setupFilters();
+    setupPhone();
+    // Crossing the breakpoint swaps the table for the card list (or back); the table is rebuilt
+    // so it picks up any sort made on the phone.
+    listCardsQ.addEventListener('change', () => {
+      phoneShown = PAGE_PHONE;
+      if (paged) { $('players-table').innerHTML = ''; paged = null; }
+      if (allRows.length) applyFilters();
+    });
+    // Rebuild the table when its card changes width (window resize or the rail) and the
+    // full table no longer fits: 50 rows → 10 rows, and back.
+    new ResizeObserver(() => {
+      if (listCardsQ.matches || !allRows.length) return;
+      const host = $('players-table');
+      const want = host.clientWidth > 0 && host.clientWidth < 860;
+      if (want === narrowMode) return;
+      if (paged) { host.innerHTML = ''; paged = null; }
+      restoring = true; applyFilters();
+    }).observe($('players-table'));
+  }
   render();
   addEventListener('seasonchange', render);
 })();

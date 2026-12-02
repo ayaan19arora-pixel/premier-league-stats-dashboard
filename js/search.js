@@ -19,14 +19,14 @@
   const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ø/gi, 'o').replace(/ß/g, 'ss').toLowerCase();
 
   const PAGES = [
-    { name: 'Home', href: '/', icon: 'house' },
-    { name: 'Standings', href: '/standings.html', icon: 'list-ordered' },
-    { name: 'Teams', href: '/teams.html', icon: 'shield' },
-    { name: 'Players', href: '/players.html', icon: 'user-round' },
-    { name: 'Matches', href: '/matches.html', icon: 'calendar-days' },
-    { name: 'Head-to-head', href: '/head-to-head.html', icon: 'swords' },
-    { name: 'Scorers and stats', href: '/stats.html', icon: 'chart-column' },
-    { name: 'Season comparison', href: '/seasons.html', icon: 'git-compare-arrows' },
+    { name: 'Home', href: 'index.html', icon: 'house' },
+    { name: 'Standings', href: 'standings.html', icon: 'list-ordered' },
+    { name: 'Teams', href: 'teams.html', icon: 'shield' },
+    { name: 'Players', href: 'players.html', icon: 'user-round' },
+    { name: 'Matches', href: 'matches.html', icon: 'calendar-days' },
+    { name: 'Head-to-head', href: 'head-to-head.html', icon: 'swords' },
+    { name: 'Scorers and stats', href: 'stats.html', icon: 'chart-column' },
+    { name: 'Season comparison', href: 'seasons.html', icon: 'git-compare-arrows' },
   ];
 
   // ---------- Markup ----------
@@ -65,15 +65,15 @@
   async function load() {
     if (data) return data;
     const [teams, players] = await Promise.all([
-      fetch('/data/clean/teams.json').then((r) => r.json()),
-      fetch('/data/clean/players.json').then((r) => r.json()),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/players.json'),
     ]);
     const byId = Object.fromEntries(teams.map((t) => [t.id, t]));
     data = {
-      teams: teams.map((t) => ({ kind: 'team', name: t.name, short: t.shortName, crest: t.crest, href: `/teams.html?team=${t.id}`, key: norm(`${t.name} ${t.shortName} ${t.tla}`) })),
+      teams: teams.map((t) => ({ kind: 'team', name: t.name, short: t.shortName, crest: t.crest, href: `teams.html?team=${t.id}`, key: norm(`${t.name} ${t.shortName} ${t.tla}`) })),
       players: players.filter((p) => p.seasonsPlayed?.length).map((p) => ({
         kind: 'player', name: p.name, team: byId[p.currentTeamId ?? p.lastMatchTeamId]?.shortName || '', pos: p.positionGroup,
-        photos: [p.photoUrl, p.photoUrlFallback], href: `/players.html?player=${p.fplCode}`,
+        photos: [p.photoUrl, p.photoUrlFallback], href: `players.html?player=${p.fplCode}`,
         key: norm(`${p.name} ${p.displayName}`), current: p.inPremierLeague, minutes: p.minutes || 0,
       })),
     };

@@ -5,7 +5,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const ordinal = (n) => {
     const s = ['th', 'st', 'nd', 'rd'];
     const v = n % 100;
@@ -33,13 +32,13 @@
   async function getData() {
     if (d) return d;
     const [teams, h2h, standings, stats, matches, players, difficulty] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/computed/head_to_head.json'),
-      getJson('/data/clean/standings.json'),
-      getJson('/data/computed/team_season_stats.json'),
-      getJson('/data/clean/matches.json'),
-      getJson('/data/clean/players.json'),
-      getJson('/data/clean/fixture_difficulty.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/computed/head_to_head.json'),
+      getJson('data/clean/standings.json'),
+      getJson('data/computed/team_season_stats.json'),
+      getJson('data/clean/matches.json'),
+      getJson('data/clean/players.json'),
+      getJson('data/clean/fixture_difficulty.json'),
     ]);
     d = {
       teams: Object.fromEntries(teams.map((t) => [t.id, t])),
@@ -49,7 +48,7 @@
     };
     return d;
   }
-  const playerMatches = (s) => (playerFiles[s] ??= getJson(`/data/clean/player_matches_${s}.json`));
+  const playerMatches = (s) => (playerFiles[s] ??= getJson(`data/clean/player_matches_${s}.json`));
   const team = (id) => d.teams[id] || { shortName: 'Unknown', crest: null };
   const crest = (id, size) => Avatar.crest({ src: team(id).crest, name: team(id).shortName, size });
 
@@ -88,6 +87,22 @@
   }
 
   // ---------- Page ----------
+  // A quiet empty state: two crest slots either side of a vs, then the copy. No fake rows.
+  function renderEmpty({ title, description }) {
+    const el = $('h2h-empty');
+    el.innerHTML = `
+      <div class="h2h-empty">
+        <div class="h2h-empty-mark" aria-hidden="true">
+          <span class="h2h-empty-slot"><i data-lucide="shield"></i></span>
+          <span class="h2h-empty-vs">v</span>
+          <span class="h2h-empty-slot"><i data-lucide="shield"></i></span>
+        </div>
+        <h3 class="font-display text-3xl font-bold leading-tight text-ink">${esc(title)}</h3>
+        <p class="mt-2 max-w-md text-sm leading-relaxed text-muted">${esc(description)}</p>
+      </div>`;
+    if (window.lucide) lucide.createIcons({ icons: lucide.icons, root: el });
+  }
+
   function draw() {
     const ready = a && b && a !== b;
     const pair = ready ? d.h2h.find((p) => (p.teamAId === Math.min(a, b) && p.teamBId === Math.max(a, b))) : null;
@@ -98,17 +113,16 @@
     document.title = ready ? `${team(a).shortName} v ${team(b).shortName} · Head-to-head · Premier League Stats` : 'Head-to-head · Premier League Stats';
 
     if (!ready) {
-      EmptyState.render($('h2h-empty'), { title: 'Pick two clubs', description: 'Choose a club in each box to see every league meeting between them since 2024/25.', icon: 'swords' });
+      renderEmpty({ title: 'Pick two clubs', description: 'Choose a club in each box to see every league meeting between them since 2024/25.' });
       quickPicks();
       return;
     }
     if (!meetings.length) {
       const sa = (team(a).seasons || []).map(Season.label).join(', ');
       const sb = (team(b).seasons || []).map(Season.label).join(', ');
-      EmptyState.render($('h2h-empty'), {
+      renderEmpty({
         title: `${team(a).shortName} and ${team(b).shortName} haven't met yet`,
         description: `They haven't played each other in the league since 2024/25. ${team(a).shortName} played in ${sa}; ${team(b).shortName} in ${sb}.`,
-        icon: 'swords',
       });
       nextMeeting(); // they may still be due to meet this season
       if (findNext()) { $('h2h-content').hidden = false; ['h2h-banner', 'h2h-meetings', 'h2h-stats', 'h2h-scorers'].forEach((id) => { $(id).hidden = true; }); }
@@ -165,7 +179,7 @@
   function banner(rec) {
     const { colA, colB } = colours();
     const side = (id, align) => `
-      <a class="h2h-side ${align}" href="/teams.html?team=${id}">
+      <a class="h2h-side ${align}" href="teams.html?team=${id}">
         <span class="h2h-crest">${crest(id, 112)}</span>
         <span class="font-display text-3xl font-bold leading-tight md:text-4xl">${esc(team(id).shortName)}</span>
       </a>`;
@@ -271,7 +285,7 @@
     $('h2h-scorer-list').innerHTML = list.length ? `<ol class="h2h-scorers">${list.map((s) => {
       const p = d.players[s.fplCode];
       const col = s.teamId === a ? colA : s.teamId === b ? colB : 'var(--color-line)';
-      return `<li><a class="board-row" href="/players.html?player=${s.fplCode}">
+      return `<li><a class="board-row" href="players.html?player=${s.fplCode}">
         <span class="h2h-scorer-side" style="background:${col}" aria-hidden="true"></span>
         ${Avatar.player({ name: p?.name || '', photos: [p?.photoUrl, p?.photoUrlFallback], size: 34, tooltip: false })}
         <span class="min-w-0 flex-1">

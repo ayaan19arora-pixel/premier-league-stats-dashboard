@@ -41,7 +41,7 @@
 
     host.classList.add('bump');
     host.innerHTML = `
-      <div class="bump-plot" role="img"></div>
+      <div class="bump-plot-scroll"><div class="bump-plot" role="img"></div></div>
       <div class="bump-tip" role="status" aria-live="polite" hidden></div>
       <div class="bump-legend" role="group" aria-label="Choose what to show"></div>`;
     const plot = host.querySelector('.bump-plot');

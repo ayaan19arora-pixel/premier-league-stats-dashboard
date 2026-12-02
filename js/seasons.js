@@ -4,7 +4,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const ordinal = (n) => {
     const s = ['th', 'st', 'nd', 'rd'];
     const v = n % 100;
@@ -46,6 +45,7 @@
   }
 
   const ALL = Season.SEASONS;
+  const isPhone = matchMedia('(max-width: 767px)');
   const fromUrl = (new URLSearchParams(location.search).get('s') || '').split(',').map(Number).filter((s) => ALL.includes(s));
   let chosen = fromUrl.length >= 2 ? [...new Set(fromUrl)].sort() : [...ALL];
   let d = null;
@@ -53,9 +53,9 @@
   async function getData() {
     if (d) return d;
     const [teams, standings, matches] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/clean/standings.json'),
-      getJson('/data/clean/matches.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/standings.json'),
+      getJson('data/clean/matches.json'),
     ]);
     d = { teams: Object.fromEntries(teams.map((t) => [t.id, t])), standings, matches };
     d.finished = Object.fromEntries(ALL.map((s) => [s, matches.filter((m) => m.season === s).every((m) => m.finished)]));
@@ -141,7 +141,7 @@
     const both = table(b).filter((x) => posIn(a, x.teamId)).map((x) => ({ id: x.teamId, from: posIn(a, x.teamId).position, to: x.position, change: posIn(a, x.teamId).position - x.position }));
     const up = both.filter((x) => x.change > 0).sort((p, q) => q.change - p.change).slice(0, 4);
     const down = both.filter((x) => x.change < 0).sort((p, q) => p.change - q.change).slice(0, 4);
-    const row = (x) => `<li><a class="board-row is-compact" href="/teams.html?team=${x.id}&season=${b}">
+    const row = (x) => `<li><a class="board-row is-compact" href="teams.html?team=${x.id}&season=${b}">
       ${Avatar.crest({ src: team(x.id).crest, name: team(x.id).shortName, size: 26 })}
       <span class="min-w-0 flex-1">
         <span class="block truncate text-sm font-medium">${esc(team(x.id).shortName)}</span>
@@ -163,7 +163,7 @@
   function insOuts() {
     const steps = chosen.slice(1).map((s, i) => [chosen[i], s]);
     const ids = (s) => new Set(table(s).map((x) => x.teamId));
-    const chip = (id, s) => `<a class="io-club" href="/teams.html?team=${id}&season=${s}">${Avatar.crest({ src: team(id).crest, name: team(id).shortName, size: 22 })}<span class="truncate">${esc(team(id).shortName)}</span></a>`;
+    const chip = (id, s) => `<a class="io-club" href="teams.html?team=${id}&season=${s}">${Avatar.crest({ src: team(id).crest, name: team(id).shortName, size: 22 })}<span class="truncate">${esc(team(id).shortName)}</span></a>`;
     $('ins-outs').innerHTML = `
       <h2 class="font-display text-3xl font-bold">Ins and outs</h2>
       <p class="mt-1 text-sm text-muted">Clubs that came up into the league or went down</p>
@@ -194,11 +194,40 @@
         || (q.vals.find((v) => v != null) ?? 0) - (p.vals.find((v) => v != null) ?? 0));
     const cols = `minmax(150px, 1.6fr) repeat(${chosen.length}, minmax(80px, 1fr)) 84px`;
     const max = 3;
-    $('ppg').innerHTML = `
+    const head = `
       <div class="flex flex-wrap items-baseline justify-between gap-2">
         <h2 class="font-display text-3xl font-bold">Points per game</h2>
         <p class="text-sm text-muted">Per game, so the part-played season compares fairly. Change is ${Season.label(first)} to ${Season.label(last)}.</p>
-      </div>
+      </div>`;
+
+    if (isPhone.matches) {
+      // Phone: one card per club with the seasons side by side, instead of a table that scrolls sideways.
+      $('ppg').innerHTML = `${head}
+        <div class="ppg-cards">
+          ${rows.map((r) => {
+            const a = r.vals[0];
+            const b = r.vals[r.vals.length - 1];
+            const change = a != null && b != null ? b - a : null;
+            const tone = change == null || Math.abs(change) <= 0.05 ? 'is-flat' : change > 0 ? 'is-up' : 'is-down';
+            const changeText = change == null ? '–' : `${change > 0 ? '+' : change < 0 ? '−' : ''}${Math.abs(change).toFixed(2)}`;
+            return `<a class="ppg-card" href="teams.html?team=${r.id}&season=${last}">
+              <span class="ppg-card-head">
+                <span class="ppg-card-club">${Avatar.crest({ src: team(r.id).crest, name: team(r.id).shortName, size: 20 })}<span class="truncate">${esc(team(r.id).shortName)}</span></span>
+                <span class="ppg-card-change ${tone}">${changeText}</span>
+              </span>
+              <span class="ppg-card-vals">
+                ${r.vals.map((v, i) => `<span class="ppg-card-val${i === r.vals.length - 1 ? ' is-last' : ''}">
+                  <span class="ppg-card-season">${Season.label(chosen[i])}</span>
+                  <span class="ppg-card-n${v == null ? ' is-missing' : ''}">${v == null ? '–' : v.toFixed(2)}${v == null ? '<span class="sr-only"> Not in the league</span>' : ''}</span>
+                </span>`).join('')}
+              </span>
+            </a>`;
+          }).join('')}
+        </div>`;
+      return;
+    }
+
+    $('ppg').innerHTML = `${head}
       <div class="ppg-scroll mt-4" tabindex="0" role="region" aria-label="Points per game by season">
         <div class="ppg-inner" style="--cols:${cols}">
           <div class="ppg-row ppg-head"><span>Club</span>${chosen.map((s) => `<span class="text-right">${esc(label(s))}</span>`).join('')}<span class="text-right">Change</span></div>
@@ -206,7 +235,7 @@
             const a = r.vals[0];
             const b = r.vals[r.vals.length - 1];
             const change = a != null && b != null ? b - a : null;
-            return `<a class="ppg-row" href="/teams.html?team=${r.id}&season=${last}">
+            return `<a class="ppg-row" href="teams.html?team=${r.id}&season=${last}">
               <span class="flex min-w-0 items-center gap-2">${Avatar.crest({ src: team(r.id).crest, name: team(r.id).shortName, size: 22 })}<span class="truncate text-sm font-medium">${esc(team(r.id).shortName)}</span></span>
               ${r.vals.map((v, i) => `<span class="ppg-cell${i === r.vals.length - 1 ? ' is-last' : ''}">${v == null ? '<span class="text-xs text-muted">Not in league</span>' : `<span class="ppg-bar"><span style="width:${(v / max) * 100}%"></span></span><span class="tabular-nums">${v.toFixed(2)}</span>`}</span>`).join('')}
               <span class="text-right tabular-nums text-sm ${change == null ? 'text-muted' : change > 0.05 ? 'text-win' : change < -0.05 ? 'text-loss' : 'text-muted'}">${change == null ? '–' : `${change > 0 ? '+' : change < 0 ? '−' : ''}${Math.abs(change).toFixed(2)}`}</span>
@@ -231,4 +260,5 @@
   }
 
   getData().then(draw);
+  isPhone.addEventListener('change', () => { if (d && chosen.length) { ppg(); drawBump(); } });
 })();

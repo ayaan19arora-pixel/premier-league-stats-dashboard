@@ -4,7 +4,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const signed = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : '0');
 
   let data = null;
@@ -13,14 +12,14 @@
   async function getData() {
     if (data) return data;
     const [teams, standings, form, matches, scorers, players, referees, difficulty] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/clean/standings.json'),
-      getJson('/data/computed/form.json'),
-      getJson('/data/clean/matches.json'),
-      getJson('/data/clean/top_scorers.json'),
-      getJson('/data/clean/players.json'),
-      getJson('/data/clean/referees.json'),
-      getJson('/data/clean/fixture_difficulty.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/standings.json'),
+      getJson('data/computed/form.json'),
+      getJson('data/clean/matches.json'),
+      getJson('data/clean/top_scorers.json'),
+      getJson('data/clean/players.json'),
+      getJson('data/clean/referees.json'),
+      getJson('data/clean/fixture_difficulty.json'),
     ]);
     data = {
       teams: Object.fromEntries(teams.map((t) => [t.id, t])),
@@ -75,41 +74,44 @@
     $('leader-crest').src = t.crest;
     $('leader-crest').alt = '';
     const link = $('leader-link');
-    link.href = `/teams.html?team=${t.id}`;
+    link.href = `teams.html?team=${t.id}`;
     link.setAttribute('aria-label', `${t.shortName} team page`);
 
     CountUp.to($('leader-points'), top.points);
     const rival = second ? d.teams[second.teamId].shortName : '2nd';
+    const gapLabel = $('leader-gap-label');
     if (second && gap === 0) {
       // Level on points: show the goal difference that puts them top.
-      $('leader-gap-label').textContent = `Ahead of ${rival} on GD`;
+      gapLabel.textContent = `Ahead of ${rival} on GD`;
+      gapLabel.dataset.short = 'GD lead';
       $('leader-gap').textContent = signed(top.goalDifference - second.goalDifference);
     } else {
-      $('leader-gap-label').textContent = `Points ahead of ${rival}`;
+      gapLabel.textContent = `Points ahead of ${rival}`;
+      gapLabel.dataset.short = 'Pts lead';
       $('leader-gap').textContent = signed(gap);
     }
     $('leader-record').textContent = `${top.won}–${top.drawn}–${top.lost}`;
     $('leader-form').innerHTML = form.length ? Badge.formRow(form) : '<span class="text-sm text-muted">No games yet</span>';
   }
 
-  // Long club names (Nottingham Forest) shrink to stay on one line.
+  // Long club names (Nottingham Forest) shrink to stay on one line. On phones the name
+  // sits in its own grid column beside the crest, so use the element's own width.
   function fitName() {
     const el = $('leader-name');
     el.style.fontSize = '';
-    const box = el.parentElement;
     let size = parseFloat(getComputedStyle(el).fontSize);
-    while (el.scrollWidth > box.clientWidth && size > 40) {
-      size -= 4;
+    while (el.scrollWidth > el.clientWidth && size > 24) {
+      size -= 2;
       el.style.fontSize = `${size}px`;
     }
   }
 
   // ---------- Top of the table ----------
   function showTable(d, table, season) {
-    $('table-link').href = `/standings.html?season=${season}`;
+    $('table-link').href = `standings.html?season=${season}`;
     const rows = table.slice(0, 6).map((s) => {
       const t = d.teams[s.teamId];
-      return `<a class="home-table-row" href="/teams.html?team=${t.id}">
+      return `<a class="home-table-row" href="teams.html?team=${t.id}">
         <span class="text-muted tabular-nums">${s.position}</span>
         ${Avatar.crest({ src: t.crest, name: t.shortName, size: 24 })}
         <span class="truncate font-medium"><span class="home-name-full">${esc(t.shortName)}</span><span class="home-name-short">${esc(t.tla)}</span></span>
@@ -140,7 +142,7 @@
     const rows = top.map((s) => {
       const p = d.players[s.fplCode];
       const t = d.teams[s.teamId];
-      return `<a class="home-scorer" href="/players.html?player=${s.fplCode}&season=${season}">
+      return `<a class="home-scorer" href="players.html?player=${s.fplCode}&season=${season}">
         <span class="w-6 text-sm text-muted tabular-nums">${place(s)}</span>
         ${Avatar.player({ name: s.name, photos: [p?.photoUrl, p?.photoUrlFallback], size: 44, tooltip: false })}
         <span class="min-w-0 flex-1">

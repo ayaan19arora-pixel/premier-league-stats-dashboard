@@ -10,6 +10,7 @@
   const SPRING = { type: 'spring', bounce: 0, duration: 0.5 };
   const canAnimate = () => window.Motion && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const VIEWS = [['total', 'Total'], ['home', 'Home'], ['away', 'Away']];
+  const compactQ = matchMedia('(max-width: 960px)');
 
   const url = new URLSearchParams(location.search);
   let view = VIEWS.some(([v]) => v === url.get('view')) ? url.get('view') : 'total';
@@ -25,8 +26,8 @@
   async function getData() {
     if (d) return d;
     const [teams, all] = await Promise.all([
-      fetch('/data/clean/teams.json').then((r) => r.json()),
-      fetch('/data/clean/matches.json').then((r) => r.json()),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/matches.json'),
     ]);
     d = { teams: Object.fromEntries(teams.map((t) => [t.id, t])), matches: all };
     return d;
@@ -77,6 +78,7 @@
             <span class="text-right">Pts</span><span class="pl-2">Form</span>
           </div>
           <ol class="standings-rows" aria-label="Clubs in table order"></ol>
+          <ol class="standings-phone" aria-label="Clubs in table order"></ol>
         </div>
       </div>`;
   }
@@ -86,56 +88,83 @@
     const before = md > 1 ? tableAt(md - 1, view) : null;
     const prevPos = new Map((before || []).map((r) => [r.teamId, r.pos]));
     const box = $('standings').querySelector('.standings-rows');
+    const phoneBox = $('standings').querySelector('.standings-phone');
     box.style.height = `${now.length * ROW}px`;
     box.classList.toggle('show-zones', view === 'total');
     box.style.setProperty('--bottom-line', `${(now.length - 3) * ROW}px`);
+    phoneBox.classList.toggle('show-zones', view === 'total');
 
     // Drop rows for clubs not in this season.
     const ids = new Set(now.map((r) => r.teamId));
     [...rowEls.keys()].forEach((id) => { if (!ids.has(id)) { rowEls.get(id).remove(); rowEls.delete(id); } });
 
-    now.forEach((r) => {
-      const t = d.teams[r.teamId];
-      let el = rowEls.get(r.teamId);
-      const fresh = !el;
-      if (fresh) {
-        el = document.createElement('li');
-        el.className = 'standings-row standings-grid';
+    if (compactQ.matches) {
+      // Phone and tablet: one two-line card per club, so the table needs no sideways scrolling.
+      phoneBox.innerHTML = now.map((r) => {
+        const t = d.teams[r.teamId];
+        const change = before && prevPos.has(r.teamId) ? prevPos.get(r.teamId) - r.pos : 0;
+        const tip = change ? `data-tooltip="${change > 0 ? 'Up' : 'Down'} ${Math.abs(change)} ${Math.abs(change) === 1 ? 'place' : 'places'} since matchday ${md - 1}"` : '';
+        return `<li>
+          <a class="standings-card" href="teams.html?team=${t.id}&season=${season}" aria-label="${r.pos}. ${esc(t.shortName)}, ${r.pts} points from ${r.p} games, goal difference ${signed(r.gd)}. Form, newest first: ${r.form.map((x) => ({ W: 'win', D: 'draw', L: 'loss' }[x])).join(', ') || 'none'}">
+            <span class="standings-card-top">
+              <span class="standings-card-pos">${r.pos}</span>
+              <span class="standings-card-change" ${tip}>${change ? Badge.delta(change) : ''}</span>
+              <span class="standings-club">${Avatar.crest({ src: t.crest, name: t.shortName, size: 22 })}<span class="truncate font-medium">${esc(t.shortName)}</span></span>
+              <span class="standings-card-pts">${r.pts}<span>pts</span></span>
+            </span>
+            <span class="standings-card-meta">
+              <span><b>${r.p}</b> P</span>
+              <span>GD <b>${signed(r.gd)}</b></span>
+              <span class="standings-card-form">${r.form.length ? Badge.formRow(r.form) : ''}</span>
+            </span>
+          </a>
+        </li>`;
+      }).join('');
+      Badge.icons(phoneBox);
+    } else {
+      phoneBox.innerHTML = '';
+      now.forEach((r) => {
+        const t = d.teams[r.teamId];
+        let el = rowEls.get(r.teamId);
+        const fresh = !el;
+        if (fresh) {
+          el = document.createElement('li');
+          el.className = 'standings-row standings-grid';
+          box.append(el);
+          rowEls.set(r.teamId, el);
+        }
+        const change = before && prevPos.has(r.teamId) ? prevPos.get(r.teamId) - r.pos : 0;
+        el.setAttribute('aria-label', `${r.pos}. ${t.shortName}, ${r.pts} points from ${r.p} games`);
+        el.innerHTML = `
+          <span class="text-right tabular-nums text-muted">${r.pos}</span>
+          <span class="flex justify-center" ${change ? `data-tooltip="${change > 0 ? 'Up' : 'Down'} ${Math.abs(change)} ${Math.abs(change) === 1 ? 'place' : 'places'} since matchday ${md - 1}"` : ''}>${change ? Badge.delta(change) : ''}</span>
+          <a class="standings-club" href="teams.html?team=${t.id}&season=${season}">
+            ${Avatar.crest({ src: t.crest, name: t.shortName, size: 24 })}<span class="truncate font-medium">${esc(t.shortName)}</span>
+          </a>
+          <span class="text-right tabular-nums">${r.p}</span>
+          <span class="text-right tabular-nums">${r.w}</span>
+          <span class="text-right tabular-nums">${r.dr}</span>
+          <span class="text-right tabular-nums">${r.l}</span>
+          <span class="text-right tabular-nums text-muted">${r.gf}</span>
+          <span class="text-right tabular-nums text-muted">${r.ga}</span>
+          <span class="text-right tabular-nums">${signed(r.gd)}</span>
+          <span class="text-right font-semibold tabular-nums">${r.pts}</span>
+          <span class="pl-2">${r.form.length ? Badge.formRow(r.form) : ''}</span>`;
+        const y = (r.pos - 1) * ROW;
+        // Keep the DOM order the same as the table order, so screen readers and Tab follow it.
         box.append(el);
-        rowEls.set(r.teamId, el);
-      }
-      const change = before && prevPos.has(r.teamId) ? prevPos.get(r.teamId) - r.pos : 0;
-      el.setAttribute('aria-label', `${r.pos}. ${t.shortName}, ${r.pts} points from ${r.p} games`);
-      el.innerHTML = `
-        <span class="text-right tabular-nums text-muted">${r.pos}</span>
-        <span class="flex justify-center" ${change ? `data-tooltip="${change > 0 ? 'Up' : 'Down'} ${Math.abs(change)} ${Math.abs(change) === 1 ? 'place' : 'places'} since matchday ${md - 1}"` : ''}>${change ? Badge.delta(change) : ''}</span>
-        <a class="standings-club" href="/teams.html?team=${t.id}&season=${season}">
-          ${Avatar.crest({ src: t.crest, name: t.shortName, size: 24 })}<span class="truncate font-medium">${esc(t.shortName)}</span>
-        </a>
-        <span class="text-right tabular-nums">${r.p}</span>
-        <span class="text-right tabular-nums">${r.w}</span>
-        <span class="text-right tabular-nums">${r.dr}</span>
-        <span class="text-right tabular-nums">${r.l}</span>
-        <span class="text-right tabular-nums text-muted">${r.gf}</span>
-        <span class="text-right tabular-nums text-muted">${r.ga}</span>
-        <span class="text-right tabular-nums">${signed(r.gd)}</span>
-        <span class="text-right font-semibold tabular-nums">${r.pts}</span>
-        <span class="pl-2">${r.form.length ? Badge.formRow(r.form) : ''}</span>`;
-      const y = (r.pos - 1) * ROW;
-      // Keep the DOM order the same as the table order, so screen readers and Tab follow it.
-      box.append(el);
-      if (fresh || !animate || !canAnimate()) {
-        el._anim?.stop();
-        el.style.transform = `translateY(${y}px)`;
-        el._y = y;
-      } else if (el._y !== y) {
-        el._anim?.stop();
-        el._anim = Motion.animate(el, { y: [el._y ?? y, y] }, SPRING);
-        el._y = y;
-      }
-    });
-
-    Badge.icons(box);
+        if (fresh || !animate || !canAnimate()) {
+          el._anim?.stop();
+          el.style.transform = `translateY(${y}px)`;
+          el._y = y;
+        } else if (el._y !== y) {
+          el._anim?.stop();
+          el._anim = Motion.animate(el, { y: [el._y ?? y, y] }, SPRING);
+          el._y = y;
+        }
+      });
+      Badge.icons(box);
+    }
     $('st-intro').textContent = md === lastMd
       ? (seasonDone() ? `How ${Season.label(season)} finished.` : `${Season.label(season)} so far, after matchday ${md}.`)
       : `${Season.label(season)} as it stood after matchday ${md}.`;
@@ -143,6 +172,16 @@
   }
 
   const seasonDone = () => d.matches.filter((m) => m.season === season).every((m) => m.finished);
+
+  // Cap the scroll box to a whole number of rows (plus the 40px header), so a row is never cut.
+  function fitScroll() {
+    const scroller = $('standings').querySelector('.standings-scroll');
+    if (!scroller) return;
+    if (compactQ.matches) { scroller.style.maxHeight = ''; return; }
+    const avail = Math.max(320, innerHeight - 230);
+    const rows = Math.max(6, Math.floor((avail - 40) / ROW));
+    scroller.style.maxHeight = `${40 + rows * ROW}px`;
+  }
 
   function saveView() {
     const next = new URL(location.href);
@@ -203,6 +242,7 @@
     }
     if (seasonChanged) { rowEls.forEach((el) => el.remove()); rowEls.clear(); }
     draw({ animate: !seasonChanged });
+    fitScroll();
     saveView();
   }
 
@@ -210,4 +250,6 @@
   setupViews();
   render();
   addEventListener('seasonchange', render);
+  addEventListener('resize', fitScroll);
+  compactQ.addEventListener('change', () => { if (season) draw({ animate: false }); fitScroll(); });
 })();

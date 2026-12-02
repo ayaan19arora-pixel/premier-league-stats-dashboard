@@ -5,7 +5,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const getJson = (path) => fetch(path).then((r) => r.json());
   const TZ = 'Europe/London';
   const dayFmt = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, day: 'numeric', month: 'short' });
   const dayOnly = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, day: 'numeric' });
@@ -30,11 +29,11 @@
   async function getData() {
     if (d) return d;
     const [teams, matches, referees, difficulty, players] = await Promise.all([
-      getJson('/data/clean/teams.json'),
-      getJson('/data/clean/matches.json'),
-      getJson('/data/clean/referees.json'),
-      getJson('/data/clean/fixture_difficulty.json'),
-      getJson('/data/clean/players.json'),
+      getJson('data/clean/teams.json'),
+      getJson('data/clean/matches.json'),
+      getJson('data/clean/referees.json'),
+      getJson('data/clean/fixture_difficulty.json'),
+      getJson('data/clean/players.json'),
     ]);
     d = {
       teams: Object.fromEntries(teams.map((t) => [t.id, t])),
@@ -45,7 +44,7 @@
     };
     return d;
   }
-  const playerMatches = (s) => (playerFiles[s] ??= getJson(`/data/clean/player_matches_${s}.json`));
+  const playerMatches = (s) => (playerFiles[s] ??= getJson(`data/clean/player_matches_${s}.json`));
   const team = (id) => d.teams[id] || { shortName: 'Unknown', crest: null };
   const crest = (id, size) => Avatar.crest({ src: team(id).crest, name: team(id).shortName, size });
 
@@ -175,7 +174,7 @@
   // The biggest game is the one between the two highest-placed clubs, using the table before this round.
   const ordinalOf = (n) => `${n}${['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) || n % 10 > 3 ? 0 : n % 10]}`;
   async function preview(round) {
-    positions ??= await getJson('/data/computed/position_by_matchday.json');
+    positions ??= await getJson('data/computed/position_by_matchday.json');
     const before = positions.filter((p) => p.season === season && p.matchday < md);
     const lastMd = Math.max(0, ...before.map((p) => p.matchday));
     const pos = Object.fromEntries(before.filter((p) => p.matchday === lastMd).map((p) => [p.teamId, p.position]));
@@ -259,7 +258,7 @@
     const top = rows.filter((p) => p.goals === best).slice(0, 3);
     $('round-scorer').innerHTML = top.length ? top.map((p) => {
       const pl = d.players[p.fplCode];
-      return `<a href="/players.html?player=${p.fplCode}&season=${season}" class="summary-scorer">
+      return `<a href="players.html?player=${p.fplCode}&season=${season}" class="summary-scorer">
         ${Avatar.player({ name: pl?.name || '', photos: [pl?.photoUrl, pl?.photoUrlFallback], size: 40, tooltip: false })}
         <span class="min-w-0 flex-1">
           <span class="block truncate font-semibold">${esc(pl?.displayName || pl?.name || 'Unknown')}</span>
