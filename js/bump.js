@@ -66,7 +66,13 @@
       const grid = Array.from({ length: bottom }, (_, i) => i + 1).map((r) => `
         ${r % every === 0 || r === 1 ? `<text class="bump-rank" x="${PAD_LEFT - 18}" y="${y(r)}" text-anchor="end" dominant-baseline="central">${r}</text>` : ''}
         <line class="bump-grid" x1="${PAD_LEFT - 6}" x2="${width - right + 6}" y1="${y(r)}" y2="${y(r)}" />`).join('');
-      const heads = o.periods.map((p, i) => `<text class="bump-period" x="${xs[i]}" y="14" text-anchor="middle">${esc(p)}</text>`).join('');
+      // On phone-width plots the first and last labels hug the edges and shrink, so "2026/27 so far" isn't clipped.
+      const tiny = width < 380;
+      const heads = o.periods.map((p, i) => {
+        const edge = tiny && n > 1 ? (i === 0 ? 'start' : i === n - 1 ? 'end' : '') : '';
+        const x = edge === 'start' ? Math.max(2, xs[i] - 16) : edge === 'end' ? Math.min(width - 2, xs[i] + 16) : xs[i];
+        return `<text class="bump-period" x="${x}" y="14" text-anchor="${edge || 'middle'}"${tiny ? ' style="font-size:11px"' : ''}>${esc(p)}</text>`;
+      }).join('');
 
       const lines = shown.map((s) => {
         const pts = s.ranks.map((r, i) => (r == null ? null : { x: xs[i], y: y(r), r, i }));

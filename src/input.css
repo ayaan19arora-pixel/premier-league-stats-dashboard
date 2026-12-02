@@ -856,6 +856,11 @@ html.js .bento > * { opacity: 0; }
 
 /* Home's match cards: a longer fade so rows below clearly carry on (no lone date heading at the edge) */
 #home-results .matchlist-scroller[data-more], #home-fixtures .matchlist-scroller[data-more] { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 120px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 120px), transparent); }
+/* Phones: Home's two match lists show every row (no scroll box inside the page scroll, no fade over the last rows) */
+@media (max-width: 767px) {
+  #home-results .matchlist-scroller[data-scrolls], #home-fixtures .matchlist-scroller[data-scrolls] { max-height: none; overflow-y: visible; }
+  #home-results .matchlist-scroller[data-more], #home-fixtures .matchlist-scroller[data-more] { -webkit-mask-image: none; mask-image: none; }
+}
 .home-link { color: var(--color-accent); font-weight: 600; border-radius: 6px; }
 .home-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 
@@ -1481,16 +1486,6 @@ a.ppg-row:focus-visible { outline: 2px solid var(--color-accent); outline-offset
 .bump-chip:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .bump-chip-swatch { width: 8px; height: 8px; border-radius: 999px; background: var(--color-line); }
 .bump-chip[aria-pressed="true"] .bump-chip-swatch { background: var(--c); }
-@media (max-width: 767px) {
-  .bump-plot-scroll {
-    overflow-x: auto;
-    overflow-y: hidden;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-line) transparent;
-  }
-  .bump-plot { width: 560px; }
-}
 
 .bump-preset {
   height: 32px; padding-inline: 12px; border-radius: 999px; font-size: 0.8125rem; font-weight: 600;
