@@ -2,18 +2,10 @@
   {
     "season": 2026,
     "teamId": 1044,
-    "remaining": 26,
-    "averageDifficultyNext5": 3.2,
-    "averageDifficultyRemaining": 3,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
+    "averageDifficultyRemaining": 2.96,
     "next": [
-      {
-        "matchId": 560671,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": true,
-        "opponentId": 397,
-        "difficulty": 4
-      },
       {
         "matchId": 560678,
         "gameweek": 14,
@@ -45,24 +37,24 @@
         "home": false,
         "opponentId": 73,
         "difficulty": 3
+      },
+      {
+        "matchId": 560721,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": false,
+        "opponentId": 354,
+        "difficulty": 2
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 57,
-    "remaining": 26,
-    "averageDifficultyNext5": 3,
-    "averageDifficultyRemaining": 2.96,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
+    "averageDifficultyRemaining": 2.92,
     "next": [
-      {
-        "matchId": 560667,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": false,
-        "opponentId": 402,
-        "difficulty": 4
-      },
       {
         "matchId": 560672,
         "gameweek": 14,
@@ -94,24 +86,24 @@
         "home": false,
         "opponentId": 354,
         "difficulty": 2
+      },
+      {
+        "matchId": 560712,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": false,
+        "opponentId": 63,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 58,
-    "remaining": 26,
-    "averageDifficultyNext5": 2.8,
-    "averageDifficultyRemaining": 3.15,
+    "remaining": 25,
+    "averageDifficultyNext5": 3,
+    "averageDifficultyRemaining": 3.16,
     "next": [
-      {
-        "matchId": 560666,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": true,
-        "opponentId": 62,
-        "difficulty": 3
-      },
       {
         "matchId": 560679,
         "gameweek": 14,
@@ -143,24 +135,24 @@
         "home": true,
         "opponentId": 341,
         "difficulty": 3
+      },
+      {
+        "matchId": 560714,
+        "gameweek": 18,
+        "date": "2026-12-30T20:15:00Z",
+        "home": true,
+        "opponentId": 64,
+        "difficulty": 4
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 402,
-    "remaining": 26,
-    "averageDifficultyNext5": 3.2,
-    "averageDifficultyRemaining": 3,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
+    "averageDifficultyRemaining": 2.96,
     "next": [
-      {
-        "matchId": 560667,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": true,
-        "opponentId": 57,
-        "difficulty": 4
-      },
       {
         "matchId": 560677,
         "gameweek": 14,
@@ -192,24 +184,24 @@
         "home": false,
         "opponentId": 349,
         "difficulty": 2
+      },
+      {
+        "matchId": 560713,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": false,
+        "opponentId": 1076,
+        "difficulty": 2
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 397,
-    "remaining": 26,
-    "averageDifficultyNext5": 2.8,
-    "averageDifficultyRemaining": 2.96,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.6,
+    "averageDifficultyRemaining": 2.92,
     "next": [
-      {
-        "matchId": 560671,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": false,
-        "opponentId": 1044,
-        "difficulty": 4
-      },
       {
         "matchId": 560680,
         "gameweek": 14,
@@ -241,24 +233,24 @@
         "home": false,
         "opponentId": 63,
         "difficulty": 3
+      },
+      {
+        "matchId": 560719,
+        "gameweek": 18,
+        "date": "2026-12-29T19:30:00Z",
+        "home": false,
+        "opponentId": 73,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 61,
-    "remaining": 26,
+    "remaining": 25,
     "averageDifficultyNext5": 3.2,
-    "averageDifficultyRemaining": 2.96,
+    "averageDifficultyRemaining": 3,
     "next": [
-      {
-        "matchId": 560665,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": true,
-        "opponentId": 354,
-        "difficulty": 2
-      },
       {
         "matchId": 560676,
         "gameweek": 14,
@@ -289,6 +281,14 @@
         "date": "2026-12-27T14:00:00Z",
         "home": false,
         "opponentId": 1076,
+        "difficulty": 2
+      },
+      {
+        "matchId": 560718,
+        "gameweek": 18,
+        "date": "2026-12-30T20:15:00Z",
+        "home": false,
+        "opponentId": 349,
         "difficulty": 2
       }
     ]
@@ -345,18 +345,10 @@
   {
     "season": 2026,
     "teamId": 354,
-    "remaining": 26,
-    "averageDifficultyNext5": 3.4,
-    "averageDifficultyRemaining": 3.19,
+    "remaining": 25,
+    "averageDifficultyNext5": 3.2,
+    "averageDifficultyRemaining": 3.16,
     "next": [
-      {
-        "matchId": 560665,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": false,
-        "opponentId": 61,
-        "difficulty": 4
-      },
       {
         "matchId": 560679,
         "gameweek": 14,
@@ -388,24 +380,24 @@
         "home": true,
         "opponentId": 57,
         "difficulty": 4
+      },
+      {
+        "matchId": 560721,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": true,
+        "opponentId": 1044,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 62,
-    "remaining": 26,
-    "averageDifficultyNext5": 2.6,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
     "averageDifficultyRemaining": 3.04,
     "next": [
-      {
-        "matchId": 560666,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": false,
-        "opponentId": 58,
-        "difficulty": 3
-      },
       {
         "matchId": 560681,
         "gameweek": 14,
@@ -437,6 +429,14 @@
         "home": true,
         "opponentId": 71,
         "difficulty": 2
+      },
+      {
+        "matchId": 560720,
+        "gameweek": 18,
+        "date": "2026-12-29T20:15:00Z",
+        "home": true,
+        "opponentId": 65,
+        "difficulty": 4
       }
     ]
   },
@@ -492,18 +492,10 @@
   {
     "season": 2026,
     "teamId": 322,
-    "remaining": 26,
+    "remaining": 25,
     "averageDifficultyNext5": 3.8,
-    "averageDifficultyRemaining": 3.15,
+    "averageDifficultyRemaining": 3.16,
     "next": [
-      {
-        "matchId": 560664,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": true,
-        "opponentId": 351,
-        "difficulty": 3
-      },
       {
         "matchId": 560678,
         "gameweek": 14,
@@ -535,6 +527,14 @@
         "home": true,
         "opponentId": 64,
         "difficulty": 4
+      },
+      {
+        "matchId": 560716,
+        "gameweek": 18,
+        "date": "2026-12-29T19:30:00Z",
+        "home": true,
+        "opponentId": 341,
+        "difficulty": 3
       }
     ]
   },
@@ -590,18 +590,10 @@
   {
     "season": 2026,
     "teamId": 341,
-    "remaining": 26,
-    "averageDifficultyNext5": 3.2,
-    "averageDifficultyRemaining": 3.04,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.6,
+    "averageDifficultyRemaining": 2.96,
     "next": [
-      {
-        "matchId": 560669,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": false,
-        "opponentId": 65,
-        "difficulty": 5
-      },
       {
         "matchId": 560674,
         "gameweek": 14,
@@ -633,24 +625,24 @@
         "home": false,
         "opponentId": 58,
         "difficulty": 3
+      },
+      {
+        "matchId": 560716,
+        "gameweek": 18,
+        "date": "2026-12-29T19:30:00Z",
+        "home": false,
+        "opponentId": 322,
+        "difficulty": 2
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 64,
-    "remaining": 26,
-    "averageDifficultyNext5": 2.8,
-    "averageDifficultyRemaining": 2.96,
+    "remaining": 25,
+    "averageDifficultyNext5": 3,
+    "averageDifficultyRemaining": 3,
     "next": [
-      {
-        "matchId": 560663,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": true,
-        "opponentId": 71,
-        "difficulty": 2
-      },
       {
         "matchId": 560676,
         "gameweek": 14,
@@ -682,24 +674,24 @@
         "home": false,
         "opponentId": 322,
         "difficulty": 2
+      },
+      {
+        "matchId": 560714,
+        "gameweek": 18,
+        "date": "2026-12-30T20:15:00Z",
+        "home": false,
+        "opponentId": 58,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 65,
-    "remaining": 26,
+    "remaining": 25,
     "averageDifficultyNext5": 3.2,
     "averageDifficultyRemaining": 3.08,
     "next": [
-      {
-        "matchId": 560669,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": true,
-        "opponentId": 341,
-        "difficulty": 3
-      },
       {
         "matchId": 560677,
         "gameweek": 14,
@@ -731,24 +723,24 @@
         "home": false,
         "opponentId": 67,
         "difficulty": 3
+      },
+      {
+        "matchId": 560720,
+        "gameweek": 18,
+        "date": "2026-12-29T20:15:00Z",
+        "home": false,
+        "opponentId": 62,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 66,
-    "remaining": 26,
-    "averageDifficultyNext5": 3,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
     "averageDifficultyRemaining": 3.08,
     "next": [
-      {
-        "matchId": 560670,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": false,
-        "opponentId": 67,
-        "difficulty": 3
-      },
       {
         "matchId": 560673,
         "gameweek": 14,
@@ -780,24 +772,24 @@
         "home": true,
         "opponentId": 351,
         "difficulty": 3
+      },
+      {
+        "matchId": 560717,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": true,
+        "opponentId": 71,
+        "difficulty": 2
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 67,
-    "remaining": 26,
+    "remaining": 25,
     "averageDifficultyNext5": 3,
     "averageDifficultyRemaining": 3.12,
     "next": [
-      {
-        "matchId": 560670,
-        "gameweek": 13,
-        "date": "2026-12-02T20:15:00Z",
-        "home": true,
-        "opponentId": 66,
-        "difficulty": 3
-      },
       {
         "matchId": 560675,
         "gameweek": 14,
@@ -829,24 +821,24 @@
         "home": true,
         "opponentId": 65,
         "difficulty": 4
+      },
+      {
+        "matchId": 560715,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": true,
+        "opponentId": 351,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 351,
-    "remaining": 26,
-    "averageDifficultyNext5": 3,
-    "averageDifficultyRemaining": 3.04,
+    "remaining": 25,
+    "averageDifficultyNext5": 3.2,
+    "averageDifficultyRemaining": 3.08,
     "next": [
-      {
-        "matchId": 560664,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": false,
-        "opponentId": 322,
-        "difficulty": 2
-      },
       {
         "matchId": 560680,
         "gameweek": 14,
@@ -878,24 +870,24 @@
         "home": false,
         "opponentId": 66,
         "difficulty": 3
+      },
+      {
+        "matchId": 560715,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": false,
+        "opponentId": 67,
+        "difficulty": 3
       }
     ]
   },
   {
     "season": 2026,
     "teamId": 71,
-    "remaining": 26,
-    "averageDifficultyNext5": 3,
-    "averageDifficultyRemaining": 3,
+    "remaining": 25,
+    "averageDifficultyNext5": 2.8,
+    "averageDifficultyRemaining": 2.96,
     "next": [
-      {
-        "matchId": 560663,
-        "gameweek": 13,
-        "date": "2026-12-02T19:30:00Z",
-        "home": false,
-        "opponentId": 64,
-        "difficulty": 4
-      },
       {
         "matchId": 560675,
         "gameweek": 14,
@@ -926,6 +918,14 @@
         "date": "2026-12-26T15:00:00Z",
         "home": false,
         "opponentId": 62,
+        "difficulty": 3
+      },
+      {
+        "matchId": 560717,
+        "gameweek": 18,
+        "date": "2026-12-30T19:30:00Z",
+        "home": false,
+        "opponentId": 66,
         "difficulty": 3
       }
     ]

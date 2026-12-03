@@ -842,12 +842,12 @@
   {
     "teamAId": 57,
     "teamBId": 402,
-    "played": 4,
+    "played": 5,
     "teamAWins": 2,
-    "draws": 2,
+    "draws": 3,
     "teamBWins": 0,
-    "teamAGoals": 7,
-    "teamBGoals": 3,
+    "teamAGoals": 8,
+    "teamBGoals": 4,
     "meetings": [
       {
         "matchId": 497591,
@@ -877,6 +877,14 @@
         "matchId": 538038,
         "season": 2025,
         "date": "2026-02-12T20:00:00Z",
+        "homeTeamId": 402,
+        "homeGoals": 1,
+        "awayGoals": 1
+      },
+      {
+        "matchId": 560667,
+        "season": 2026,
+        "date": "2026-12-02T20:15:00Z",
         "homeTeamId": 402,
         "homeGoals": 1,
         "awayGoals": 1
@@ -1038,12 +1046,12 @@
   {
     "teamAId": 58,
     "teamBId": 62,
-    "played": 4,
-    "teamAWins": 2,
+    "played": 5,
+    "teamAWins": 3,
     "draws": 1,
     "teamBWins": 1,
-    "teamAGoals": 4,
-    "teamBGoals": 3,
+    "teamAGoals": 6,
+    "teamBGoals": 4,
     "meetings": [
       {
         "matchId": 497441,
@@ -1075,6 +1083,14 @@
         "date": "2026-01-18T16:30:00Z",
         "homeTeamId": 58,
         "homeGoals": 0,
+        "awayGoals": 1
+      },
+      {
+        "matchId": 560666,
+        "season": 2026,
+        "date": "2026-12-02T20:15:00Z",
+        "homeTeamId": 58,
+        "homeGoals": 2,
         "awayGoals": 1
       }
     ]
@@ -2562,12 +2578,12 @@
   {
     "teamAId": 61,
     "teamBId": 354,
-    "played": 4,
-    "teamAWins": 1,
+    "played": 5,
+    "teamAWins": 2,
     "draws": 3,
     "teamBWins": 0,
-    "teamAGoals": 5,
-    "teamBGoals": 3,
+    "teamAGoals": 7,
+    "teamBGoals": 4,
     "meetings": [
       {
         "matchId": 497432,
@@ -2600,6 +2616,14 @@
         "homeTeamId": 354,
         "homeGoals": 1,
         "awayGoals": 3
+      },
+      {
+        "matchId": 560665,
+        "season": 2026,
+        "date": "2026-12-02T19:30:00Z",
+        "homeTeamId": 61,
+        "homeGoals": 2,
+        "awayGoals": 1
       }
     ]
   },
@@ -4606,12 +4630,12 @@
   {
     "teamAId": 64,
     "teamBId": 71,
-    "played": 2,
-    "teamAWins": 1,
+    "played": 3,
+    "teamAWins": 2,
     "draws": 1,
     "teamBWins": 0,
-    "teamAGoals": 2,
-    "teamBGoals": 1,
+    "teamAGoals": 4,
+    "teamBGoals": 2,
     "meetings": [
       {
         "matchId": 537920,
@@ -4627,6 +4651,14 @@
         "date": "2026-02-11T20:15:00Z",
         "homeTeamId": 71,
         "homeGoals": 0,
+        "awayGoals": 1
+      },
+      {
+        "matchId": 560663,
+        "season": 2026,
+        "date": "2026-12-02T19:30:00Z",
+        "homeTeamId": 64,
+        "homeGoals": 2,
         "awayGoals": 1
       }
     ]
@@ -5478,11 +5510,11 @@
   {
     "teamAId": 65,
     "teamBId": 341,
-    "played": 2,
-    "teamAWins": 2,
+    "played": 3,
+    "teamAWins": 3,
     "draws": 0,
     "teamBWins": 0,
-    "teamAGoals": 4,
+    "teamAGoals": 6,
     "teamBGoals": 2,
     "meetings": [
       {
@@ -5500,6 +5532,14 @@
         "homeTeamId": 341,
         "homeGoals": 0,
         "awayGoals": 1
+      },
+      {
+        "matchId": 560669,
+        "season": 2026,
+        "date": "2026-12-02T19:30:00Z",
+        "homeTeamId": 65,
+        "homeGoals": 2,
+        "awayGoals": 0
       }
     ]
   },
@@ -5858,12 +5898,12 @@
   {
     "teamAId": 66,
     "teamBId": 67,
-    "played": 4,
+    "played": 5,
     "teamAWins": 1,
     "draws": 0,
-    "teamBWins": 3,
-    "teamAGoals": 3,
-    "teamBGoals": 8,
+    "teamBWins": 4,
+    "teamAGoals": 4,
+    "teamBGoals": 10,
     "meetings": [
       {
         "matchId": 497597,
@@ -5893,6 +5933,14 @@
         "matchId": 538072,
         "season": 2025,
         "date": "2026-03-04T20:15:00Z",
+        "homeTeamId": 67,
+        "homeGoals": 2,
+        "awayGoals": 1
+      },
+      {
+        "matchId": 560670,
+        "season": 2026,
+        "date": "2026-12-02T20:15:00Z",
         "homeTeamId": 67,
         "homeGoals": 2,
         "awayGoals": 1
@@ -8373,6 +8421,26 @@
   },
   {
     "teamAId": 322,
+    "teamBId": 351,
+    "played": 1,
+    "teamAWins": 0,
+    "draws": 1,
+    "teamBWins": 0,
+    "teamAGoals": 1,
+    "teamBGoals": 1,
+    "meetings": [
+      {
+        "matchId": 560664,
+        "season": 2026,
+        "date": "2026-12-02T19:30:00Z",
+        "homeTeamId": 322,
+        "homeGoals": 1,
+        "awayGoals": 1
+      }
+    ]
+  },
+  {
+    "teamAId": 322,
     "teamBId": 354,
     "played": 1,
     "teamAWins": 1,
@@ -10074,9 +10142,9 @@
   {
     "teamAId": 397,
     "teamBId": 1044,
-    "played": 4,
+    "played": 5,
     "teamAWins": 2,
-    "draws": 1,
+    "draws": 2,
     "teamBWins": 1,
     "teamAGoals": 6,
     "teamBGoals": 5,
@@ -10112,6 +10180,14 @@
         "homeTeamId": 397,
         "homeGoals": 1,
         "awayGoals": 1
+      },
+      {
+        "matchId": 560671,
+        "season": 2026,
+        "date": "2026-12-02T20:15:00Z",
+        "homeTeamId": 1044,
+        "homeGoals": 0,
+        "awayGoals": 0
       }
     ]
   },

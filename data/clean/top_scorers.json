@@ -11047,13 +11047,13 @@
     "teamIds": [
       65
     ],
-    "appearances": 12,
-    "minutes": 1069,
-    "goals": 10,
+    "appearances": 13,
+    "minutes": 1159,
+    "goals": 11,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 8.46,
-    "goalsFootballData": 10,
+    "xG": 9.03,
+    "goalsFootballData": 11,
     "goalsMatchFootballData": true
   },
   {
@@ -11067,12 +11067,12 @@
     "teamIds": [
       64
     ],
-    "appearances": 11,
-    "minutes": 921,
+    "appearances": 12,
+    "minutes": 1011,
     "goals": 7,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 6.88,
+    "xG": 7.48,
     "goalsFootballData": 7,
     "goalsMatchFootballData": true
   },
@@ -11087,38 +11087,58 @@
     "teamIds": [
       1044
     ],
-    "appearances": 12,
-    "minutes": 1011,
+    "appearances": 13,
+    "minutes": 1089,
     "goals": 6,
     "assists": 5,
     "penaltiesScored": 0,
-    "xG": 5.61,
+    "xG": 5.71,
     "goalsFootballData": 6,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
     "rank": 4,
-    "fplCode": 517052,
-    "playerId": 152515,
-    "name": "Nicolas Jackson",
-    "displayName": "N. Jackson",
-    "teamId": 58,
+    "fplCode": 169432,
+    "playerId": 4359,
+    "name": "Oli McBurnie",
+    "displayName": "McBurnie",
+    "teamId": 322,
     "teamIds": [
-      58
+      322
     ],
-    "appearances": 11,
-    "minutes": 876,
+    "appearances": 13,
+    "minutes": 1149,
     "goals": 6,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 3.87,
+    "assists": 4,
+    "penaltiesScored": 2,
+    "xG": 4.26,
     "goalsFootballData": 6,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
     "rank": 5,
+    "fplCode": 201666,
+    "playerId": 8076,
+    "name": "Harvey Barnes",
+    "displayName": "Barnes",
+    "teamId": 67,
+    "teamIds": [
+      67
+    ],
+    "appearances": 13,
+    "minutes": 1156,
+    "goals": 6,
+    "assists": 3,
+    "penaltiesScored": 1,
+    "xG": 4.53,
+    "goalsFootballData": 6,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 6,
     "fplCode": 586309,
     "playerId": 171995,
     "name": "Thierno Barry",
@@ -11127,18 +11147,38 @@
     "teamIds": [
       62
     ],
-    "appearances": 12,
-    "minutes": 1009,
+    "appearances": 13,
+    "minutes": 1090,
     "goals": 6,
-    "assists": 1,
+    "assists": 2,
     "penaltiesScored": 0,
-    "xG": 7.57,
+    "xG": 8.5,
     "goalsFootballData": 6,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 6,
+    "rank": 7,
+    "fplCode": 517052,
+    "playerId": 152515,
+    "name": "Nicolas Jackson",
+    "displayName": "N. Jackson",
+    "teamId": 58,
+    "teamIds": [
+      58
+    ],
+    "appearances": 12,
+    "minutes": 949,
+    "goals": 6,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 4.1,
+    "goalsFootballData": 6,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 8,
     "fplCode": 201658,
     "playerId": 6396,
     "name": "Marcus Tavernier",
@@ -11147,8 +11187,8 @@
     "teamIds": [
       1044
     ],
-    "appearances": 12,
-    "minutes": 1020,
+    "appearances": 13,
+    "minutes": 1048,
     "goals": 6,
     "assists": 1,
     "penaltiesScored": 0,
@@ -11158,27 +11198,7 @@
   },
   {
     "season": 2026,
-    "rank": 7,
-    "fplCode": 169432,
-    "playerId": 4359,
-    "name": "Oli McBurnie",
-    "displayName": "McBurnie",
-    "teamId": 322,
-    "teamIds": [
-      322
-    ],
-    "appearances": 12,
-    "minutes": 1059,
-    "goals": 5,
-    "assists": 4,
-    "penaltiesScored": 1,
-    "xG": 3.47,
-    "goalsFootballData": 5,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 8,
+    "rank": 9,
     "fplCode": 475168,
     "playerId": 103125,
     "name": "João Pedro Junqueira de Jesus",
@@ -11198,7 +11218,7 @@
   },
   {
     "season": 2026,
-    "rank": 9,
+    "rank": 10,
     "fplCode": 466052,
     "playerId": 133242,
     "name": "Rayan Cherki",
@@ -11218,7 +11238,7 @@
   },
   {
     "season": 2026,
-    "rank": 10,
+    "rank": 11,
     "fplCode": 177815,
     "playerId": 7839,
     "name": "Dominic Calvert-Lewin",
@@ -11227,8 +11247,8 @@
     "teamIds": [
       341
     ],
-    "appearances": 12,
-    "minutes": 1029,
+    "appearances": 13,
+    "minutes": 1119,
     "goals": 5,
     "assists": 2,
     "penaltiesScored": 1,
@@ -11238,7 +11258,7 @@
   },
   {
     "season": 2026,
-    "rank": 11,
+    "rank": 12,
     "fplCode": 244850,
     "playerId": 82140,
     "name": "Morgan Rogers",
@@ -11247,18 +11267,18 @@
     "teamIds": [
       61
     ],
-    "appearances": 12,
-    "minutes": 1060,
+    "appearances": 13,
+    "minutes": 1150,
     "goals": 5,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 3.37,
+    "xG": 3.54,
     "goalsFootballData": 5,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 12,
+    "rank": 13,
     "fplCode": 60307,
     "playerId": 8273,
     "name": "Pascal Groß",
@@ -11267,32 +11287,12 @@
     "teamIds": [
       397
     ],
-    "appearances": 12,
-    "minutes": 1060,
+    "appearances": 13,
+    "minutes": 1150,
     "goals": 4,
     "assists": 6,
     "penaltiesScored": 2,
-    "xG": 3.53,
-    "goalsFootballData": 4,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 13,
-    "fplCode": 201666,
-    "playerId": 8076,
-    "name": "Harvey Barnes",
-    "displayName": "Barnes",
-    "teamId": 67,
-    "teamIds": [
-      67
-    ],
-    "appearances": 12,
-    "minutes": 1066,
-    "goals": 4,
-    "assists": 3,
-    "penaltiesScored": 1,
-    "xG": 3.27,
+    "xG": 3.62,
     "goalsFootballData": 4,
     "goalsMatchFootballData": true
   },
@@ -11307,18 +11307,38 @@
     "teamIds": [
       402
     ],
-    "appearances": 12,
-    "minutes": 838,
+    "appearances": 13,
+    "minutes": 928,
     "goals": 4,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 3.39,
+    "xG": 3.72,
     "goalsFootballData": 4,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
     "rank": 15,
+    "fplCode": 446008,
+    "playerId": 8626,
+    "name": "Bryan Mbeumo",
+    "displayName": "Mbeumo",
+    "teamId": 66,
+    "teamIds": [
+      66
+    ],
+    "appearances": 13,
+    "minutes": 1003,
+    "goals": 4,
+    "assists": 2,
+    "penaltiesScored": 0,
+    "xG": 5.19,
+    "goalsFootballData": 4,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 16,
     "fplCode": 141746,
     "playerId": 3257,
     "name": "Bruno Borges Fernandes",
@@ -11327,18 +11347,18 @@
     "teamIds": [
       66
     ],
-    "appearances": 11,
-    "minutes": 990,
+    "appearances": 12,
+    "minutes": 1080,
     "goals": 4,
     "assists": 2,
     "penaltiesScored": 2,
-    "xG": 4.54,
+    "xG": 4.61,
     "goalsFootballData": 4,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 16,
+    "rank": 17,
     "fplCode": 219847,
     "playerId": 171,
     "name": "Kai Havertz",
@@ -11347,8 +11367,8 @@
     "teamIds": [
       57
     ],
-    "appearances": 12,
-    "minutes": 911,
+    "appearances": 13,
+    "minutes": 916,
     "goals": 4,
     "assists": 1,
     "penaltiesScored": 0,
@@ -11358,7 +11378,7 @@
   },
   {
     "season": 2026,
-    "rank": 17,
+    "rank": 18,
     "fplCode": 249231,
     "playerId": 101910,
     "name": "Keane Lewis-Potter",
@@ -11367,32 +11387,12 @@
     "teamIds": [
       402
     ],
-    "appearances": 12,
-    "minutes": 936,
+    "appearances": 13,
+    "minutes": 1014,
     "goals": 4,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 2.24,
-    "goalsFootballData": 4,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 18,
-    "fplCode": 446008,
-    "playerId": 8626,
-    "name": "Bryan Mbeumo",
-    "displayName": "Mbeumo",
-    "teamId": 66,
-    "teamIds": [
-      66
-    ],
-    "appearances": 12,
-    "minutes": 958,
-    "goals": 4,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 4.78,
+    "xG": 2.43,
     "goalsFootballData": 4,
     "goalsMatchFootballData": true
   },
@@ -11407,18 +11407,38 @@
     "teamIds": [
       341
     ],
-    "appearances": 11,
-    "minutes": 621,
+    "appearances": 12,
+    "minutes": 690,
     "goals": 4,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 1.35,
+    "xG": 1.37,
     "goalsFootballData": 4,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
     "rank": 20,
+    "fplCode": 494595,
+    "playerId": 19334,
+    "name": "Florian Wirtz",
+    "displayName": "Wirtz",
+    "teamId": 64,
+    "teamIds": [
+      64
+    ],
+    "appearances": 13,
+    "minutes": 1059,
+    "goals": 3,
+    "assists": 7,
+    "penaltiesScored": 0,
+    "xG": 2.73,
+    "goalsFootballData": 3,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 21,
     "fplCode": 647850,
     "playerId": 264300,
     "name": "Charalampos Kostoulas",
@@ -11427,18 +11447,18 @@
     "teamIds": [
       397
     ],
-    "appearances": 12,
-    "minutes": 770,
+    "appearances": 13,
+    "minutes": 832,
     "goals": 3,
     "assists": 4,
     "penaltiesScored": 0,
-    "xG": 2.89,
+    "xG": 3.34,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 21,
+    "rank": 22,
     "fplCode": 540324,
     "playerId": 213072,
     "name": "Mohamed Belloumi",
@@ -11447,18 +11467,38 @@
     "teamIds": [
       322
     ],
-    "appearances": 11,
-    "minutes": 858,
+    "appearances": 12,
+    "minutes": 933,
     "goals": 3,
     "assists": 4,
     "penaltiesScored": 0,
-    "xG": 2.32,
+    "xG": 2.63,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 22,
+    "rank": 23,
+    "fplCode": 222531,
+    "playerId": 4091,
+    "name": "Morgan Gibbs-White",
+    "displayName": "Gibbs-White",
+    "teamId": 351,
+    "teamIds": [
+      351
+    ],
+    "appearances": 12,
+    "minutes": 1080,
+    "goals": 3,
+    "assists": 4,
+    "penaltiesScored": 2,
+    "xG": 4.1,
+    "goalsFootballData": 3,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 24,
     "fplCode": 244851,
     "playerId": 144892,
     "name": "Cole Palmer",
@@ -11467,18 +11507,18 @@
     "teamIds": [
       61
     ],
-    "appearances": 12,
-    "minutes": 1058,
+    "appearances": 13,
+    "minutes": 1148,
     "goals": 3,
     "assists": 4,
     "penaltiesScored": 1,
-    "xG": 2.58,
+    "xG": 2.71,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 23,
+    "rank": 25,
     "fplCode": 247632,
     "playerId": 2074,
     "name": "Pedro Lomba Neto",
@@ -11487,18 +11527,18 @@
     "teamIds": [
       61
     ],
-    "appearances": 12,
-    "minutes": 854,
+    "appearances": 13,
+    "minutes": 944,
     "goals": 3,
     "assists": 3,
     "penaltiesScored": 0,
-    "xG": 1.85,
+    "xG": 1.94,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 24,
+    "rank": 26,
     "fplCode": 480457,
     "playerId": 114123,
     "name": "Jack Rudoni",
@@ -11518,27 +11558,7 @@
   },
   {
     "season": 2026,
-    "rank": 25,
-    "fplCode": 222531,
-    "playerId": 4091,
-    "name": "Morgan Gibbs-White",
-    "displayName": "Gibbs-White",
-    "teamId": 351,
-    "teamIds": [
-      351
-    ],
-    "appearances": 11,
-    "minutes": 990,
-    "goals": 3,
-    "assists": 3,
-    "penaltiesScored": 2,
-    "xG": 3.78,
-    "goalsFootballData": 3,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 26,
+    "rank": 27,
     "fplCode": 653481,
     "playerId": 260718,
     "name": "Alysson Edward Franco da Rocha dos Santos",
@@ -11547,8 +11567,8 @@
     "teamIds": [
       58
     ],
-    "appearances": 11,
-    "minutes": 486,
+    "appearances": 12,
+    "minutes": 531,
     "goals": 3,
     "assists": 2,
     "penaltiesScored": 0,
@@ -11558,7 +11578,27 @@
   },
   {
     "season": 2026,
-    "rank": 27,
+    "rank": 28,
+    "fplCode": 551499,
+    "playerId": 273423,
+    "name": "Victor Munoz",
+    "displayName": "Munoz",
+    "teamId": 64,
+    "teamIds": [
+      64
+    ],
+    "appearances": 12,
+    "minutes": 566,
+    "goals": 3,
+    "assists": 2,
+    "penaltiesScored": 0,
+    "xG": 1.61,
+    "goalsFootballData": 3,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 29,
     "fplCode": 222683,
     "playerId": 7561,
     "name": "Justin Kluivert",
@@ -11578,7 +11618,7 @@
   },
   {
     "season": 2026,
-    "rank": 28,
+    "rank": 30,
     "fplCode": 247412,
     "playerId": 213269,
     "name": "Jørgen Strand Larsen",
@@ -11587,18 +11627,18 @@
     "teamIds": [
       354
     ],
-    "appearances": 10,
-    "minutes": 679,
+    "appearances": 11,
+    "minutes": 700,
     "goals": 3,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 2.47,
+    "xG": 2.6,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 29,
+    "rank": 31,
     "fplCode": 215413,
     "playerId": 140194,
     "name": "Kiernan Dewsbury-Hall",
@@ -11607,18 +11647,18 @@
     "teamIds": [
       62
     ],
-    "appearances": 12,
-    "minutes": 1051,
+    "appearances": 13,
+    "minutes": 1141,
     "goals": 3,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 2.01,
+    "xG": 2.12,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 30,
+    "rank": 32,
     "fplCode": 455084,
     "playerId": 99120,
     "name": "Leif Davis",
@@ -11638,27 +11678,7 @@
   },
   {
     "season": 2026,
-    "rank": 31,
-    "fplCode": 551499,
-    "playerId": 273423,
-    "name": "Victor Munoz",
-    "displayName": "Munoz",
-    "teamId": 64,
-    "teamIds": [
-      64
-    ],
-    "appearances": 11,
-    "minutes": 489,
-    "goals": 3,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 1.32,
-    "goalsFootballData": 3,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 32,
+    "rank": 33,
     "fplCode": 441264,
     "playerId": 97535,
     "name": "Brian Brobbey",
@@ -11673,26 +11693,6 @@
     "assists": 1,
     "penaltiesScored": 0,
     "xG": 4.21,
-    "goalsFootballData": 3,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 33,
-    "fplCode": 424876,
-    "playerId": 16347,
-    "name": "Dominik Szoboszlai",
-    "displayName": "Szoboszlai",
-    "teamId": 64,
-    "teamIds": [
-      64
-    ],
-    "appearances": 10,
-    "minutes": 751,
-    "goals": 3,
-    "assists": 1,
-    "penaltiesScored": 1,
-    "xG": 1.95,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
@@ -11719,20 +11719,20 @@
   {
     "season": 2026,
     "rank": 35,
-    "fplCode": 463034,
-    "playerId": 151095,
-    "name": "Liam Delap",
-    "displayName": "Delap",
-    "teamId": 351,
+    "fplCode": 424876,
+    "playerId": 16347,
+    "name": "Dominik Szoboszlai",
+    "displayName": "Szoboszlai",
+    "teamId": 64,
     "teamIds": [
-      351
+      64
     ],
     "appearances": 11,
-    "minutes": 851,
+    "minutes": 841,
     "goals": 3,
     "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 3.11,
+    "penaltiesScored": 1,
+    "xG": 2.14,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
@@ -11747,8 +11747,8 @@
     "teamIds": [
       397
     ],
-    "appearances": 11,
-    "minutes": 897,
+    "appearances": 12,
+    "minutes": 907,
     "goals": 3,
     "assists": 1,
     "penaltiesScored": 0,
@@ -11759,20 +11759,20 @@
   {
     "season": 2026,
     "rank": 37,
-    "fplCode": 184029,
-    "playerId": 7427,
-    "name": "Martin Ødegaard",
-    "displayName": "Ødegaard",
-    "teamId": 57,
+    "fplCode": 463034,
+    "playerId": 151095,
+    "name": "Liam Delap",
+    "displayName": "Delap",
+    "teamId": 351,
     "teamIds": [
-      57
+      351
     ],
     "appearances": 12,
-    "minutes": 970,
+    "minutes": 910,
     "goals": 3,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 2.4,
+    "xG": 3.18,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
@@ -11799,6 +11799,26 @@
   {
     "season": 2026,
     "rank": 39,
+    "fplCode": 184029,
+    "playerId": 7427,
+    "name": "Martin Ødegaard",
+    "displayName": "Ødegaard",
+    "teamId": 57,
+    "teamIds": [
+      57
+    ],
+    "appearances": 13,
+    "minutes": 1060,
+    "goals": 3,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 2.56,
+    "goalsFootballData": 3,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 40,
     "fplCode": 503037,
     "playerId": 150599,
     "name": "Emmanuel Emegha",
@@ -11807,18 +11827,18 @@
     "teamIds": [
       61
     ],
-    "appearances": 3,
-    "minutes": 111,
+    "appearances": 4,
+    "minutes": 201,
     "goals": 3,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 0.88,
+    "xG": 1.55,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 40,
+    "rank": 41,
     "fplCode": 532529,
     "playerId": 190851,
     "name": "Jack Hinshelwood",
@@ -11827,18 +11847,18 @@
     "teamIds": [
       397
     ],
-    "appearances": 6,
-    "minutes": 180,
+    "appearances": 7,
+    "minutes": 259,
     "goals": 3,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 2.52,
+    "xG": 2.65,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 41,
+    "rank": 42,
     "fplCode": 244042,
     "playerId": 138036,
     "name": "Rodrigo Muniz Carvalho",
@@ -11858,7 +11878,7 @@
   },
   {
     "season": 2026,
-    "rank": 42,
+    "rank": 43,
     "fplCode": 172780,
     "playerId": 3992,
     "name": "James Maddison",
@@ -11878,7 +11898,7 @@
   },
   {
     "season": 2026,
-    "rank": 43,
+    "rank": 44,
     "fplCode": 223340,
     "playerId": 99813,
     "name": "Bukayo Saka",
@@ -11898,7 +11918,28 @@
   },
   {
     "season": 2026,
-    "rank": 44,
+    "rank": 45,
+    "fplCode": 448047,
+    "playerId": 102603,
+    "name": "Enzo Fernández",
+    "displayName": "Enzo",
+    "teamId": 65,
+    "teamIds": [
+      61,
+      65
+    ],
+    "appearances": 12,
+    "minutes": 772,
+    "goals": 3,
+    "assists": 0,
+    "penaltiesScored": 0,
+    "xG": 1.95,
+    "goalsFootballData": 3,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 46,
     "fplCode": 204580,
     "playerId": 10000,
     "name": "Vitaly Janelt",
@@ -11907,38 +11948,38 @@
     "teamIds": [
       402
     ],
-    "appearances": 11,
-    "minutes": 981,
+    "appearances": 12,
+    "minutes": 1071,
     "goals": 3,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 0.55,
+    "xG": 0.59,
     "goalsFootballData": 3,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 45,
-    "fplCode": 494595,
-    "playerId": 19334,
-    "name": "Florian Wirtz",
-    "displayName": "Wirtz",
-    "teamId": 64,
+    "rank": 47,
+    "fplCode": 533463,
+    "playerId": 177305,
+    "name": "Dango Ouattara",
+    "displayName": "O. Dango",
+    "teamId": 402,
     "teamIds": [
-      64
+      402
     ],
-    "appearances": 12,
-    "minutes": 969,
+    "appearances": 13,
+    "minutes": 681,
     "goals": 2,
-    "assists": 7,
+    "assists": 4,
     "penaltiesScored": 0,
-    "xG": 2.5,
+    "xG": 2.04,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 46,
+    "rank": 48,
     "fplCode": 614071,
     "playerId": 212309,
     "name": "Johan Manzambi",
@@ -11947,18 +11988,18 @@
     "teamIds": [
       58
     ],
-    "appearances": 9,
-    "minutes": 610,
+    "appearances": 10,
+    "minutes": 694,
     "goals": 2,
     "assists": 4,
     "penaltiesScored": 0,
-    "xG": 2,
+    "xG": 2.34,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 47,
+    "rank": 49,
     "fplCode": 122806,
     "playerId": 34646,
     "name": "John McGinn",
@@ -11967,8 +12008,8 @@
     "teamIds": [
       58
     ],
-    "appearances": 12,
-    "minutes": 897,
+    "appearances": 13,
+    "minutes": 987,
     "goals": 2,
     "assists": 4,
     "penaltiesScored": 1,
@@ -11978,7 +12019,7 @@
   },
   {
     "season": 2026,
-    "rank": 48,
+    "rank": 50,
     "fplCode": 465730,
     "playerId": 142075,
     "name": "Maxim De Cuyper",
@@ -11987,18 +12028,18 @@
     "teamIds": [
       397
     ],
-    "appearances": 12,
-    "minutes": 1002,
+    "appearances": 13,
+    "minutes": 1071,
     "goals": 2,
     "assists": 4,
     "penaltiesScored": 0,
-    "xG": 2.62,
+    "xG": 2.64,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 49,
+    "rank": 51,
     "fplCode": 437730,
     "playerId": 4417,
     "name": "Antoine Semenyo",
@@ -12007,18 +12048,18 @@
     "teamIds": [
       65
     ],
-    "appearances": 7,
-    "minutes": 553,
+    "appearances": 8,
+    "minutes": 581,
     "goals": 2,
     "assists": 3,
     "penaltiesScored": 0,
-    "xG": 0.34,
+    "xG": 0.39,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 50,
+    "rank": 52,
     "fplCode": 230730,
     "playerId": 6389,
     "name": "Brandon Thomas-Asante",
@@ -12038,27 +12079,7 @@
   },
   {
     "season": 2026,
-    "rank": 51,
-    "fplCode": 488024,
-    "playerId": 152505,
-    "name": "Yéremy Pino Santos",
-    "displayName": "Yeremy",
-    "teamId": 354,
-    "teamIds": [
-      354
-    ],
-    "appearances": 11,
-    "minutes": 762,
-    "goals": 2,
-    "assists": 3,
-    "penaltiesScored": 0,
-    "xG": 2.11,
-    "goalsFootballData": 2,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 52,
+    "rank": 53,
     "fplCode": 502500,
     "playerId": 138230,
     "name": "Igor Thiago Nascimento Rodrigues",
@@ -12078,27 +12099,27 @@
   },
   {
     "season": 2026,
-    "rank": 53,
-    "fplCode": 514254,
-    "playerId": 178951,
-    "name": "Diego Gómez Amarilla",
-    "displayName": "Gomez",
-    "teamId": 397,
+    "rank": 54,
+    "fplCode": 488024,
+    "playerId": 152505,
+    "name": "Yéremy Pino Santos",
+    "displayName": "Yeremy",
+    "teamId": 354,
     "teamIds": [
-      397
+      354
     ],
     "appearances": 12,
-    "minutes": 1018,
+    "minutes": 830,
     "goals": 2,
     "assists": 3,
     "penaltiesScored": 0,
-    "xG": 2.5,
+    "xG": 2.18,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 54,
+    "rank": 55,
     "fplCode": 474120,
     "playerId": 168949,
     "name": "Julio Enciso",
@@ -12118,7 +12139,27 @@
   },
   {
     "season": 2026,
-    "rank": 55,
+    "rank": 56,
+    "fplCode": 514254,
+    "playerId": 178951,
+    "name": "Diego Gómez Amarilla",
+    "displayName": "Gomez",
+    "teamId": 397,
+    "teamIds": [
+      397
+    ],
+    "appearances": 13,
+    "minutes": 1097,
+    "goals": 2,
+    "assists": 3,
+    "penaltiesScored": 0,
+    "xG": 2.58,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 57,
     "fplCode": 200089,
     "playerId": 7798,
     "name": "Joe Willock",
@@ -12127,18 +12168,18 @@
     "teamIds": [
       67
     ],
-    "appearances": 12,
-    "minutes": 717,
+    "appearances": 13,
+    "minutes": 782,
     "goals": 2,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 2.18,
+    "xG": 2.49,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 56,
+    "rank": 58,
     "fplCode": 577725,
     "playerId": 246418,
     "name": "Josh King",
@@ -12158,7 +12199,27 @@
   },
   {
     "season": 2026,
-    "rank": 57,
+    "rank": 59,
+    "fplCode": 244858,
+    "playerId": 151119,
+    "name": "Fábio Freitas Gouveia Carvalho",
+    "displayName": "Carvalho",
+    "teamId": 402,
+    "teamIds": [
+      402
+    ],
+    "appearances": 4,
+    "minutes": 17,
+    "goals": 2,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 1.18,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 60,
     "fplCode": 180135,
     "playerId": 4955,
     "name": "Sean Longstaff",
@@ -12167,8 +12228,8 @@
     "teamIds": [
       341
     ],
-    "appearances": 8,
-    "minutes": 294,
+    "appearances": 9,
+    "minutes": 339,
     "goals": 2,
     "assists": 1,
     "penaltiesScored": 0,
@@ -12178,7 +12239,27 @@
   },
   {
     "season": 2026,
-    "rank": 58,
+    "rank": 61,
+    "fplCode": 232413,
+    "playerId": 4032,
+    "name": "Eberechi Eze",
+    "displayName": "Eze",
+    "teamId": 57,
+    "teamIds": [
+      57
+    ],
+    "appearances": 10,
+    "minutes": 421,
+    "goals": 2,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 1.59,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 62,
     "fplCode": 443261,
     "playerId": 4158,
     "name": "Jack Clarke",
@@ -12198,47 +12279,67 @@
   },
   {
     "season": 2026,
-    "rank": 59,
-    "fplCode": 248857,
-    "playerId": 167720,
-    "name": "Noni Madueke",
-    "displayName": "Madueke",
-    "teamId": 57,
+    "rank": 63,
+    "fplCode": 437505,
+    "playerId": 83599,
+    "name": "Wilson Isidor",
+    "displayName": "Isidor",
+    "teamId": 71,
     "teamIds": [
-      57
+      71
+    ],
+    "appearances": 11,
+    "minutes": 504,
+    "goals": 2,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 2.81,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 64,
+    "fplCode": 449434,
+    "playerId": 166376,
+    "name": "Anthony Elanga",
+    "displayName": "Elanga",
+    "teamId": 67,
+    "teamIds": [
+      67
     ],
     "appearances": 9,
-    "minutes": 597,
+    "minutes": 550,
     "goals": 2,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 1.38,
+    "xG": 0.96,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 60,
-    "fplCode": 56979,
-    "playerId": 3320,
-    "name": "Jordan Henderson",
-    "displayName": "Henderson",
-    "teamId": 61,
+    "rank": 65,
+    "fplCode": 448089,
+    "playerId": 138034,
+    "name": "Joao Gomes",
+    "displayName": "Gomes",
+    "teamId": 58,
     "teamIds": [
-      61
+      58
     ],
-    "appearances": 7,
-    "minutes": 598,
+    "appearances": 9,
+    "minutes": 552,
     "goals": 2,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 0.48,
+    "xG": 0.42,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 61,
+    "rank": 66,
     "fplCode": 154566,
     "playerId": 7878,
     "name": "Dominic Solanke-Mitchell",
@@ -12258,7 +12359,47 @@
   },
   {
     "season": 2026,
-    "rank": 62,
+    "rank": 67,
+    "fplCode": 56979,
+    "playerId": 3320,
+    "name": "Jordan Henderson",
+    "displayName": "Henderson",
+    "teamId": 61,
+    "teamIds": [
+      61
+    ],
+    "appearances": 8,
+    "minutes": 659,
+    "goals": 2,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 0.48,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 68,
+    "fplCode": 248857,
+    "playerId": 167720,
+    "name": "Noni Madueke",
+    "displayName": "Madueke",
+    "teamId": 57,
+    "teamIds": [
+      57
+    ],
+    "appearances": 10,
+    "minutes": 675,
+    "goals": 2,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 1.43,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 69,
     "fplCode": 226182,
     "playerId": 4184,
     "name": "Jayden Bogle",
@@ -12278,27 +12419,7 @@
   },
   {
     "season": 2026,
-    "rank": 63,
-    "fplCode": 244858,
-    "playerId": 151119,
-    "name": "Fábio Freitas Gouveia Carvalho",
-    "displayName": "Carvalho",
-    "teamId": 402,
-    "teamIds": [
-      402
-    ],
-    "appearances": 3,
-    "minutes": 15,
-    "goals": 2,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 1.18,
-    "goalsFootballData": 2,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 64,
+    "rank": 70,
     "fplCode": 75115,
     "playerId": 8251,
     "name": "Callum Wilson",
@@ -12318,7 +12439,7 @@
   },
   {
     "season": 2026,
-    "rank": 65,
+    "rank": 71,
     "fplCode": 431639,
     "playerId": 67893,
     "name": "Zian Flemming",
@@ -12338,7 +12459,7 @@
   },
   {
     "season": 2026,
-    "rank": 66,
+    "rank": 72,
     "fplCode": 611695,
     "playerId": 246670,
     "name": "Malick Yalcouyé",
@@ -12358,7 +12479,7 @@
   },
   {
     "season": 2026,
-    "rank": 67,
+    "rank": 73,
     "fplCode": 482973,
     "playerId": 256339,
     "name": "Igor Jesus Maciel da Cruz",
@@ -12367,8 +12488,8 @@
     "teamIds": [
       351
     ],
-    "appearances": 8,
-    "minutes": 376,
+    "appearances": 9,
+    "minutes": 448,
     "goals": 2,
     "assists": 0,
     "penaltiesScored": 0,
@@ -12378,27 +12499,7 @@
   },
   {
     "season": 2026,
-    "rank": 68,
-    "fplCode": 449434,
-    "playerId": 166376,
-    "name": "Anthony Elanga",
-    "displayName": "Elanga",
-    "teamId": 67,
-    "teamIds": [
-      67
-    ],
-    "appearances": 8,
-    "minutes": 460,
-    "goals": 2,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.89,
-    "goalsFootballData": 2,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 69,
+    "rank": 74,
     "fplCode": 210156,
     "playerId": 9218,
     "name": "Taiwo Awoniyi",
@@ -12418,7 +12519,7 @@
   },
   {
     "season": 2026,
-    "rank": 70,
+    "rank": 75,
     "fplCode": 208706,
     "playerId": 1684,
     "name": "Bruno Guimarães Rodriguez Moura",
@@ -12427,18 +12528,18 @@
     "teamIds": [
       57
     ],
-    "appearances": 10,
-    "minutes": 545,
+    "appearances": 11,
+    "minutes": 605,
     "goals": 2,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 0.81,
+    "xG": 0.86,
     "goalsFootballData": 2,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 71,
+    "rank": 76,
     "fplCode": 501459,
     "playerId": 113632,
     "name": "Tatsuhiro Sakamoto",
@@ -12458,7 +12559,7 @@
   },
   {
     "season": 2026,
-    "rank": 72,
+    "rank": 77,
     "fplCode": 456512,
     "playerId": 77641,
     "name": "Dan Ndoye",
@@ -12478,48 +12579,7 @@
   },
   {
     "season": 2026,
-    "rank": 73,
-    "fplCode": 448047,
-    "playerId": 102603,
-    "name": "Enzo Fernández",
-    "displayName": "Enzo",
-    "teamId": 65,
-    "teamIds": [
-      61,
-      65
-    ],
-    "appearances": 11,
-    "minutes": 691,
-    "goals": 2,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 1.84,
-    "goalsFootballData": 2,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 74,
-    "fplCode": 244723,
-    "playerId": 137068,
-    "name": "Tyrick Mitchell",
-    "displayName": "Mitchell",
-    "teamId": 354,
-    "teamIds": [
-      354
-    ],
-    "appearances": 12,
-    "minutes": 1049,
-    "goals": 2,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.79,
-    "goalsFootballData": 2,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 75,
+    "rank": 78,
     "fplCode": 469142,
     "playerId": 98566,
     "name": "Jan Paul van Hecke",
@@ -12539,7 +12599,27 @@
   },
   {
     "season": 2026,
-    "rank": 76,
+    "rank": 79,
+    "fplCode": 244723,
+    "playerId": 137068,
+    "name": "Tyrick Mitchell",
+    "displayName": "Mitchell",
+    "teamId": 354,
+    "teamIds": [
+      354
+    ],
+    "appearances": 13,
+    "minutes": 1098,
+    "goals": 2,
+    "assists": 0,
+    "penaltiesScored": 0,
+    "xG": 0.79,
+    "goalsFootballData": 2,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 80,
     "fplCode": 191866,
     "playerId": 16068,
     "name": "Kristoffer Ajer",
@@ -12548,8 +12628,8 @@
     "teamIds": [
       402
     ],
-    "appearances": 12,
-    "minutes": 1080,
+    "appearances": 13,
+    "minutes": 1170,
     "goals": 2,
     "assists": 0,
     "penaltiesScored": 0,
@@ -12559,7 +12639,7 @@
   },
   {
     "season": 2026,
-    "rank": 77,
+    "rank": 81,
     "fplCode": 477424,
     "playerId": 122266,
     "name": "Joško Gvardiol",
@@ -12568,8 +12648,8 @@
     "teamIds": [
       65
     ],
-    "appearances": 12,
-    "minutes": 802,
+    "appearances": 13,
+    "minutes": 892,
     "goals": 1,
     "assists": 5,
     "penaltiesScored": 0,
@@ -12579,27 +12659,7 @@
   },
   {
     "season": 2026,
-    "rank": 78,
-    "fplCode": 533463,
-    "playerId": 177305,
-    "name": "Dango Ouattara",
-    "displayName": "O. Dango",
-    "teamId": 402,
-    "teamIds": [
-      402
-    ],
-    "appearances": 12,
-    "minutes": 591,
-    "goals": 1,
-    "assists": 4,
-    "penaltiesScored": null,
-    "xG": 1.44,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 79,
+    "rank": 82,
     "fplCode": 444180,
     "playerId": 150778,
     "name": "Jaidon Anthony",
@@ -12608,18 +12668,38 @@
     "teamIds": [
       402
     ],
-    "appearances": 11,
-    "minutes": 639,
+    "appearances": 12,
+    "minutes": 717,
     "goals": 1,
     "assists": 4,
     "penaltiesScored": null,
-    "xG": 1.86,
+    "xG": 1.91,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 80,
+    "rank": 83,
+    "fplCode": 482616,
+    "playerId": 172762,
+    "name": "Bradley Barcola",
+    "displayName": "Barcola",
+    "teamId": 64,
+    "teamIds": [
+      64
+    ],
+    "appearances": 11,
+    "minutes": 750,
+    "goals": 1,
+    "assists": 4,
+    "penaltiesScored": null,
+    "xG": 2.81,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 84,
     "fplCode": 430871,
     "playerId": 30842,
     "name": "Matheus Santos Carneiro da Cunha",
@@ -12628,8 +12708,8 @@
     "teamIds": [
       66
     ],
-    "appearances": 12,
-    "minutes": 775,
+    "appearances": 13,
+    "minutes": 804,
     "goals": 1,
     "assists": 4,
     "penaltiesScored": null,
@@ -12639,7 +12719,7 @@
   },
   {
     "season": 2026,
-    "rank": 81,
+    "rank": 85,
     "fplCode": 503139,
     "playerId": 161088,
     "name": "Alex Scott",
@@ -12648,8 +12728,8 @@
     "teamIds": [
       1044
     ],
-    "appearances": 7,
-    "minutes": 497,
+    "appearances": 8,
+    "minutes": 564,
     "goals": 1,
     "assists": 3,
     "penaltiesScored": 0,
@@ -12659,7 +12739,7 @@
   },
   {
     "season": 2026,
-    "rank": 82,
+    "rank": 86,
     "fplCode": 243298,
     "playerId": 7459,
     "name": "Cody Gakpo",
@@ -12679,7 +12759,27 @@
   },
   {
     "season": 2026,
-    "rank": 83,
+    "rank": 87,
+    "fplCode": 248875,
+    "playerId": 99775,
+    "name": "Jérémy Doku",
+    "displayName": "Doku",
+    "teamId": 65,
+    "teamIds": [
+      65
+    ],
+    "appearances": 9,
+    "minutes": 632,
+    "goals": 1,
+    "assists": 3,
+    "penaltiesScored": null,
+    "xG": 1,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 88,
     "fplCode": 572584,
     "playerId": 270889,
     "name": "Abdoul Ouattara",
@@ -12699,7 +12799,7 @@
   },
   {
     "season": 2026,
-    "rank": 84,
+    "rank": 89,
     "fplCode": 209400,
     "playerId": 6716,
     "name": "Daichi Kamada",
@@ -12708,8 +12808,8 @@
     "teamIds": [
       354
     ],
-    "appearances": 12,
-    "minutes": 1038,
+    "appearances": 13,
+    "minutes": 1128,
     "goals": 1,
     "assists": 3,
     "penaltiesScored": null,
@@ -12719,7 +12819,7 @@
   },
   {
     "season": 2026,
-    "rank": 85,
+    "rank": 90,
     "fplCode": 596777,
     "playerId": 211559,
     "name": "Patrick Dorgu",
@@ -12728,8 +12828,8 @@
     "teamIds": [
       66
     ],
-    "appearances": 8,
-    "minutes": 328,
+    "appearances": 9,
+    "minutes": 373,
     "goals": 1,
     "assists": 2,
     "penaltiesScored": null,
@@ -12739,7 +12839,7 @@
   },
   {
     "season": 2026,
-    "rank": 86,
+    "rank": 91,
     "fplCode": 209244,
     "playerId": 7888,
     "name": "Phil Foden",
@@ -12759,7 +12859,7 @@
   },
   {
     "season": 2026,
-    "rank": 87,
+    "rank": 92,
     "fplCode": 538207,
     "playerId": 169324,
     "name": "William Osula",
@@ -12768,8 +12868,8 @@
     "teamIds": [
       67
     ],
-    "appearances": 8,
-    "minutes": 507,
+    "appearances": 9,
+    "minutes": 572,
     "goals": 1,
     "assists": 2,
     "penaltiesScored": null,
@@ -12779,27 +12879,27 @@
   },
   {
     "season": 2026,
-    "rank": 88,
-    "fplCode": 248875,
-    "playerId": 99775,
-    "name": "Jérémy Doku",
-    "displayName": "Doku",
-    "teamId": 65,
+    "rank": 93,
+    "fplCode": 195546,
+    "playerId": 31941,
+    "name": "Emiliano Buendía Stati",
+    "displayName": "Buendía",
+    "teamId": 58,
     "teamIds": [
-      65
+      58
     ],
-    "appearances": 8,
-    "minutes": 551,
+    "appearances": 11,
+    "minutes": 687,
     "goals": 1,
     "assists": 2,
     "penaltiesScored": null,
-    "xG": 0.94,
+    "xG": 2.03,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 89,
+    "rank": 94,
     "fplCode": 466075,
     "playerId": 133512,
     "name": "Riccardo Calafiori",
@@ -12819,7 +12919,7 @@
   },
   {
     "season": 2026,
-    "rank": 90,
+    "rank": 95,
     "fplCode": 610799,
     "playerId": 216835,
     "name": "Luka Vušković",
@@ -12828,18 +12928,18 @@
     "teamIds": [
       397
     ],
-    "appearances": 12,
-    "minutes": 1020,
+    "appearances": 13,
+    "minutes": 1110,
     "goals": 1,
     "assists": 2,
     "penaltiesScored": 0,
-    "xG": 1.32,
+    "xG": 1.58,
     "goalsFootballData": 1,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 91,
+    "rank": 96,
     "fplCode": 243413,
     "playerId": 4309,
     "name": "Regan Slater",
@@ -12848,8 +12948,8 @@
     "teamIds": [
       322
     ],
-    "appearances": 12,
-    "minutes": 1030,
+    "appearances": 13,
+    "minutes": 1120,
     "goals": 1,
     "assists": 2,
     "penaltiesScored": null,
@@ -12859,7 +12959,7 @@
   },
   {
     "season": 2026,
-    "rank": 92,
+    "rank": 97,
     "fplCode": 611917,
     "playerId": 272687,
     "name": "Luca Williams-Barnett",
@@ -12879,7 +12979,7 @@
   },
   {
     "season": 2026,
-    "rank": 93,
+    "rank": 98,
     "fplCode": 571779,
     "playerId": 290848,
     "name": "César Palacios",
@@ -12899,27 +12999,7 @@
   },
   {
     "season": 2026,
-    "rank": 94,
-    "fplCode": 154043,
-    "playerId": 7792,
-    "name": "Ainsley Maitland-Niles",
-    "displayName": "Maitland-Niles",
-    "teamId": 62,
-    "teamIds": [
-      62
-    ],
-    "appearances": 5,
-    "minutes": 308,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 0.06,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 95,
+    "rank": 99,
     "fplCode": 205533,
     "playerId": 7800,
     "name": "Eddie Nketiah",
@@ -12939,47 +13019,7 @@
   },
   {
     "season": 2026,
-    "rank": 96,
-    "fplCode": 232413,
-    "playerId": 4032,
-    "name": "Eberechi Eze",
-    "displayName": "Eze",
-    "teamId": 57,
-    "teamIds": [
-      57
-    ],
-    "appearances": 9,
-    "minutes": 331,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": null,
-    "xG": 0.72,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 97,
-    "fplCode": 611922,
-    "playerId": 273453,
-    "name": "Rio Ngumoha",
-    "displayName": "Ngumoha",
-    "teamId": 64,
-    "teamIds": [
-      64
-    ],
-    "appearances": 10,
-    "minutes": 337,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": null,
-    "xG": 1.07,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 98,
+    "rank": 100,
     "fplCode": 627221,
     "playerId": 213712,
     "name": "Sidiki Cherif",
@@ -12999,27 +13039,47 @@
   },
   {
     "season": 2026,
-    "rank": 99,
-    "fplCode": 243951,
-    "playerId": 26444,
-    "name": "Sorba Thomas",
-    "displayName": "Thomas",
-    "teamId": 322,
+    "rank": 101,
+    "fplCode": 154043,
+    "playerId": 7792,
+    "name": "Ainsley Maitland-Niles",
+    "displayName": "Maitland-Niles",
+    "teamId": 62,
     "teamIds": [
-      322
+      62
     ],
-    "appearances": 7,
-    "minutes": 392,
+    "appearances": 6,
+    "minutes": 374,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
-    "xG": 0.32,
+    "xG": 0.06,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 100,
+    "rank": 102,
+    "fplCode": 611922,
+    "playerId": 273453,
+    "name": "Rio Ngumoha",
+    "displayName": "Ngumoha",
+    "teamId": 64,
+    "teamIds": [
+      64
+    ],
+    "appearances": 11,
+    "minutes": 399,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 1.07,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 103,
     "fplCode": 490094,
     "playerId": 169326,
     "name": "Tim Iroegbunam",
@@ -13040,27 +13100,7 @@
   },
   {
     "season": 2026,
-    "rank": 101,
-    "fplCode": 437505,
-    "playerId": 83599,
-    "name": "Wilson Isidor",
-    "displayName": "Isidor",
-    "teamId": 71,
-    "teamIds": [
-      71
-    ],
-    "appearances": 10,
-    "minutes": 414,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 2.34,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 102,
+    "rank": 104,
     "fplCode": 508395,
     "playerId": 204421,
     "name": "Yehor Yarmoliuk",
@@ -13069,8 +13109,8 @@
     "teamIds": [
       402
     ],
-    "appearances": 9,
-    "minutes": 452,
+    "appearances": 10,
+    "minutes": 477,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
@@ -13080,27 +13120,27 @@
   },
   {
     "season": 2026,
-    "rank": 103,
-    "fplCode": 448089,
-    "playerId": 138034,
-    "name": "Joao Gomes",
-    "displayName": "Gomes",
-    "teamId": 58,
+    "rank": 105,
+    "fplCode": 243951,
+    "playerId": 26444,
+    "name": "Sorba Thomas",
+    "displayName": "Thomas",
+    "teamId": 322,
     "teamIds": [
-      58
+      322
     ],
     "appearances": 8,
-    "minutes": 479,
+    "minutes": 482,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
-    "xG": 0.31,
+    "xG": 0.74,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 104,
+    "rank": 106,
     "fplCode": 114243,
     "playerId": 7934,
     "name": "Jacob Murphy",
@@ -13109,8 +13149,8 @@
     "teamIds": [
       67
     ],
-    "appearances": 11,
-    "minutes": 497,
+    "appearances": 12,
+    "minutes": 521,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
@@ -13120,7 +13160,27 @@
   },
   {
     "season": 2026,
-    "rank": 105,
+    "rank": 107,
+    "fplCode": 106760,
+    "playerId": 7898,
+    "name": "Luke Shaw",
+    "displayName": "Shaw",
+    "teamId": 66,
+    "teamIds": [
+      66
+    ],
+    "appearances": 7,
+    "minutes": 560,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 0.63,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 108,
     "fplCode": 536661,
     "playerId": 187375,
     "name": "Nilson Angulo",
@@ -13129,74 +13189,14 @@
     "teamIds": [
       71
     ],
-    "appearances": 11,
-    "minutes": 548,
+    "appearances": 12,
+    "minutes": 564,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": 0,
     "xG": 0.79,
     "goalsFootballData": 1,
     "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 106,
-    "fplCode": 592984,
-    "playerId": 270273,
-    "name": "José María Andrés Baixauli",
-    "displayName": "Andrés",
-    "teamId": 397,
-    "teamIds": [
-      397
-    ],
-    "appearances": 9,
-    "minutes": 630,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": null,
-    "xG": 0.54,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 107,
-    "fplCode": 514356,
-    "playerId": 172738,
-    "name": "Roméo Lavia",
-    "displayName": "Lavia",
-    "teamId": 61,
-    "teamIds": [
-      61
-    ],
-    "appearances": 10,
-    "minutes": 637,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 0.93,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 108,
-    "fplCode": 195546,
-    "playerId": 31941,
-    "name": "Emiliano Buendía Stati",
-    "displayName": "Buendía",
-    "teamId": 58,
-    "teamIds": [
-      58
-    ],
-    "appearances": 10,
-    "minutes": 642,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": null,
-    "xG": 1.79,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
   },
   {
     "season": 2026,
@@ -13209,8 +13209,8 @@
     "teamIds": [
       62
     ],
-    "appearances": 12,
-    "minutes": 698,
+    "appearances": 13,
+    "minutes": 701,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": 0,
@@ -13221,6 +13221,46 @@
   {
     "season": 2026,
     "rank": 110,
+    "fplCode": 514356,
+    "playerId": 172738,
+    "name": "Roméo Lavia",
+    "displayName": "Lavia",
+    "teamId": 61,
+    "teamIds": [
+      61
+    ],
+    "appearances": 11,
+    "minutes": 712,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 0.96,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 111,
+    "fplCode": 592984,
+    "playerId": 270273,
+    "name": "José María Andrés Baixauli",
+    "displayName": "Andrés",
+    "teamId": 397,
+    "teamIds": [
+      397
+    ],
+    "appearances": 10,
+    "minutes": 720,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 0.57,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 112,
     "fplCode": 216646,
     "playerId": 612,
     "name": "Yoane Wissa",
@@ -13229,38 +13269,38 @@
     "teamIds": [
       67
     ],
-    "appearances": 12,
-    "minutes": 737,
+    "appearances": 13,
+    "minutes": 761,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": 0,
-    "xG": 3.41,
+    "xG": 3.48,
     "goalsFootballData": 1,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 111,
-    "fplCode": 166989,
-    "playerId": 3658,
-    "name": "Youri Tielemans",
-    "displayName": "Tielemans",
-    "teamId": 66,
+    "rank": 113,
+    "fplCode": 606930,
+    "playerId": 190558,
+    "name": "Nobel Mendy",
+    "displayName": "Mendy",
+    "teamId": 322,
     "teamIds": [
-      66
+      322
     ],
-    "appearances": 11,
-    "minutes": 799,
+    "appearances": 10,
+    "minutes": 789,
     "goals": 1,
     "assists": 1,
-    "penaltiesScored": null,
-    "xG": 1.04,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
+    "penaltiesScored": 0,
+    "xG": 0.7,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 112,
+    "rank": 114,
     "fplCode": 477555,
     "playerId": 179716,
     "name": "Oscar Bobb",
@@ -13280,47 +13320,27 @@
   },
   {
     "season": 2026,
-    "rank": 113,
-    "fplCode": 209036,
-    "playerId": 118489,
-    "name": "Marc Guéhi",
-    "displayName": "Guéhi",
-    "teamId": 65,
+    "rank": 115,
+    "fplCode": 166989,
+    "playerId": 3658,
+    "name": "Youri Tielemans",
+    "displayName": "Tielemans",
+    "teamId": 66,
     "teamIds": [
-      65
-    ],
-    "appearances": 11,
-    "minutes": 900,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 0.95,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 114,
-    "fplCode": 607464,
-    "playerId": 204348,
-    "name": "Michael Kayode",
-    "displayName": "Kayode",
-    "teamId": 402,
-    "teamIds": [
-      402
+      66
     ],
     "appearances": 12,
-    "minutes": 924,
+    "minutes": 873,
     "goals": 1,
     "assists": 1,
-    "penaltiesScored": 0,
-    "xG": 1,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
+    "penaltiesScored": null,
+    "xG": 1.07,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 115,
+    "rank": 116,
     "fplCode": 17761,
     "playerId": 3316,
     "name": "James Tarkowski",
@@ -13340,7 +13360,27 @@
   },
   {
     "season": 2026,
-    "rank": 116,
+    "rank": 117,
+    "fplCode": 243016,
+    "playerId": 45681,
+    "name": "Alexis Mac Allister",
+    "displayName": "Mac Allister",
+    "teamId": 64,
+    "teamIds": [
+      64
+    ],
+    "appearances": 13,
+    "minutes": 944,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 1.38,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 118,
     "fplCode": 153133,
     "playerId": 3392,
     "name": "Alex Iwobi",
@@ -13360,27 +13400,7 @@
   },
   {
     "season": 2026,
-    "rank": 117,
-    "fplCode": 215379,
-    "playerId": 107330,
-    "name": "Elliot Anderson",
-    "displayName": "Anderson",
-    "teamId": 65,
-    "teamIds": [
-      65
-    ],
-    "appearances": 12,
-    "minutes": 966,
-    "goals": 1,
-    "assists": 1,
-    "penaltiesScored": null,
-    "xG": 0.53,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 118,
+    "rank": 119,
     "fplCode": 173878,
     "playerId": 6308,
     "name": "Jay Dasilva",
@@ -13400,7 +13420,87 @@
   },
   {
     "season": 2026,
-    "rank": 119,
+    "rank": 120,
+    "fplCode": 465642,
+    "playerId": 142732,
+    "name": "Malick Thiaw",
+    "displayName": "Thiaw",
+    "teamId": 67,
+    "teamIds": [
+      67
+    ],
+    "appearances": 12,
+    "minutes": 985,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 0.4,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 121,
+    "fplCode": 209036,
+    "playerId": 118489,
+    "name": "Marc Guéhi",
+    "displayName": "Guéhi",
+    "teamId": 65,
+    "teamIds": [
+      65
+    ],
+    "appearances": 12,
+    "minutes": 990,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 0.95,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 122,
+    "fplCode": 607464,
+    "playerId": 204348,
+    "name": "Michael Kayode",
+    "displayName": "Kayode",
+    "teamId": 402,
+    "teamIds": [
+      402
+    ],
+    "appearances": 13,
+    "minutes": 1011,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": 0,
+    "xG": 1,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 123,
+    "fplCode": 215379,
+    "playerId": 107330,
+    "name": "Elliot Anderson",
+    "displayName": "Anderson",
+    "teamId": 65,
+    "teamIds": [
+      65
+    ],
+    "appearances": 13,
+    "minutes": 1040,
+    "goals": 1,
+    "assists": 1,
+    "penaltiesScored": null,
+    "xG": 0.58,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 124,
     "fplCode": 215136,
     "playerId": 133765,
     "name": "Neco Williams",
@@ -13409,18 +13509,18 @@
     "teamIds": [
       351
     ],
-    "appearances": 12,
-    "minutes": 1054,
+    "appearances": 13,
+    "minutes": 1144,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
-    "xG": 1.02,
+    "xG": 1.05,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 120,
+    "rank": 125,
     "fplCode": 496221,
     "playerId": 191396,
     "name": "Adam Wharton",
@@ -13429,18 +13529,18 @@
     "teamIds": [
       354
     ],
-    "appearances": 12,
-    "minutes": 1063,
+    "appearances": 13,
+    "minutes": 1153,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
-    "xG": 0.47,
+    "xG": 0.58,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 121,
+    "rank": 126,
     "fplCode": 487838,
     "playerId": 191140,
     "name": "Lewis Hall",
@@ -13449,8 +13549,8 @@
     "teamIds": [
       67
     ],
-    "appearances": 12,
-    "minutes": 1079,
+    "appearances": 13,
+    "minutes": 1169,
     "goals": 1,
     "assists": 1,
     "penaltiesScored": null,
@@ -13460,27 +13560,7 @@
   },
   {
     "season": 2026,
-    "rank": 122,
-    "fplCode": 489888,
-    "playerId": 137047,
-    "name": "Amine Adli",
-    "displayName": "Adli",
-    "teamId": 1044,
-    "teamIds": [
-      1044
-    ],
-    "appearances": 4,
-    "minutes": 21,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": null,
-    "xG": 0.49,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 123,
+    "rank": 127,
     "fplCode": 115556,
     "playerId": 7994,
     "name": "Ben Davies",
@@ -13500,47 +13580,7 @@
   },
   {
     "season": 2026,
-    "rank": 124,
-    "fplCode": 172850,
-    "playerId": 8065,
-    "name": "Ben Chilwell",
-    "displayName": "Chilwell",
-    "teamId": 354,
-    "teamIds": [
-      354
-    ],
-    "appearances": 2,
-    "minutes": 29,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.27,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 125,
-    "fplCode": 512123,
-    "playerId": 147891,
-    "name": "Jaouen Hadjam",
-    "displayName": "Hadjam",
-    "teamId": 397,
-    "teamIds": [
-      397
-    ],
-    "appearances": 3,
-    "minutes": 37,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": null,
-    "xG": 0.15,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 126,
+    "rank": 128,
     "fplCode": 232905,
     "playerId": 110807,
     "name": "Liam Millar",
@@ -13560,7 +13600,67 @@
   },
   {
     "season": 2026,
-    "rank": 127,
+    "rank": 129,
+    "fplCode": 690838,
+    "playerId": 280446,
+    "name": "Brian Madjo",
+    "displayName": "Madjo",
+    "teamId": 58,
+    "teamIds": [
+      58
+    ],
+    "appearances": 5,
+    "minutes": 52,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.75,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 130,
+    "fplCode": 512123,
+    "playerId": 147891,
+    "name": "Jaouen Hadjam",
+    "displayName": "Hadjam",
+    "teamId": 397,
+    "teamIds": [
+      397
+    ],
+    "appearances": 4,
+    "minutes": 57,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.15,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 131,
+    "fplCode": 172850,
+    "playerId": 8065,
+    "name": "Ben Chilwell",
+    "displayName": "Chilwell",
+    "teamId": 354,
+    "teamIds": [
+      354
+    ],
+    "appearances": 3,
+    "minutes": 69,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": 0,
+    "xG": 0.27,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 132,
     "fplCode": 485711,
     "playerId": 124244,
     "name": "Benjamin Sesko",
@@ -13573,14 +13673,34 @@
     "minutes": 76,
     "goals": 1,
     "assists": 0,
-    "penaltiesScored": 0,
+    "penaltiesScored": null,
     "xG": 0.39,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 128,
+    "rank": 133,
+    "fplCode": 489888,
+    "playerId": 137047,
+    "name": "Amine Adli",
+    "displayName": "Adli",
+    "teamId": 1044,
+    "teamIds": [
+      1044
+    ],
+    "appearances": 5,
+    "minutes": 88,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.66,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 134,
     "fplCode": 611665,
     "playerId": 249312,
     "name": "Bazoumana Touré",
@@ -13600,7 +13720,7 @@
   },
   {
     "season": 2026,
-    "rank": 129,
+    "rank": 135,
     "fplCode": 147675,
     "playerId": 9053,
     "name": "Chuba Akpom",
@@ -13620,7 +13740,7 @@
   },
   {
     "season": 2026,
-    "rank": 130,
+    "rank": 136,
     "fplCode": 462635,
     "playerId": 80761,
     "name": "Joe Gelhardt",
@@ -13640,7 +13760,7 @@
   },
   {
     "season": 2026,
-    "rank": 131,
+    "rank": 137,
     "fplCode": 218997,
     "playerId": 146122,
     "name": "Ellis Simms",
@@ -13660,47 +13780,47 @@
   },
   {
     "season": 2026,
-    "rank": 132,
-    "fplCode": 458249,
-    "playerId": 99731,
-    "name": "Joshua Zirkzee",
-    "displayName": "Zirkzee",
-    "teamId": 66,
+    "rank": 138,
+    "fplCode": 231747,
+    "playerId": 641,
+    "name": "Jean-Philippe Mateta",
+    "displayName": "Mateta",
+    "teamId": 354,
     "teamIds": [
-      66
+      354
     ],
-    "appearances": 8,
-    "minutes": 196,
+    "appearances": 5,
+    "minutes": 232,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 0.75,
+    "xG": 2.67,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 133,
-    "fplCode": 232653,
-    "playerId": 111437,
-    "name": "Jacob Ramsey",
-    "displayName": "J. Ramsey",
-    "teamId": 67,
+    "rank": 139,
+    "fplCode": 204968,
+    "playerId": 5435,
+    "name": "Ryan Yates",
+    "displayName": "Yates",
+    "teamId": 351,
     "teamIds": [
-      67
+      351
     ],
-    "appearances": 7,
-    "minutes": 225,
+    "appearances": 5,
+    "minutes": 250,
     "goals": 1,
     "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.34,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
+    "penaltiesScored": null,
+    "xG": 0.38,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 134,
+    "rank": 140,
     "fplCode": 490884,
     "playerId": 149129,
     "name": "Mohamed-Ali Cho",
@@ -13709,18 +13829,18 @@
     "teamIds": [
       322
     ],
-    "appearances": 9,
-    "minutes": 237,
+    "appearances": 10,
+    "minutes": 251,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 0.9,
+    "xG": 1.04,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 135,
+    "rank": 141,
     "fplCode": 119090,
     "playerId": 3181,
     "name": "Leon Goretzka",
@@ -13729,8 +13849,8 @@
     "teamIds": [
       58
     ],
-    "appearances": 6,
-    "minutes": 252,
+    "appearances": 7,
+    "minutes": 268,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
@@ -13740,7 +13860,67 @@
   },
   {
     "season": 2026,
-    "rank": 136,
+    "rank": 142,
+    "fplCode": 624773,
+    "playerId": 244778,
+    "name": "Estêvão Almeida de Oliveira Gonçalves",
+    "displayName": "Estêvão",
+    "teamId": 61,
+    "teamIds": [
+      61
+    ],
+    "appearances": 10,
+    "minutes": 269,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.55,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 143,
+    "fplCode": 458249,
+    "playerId": 99731,
+    "name": "Joshua Zirkzee",
+    "displayName": "Zirkzee",
+    "teamId": 66,
+    "teamIds": [
+      66
+    ],
+    "appearances": 9,
+    "minutes": 286,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.91,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 144,
+    "fplCode": 232653,
+    "playerId": 111437,
+    "name": "Jacob Ramsey",
+    "displayName": "J. Ramsey",
+    "teamId": 67,
+    "teamIds": [
+      67
+    ],
+    "appearances": 8,
+    "minutes": 289,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": 0,
+    "xG": 0.34,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 145,
     "fplCode": 184349,
     "playerId": 3959,
     "name": "Ryan Sessegnon",
@@ -13760,27 +13940,7 @@
   },
   {
     "season": 2026,
-    "rank": 137,
-    "fplCode": 152551,
-    "playerId": 3737,
-    "name": "Jefferson Lerma Solís",
-    "displayName": "Lerma",
-    "teamId": 354,
-    "teamIds": [
-      354
-    ],
-    "appearances": 8,
-    "minutes": 313,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": null,
-    "xG": 1.02,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 138,
+    "rank": 146,
     "fplCode": 242893,
     "playerId": 80175,
     "name": "Yann Gboho",
@@ -13800,7 +13960,7 @@
   },
   {
     "season": 2026,
-    "rank": 139,
+    "rank": 147,
     "fplCode": 427637,
     "playerId": 113262,
     "name": "Brenden Aaronson",
@@ -13809,8 +13969,8 @@
     "teamIds": [
       341
     ],
-    "appearances": 10,
-    "minutes": 320,
+    "appearances": 11,
+    "minutes": 332,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
@@ -13820,7 +13980,27 @@
   },
   {
     "season": 2026,
-    "rank": 140,
+    "rank": 148,
+    "fplCode": 152551,
+    "playerId": 3737,
+    "name": "Jefferson Lerma Solís",
+    "displayName": "Lerma",
+    "teamId": 354,
+    "teamIds": [
+      354
+    ],
+    "appearances": 9,
+    "minutes": 403,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 1.02,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 149,
     "fplCode": 232787,
     "playerId": 119265,
     "name": "Conor Gallagher",
@@ -13840,7 +14020,7 @@
   },
   {
     "season": 2026,
-    "rank": 141,
+    "rank": 150,
     "fplCode": 216055,
     "playerId": 37560,
     "name": "Florentino Ibrain Morris Luís",
@@ -13860,7 +14040,7 @@
   },
   {
     "season": 2026,
-    "rank": 142,
+    "rank": 151,
     "fplCode": 511499,
     "playerId": 171977,
     "name": "Mathys Tel",
@@ -13880,7 +14060,27 @@
   },
   {
     "season": 2026,
-    "rank": 143,
+    "rank": 152,
+    "fplCode": 512462,
+    "playerId": 131569,
+    "name": "Jake O'Brien",
+    "displayName": "O'Brien",
+    "teamId": 62,
+    "teamIds": [
+      62
+    ],
+    "appearances": 9,
+    "minutes": 486,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 0.54,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 153,
     "fplCode": 445122,
     "playerId": 98816,
     "name": "Jurriën Timber",
@@ -13889,8 +14089,8 @@
     "teamIds": [
       57
     ],
-    "appearances": 8,
-    "minutes": 515,
+    "appearances": 9,
+    "minutes": 544,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
@@ -13900,7 +14100,7 @@
   },
   {
     "season": 2026,
-    "rank": 144,
+    "rank": 154,
     "fplCode": 442967,
     "playerId": 44017,
     "name": "Daizen Maeda",
@@ -13920,7 +14120,7 @@
   },
   {
     "season": 2026,
-    "rank": 145,
+    "rank": 155,
     "fplCode": 566213,
     "playerId": 286320,
     "name": "Stephen Mfuni",
@@ -13940,7 +14140,7 @@
   },
   {
     "season": 2026,
-    "rank": 146,
+    "rank": 156,
     "fplCode": 220237,
     "playerId": 81082,
     "name": "Sven Botman",
@@ -13960,27 +14160,7 @@
   },
   {
     "season": 2026,
-    "rank": 147,
-    "fplCode": 606930,
-    "playerId": 190558,
-    "name": "Nobel Mendy",
-    "displayName": "Mendy",
-    "teamId": 322,
-    "teamIds": [
-      322
-    ],
-    "appearances": 9,
-    "minutes": 699,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.66,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 148,
+    "rank": 157,
     "fplCode": 466525,
     "playerId": 65843,
     "name": "Anton Stach",
@@ -13989,18 +14169,18 @@
     "teamIds": [
       341
     ],
-    "appearances": 11,
-    "minutes": 700,
+    "appearances": 12,
+    "minutes": 745,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": 0,
-    "xG": 1.5,
+    "xG": 1.54,
     "goalsFootballData": 1,
     "goalsMatchFootballData": true
   },
   {
     "season": 2026,
-    "rank": 149,
+    "rank": 158,
     "fplCode": 438234,
     "playerId": 66896,
     "name": "Omar Marmoush",
@@ -14020,27 +14200,7 @@
   },
   {
     "season": 2026,
-    "rank": 150,
-    "fplCode": 570794,
-    "playerId": 213425,
-    "name": "Anan Khalaili",
-    "displayName": "Khalaili",
-    "teamId": 354,
-    "teamIds": [
-      354
-    ],
-    "appearances": 12,
-    "minutes": 773,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 1.28,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 151,
+    "rank": 159,
     "fplCode": 547701,
     "playerId": 177040,
     "name": "Archie Gray",
@@ -14060,7 +14220,7 @@
   },
   {
     "season": 2026,
-    "rank": 152,
+    "rank": 160,
     "fplCode": 83299,
     "playerId": 8259,
     "name": "Lewis Dunk",
@@ -14080,7 +14240,27 @@
   },
   {
     "season": 2026,
-    "rank": 153,
+    "rank": 161,
+    "fplCode": 570794,
+    "playerId": 213425,
+    "name": "Anan Khalaili",
+    "displayName": "Khalaili",
+    "teamId": 354,
+    "teamIds": [
+      354
+    ],
+    "appearances": 13,
+    "minutes": 863,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 1.28,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 162,
     "fplCode": 551466,
     "playerId": 217658,
     "name": "Gonzalo García",
@@ -14100,47 +14280,7 @@
   },
   {
     "season": 2026,
-    "rank": 154,
-    "fplCode": 575458,
-    "playerId": 179782,
-    "name": "Jair Paula da Cunha Filho",
-    "displayName": "Jair Cunha",
-    "teamId": 351,
-    "teamIds": [
-      351
-    ],
-    "appearances": 10,
-    "minutes": 894,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": null,
-    "xG": 0.65,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 155,
-    "fplCode": 465642,
-    "playerId": 142732,
-    "name": "Malick Thiaw",
-    "displayName": "Thiaw",
-    "teamId": 67,
-    "teamIds": [
-      67
-    ],
-    "appearances": 11,
-    "minutes": 895,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": null,
-    "xG": 0.29,
-    "goalsFootballData": null,
-    "goalsMatchFootballData": null
-  },
-  {
-    "season": 2026,
-    "rank": 156,
+    "rank": 163,
     "fplCode": 199798,
     "playerId": 6317,
     "name": "Ezri Konsa Ngoyo",
@@ -14160,67 +14300,47 @@
   },
   {
     "season": 2026,
-    "rank": 157,
-    "fplCode": 243016,
-    "playerId": 45681,
-    "name": "Alexis Mac Allister",
-    "displayName": "Mac Allister",
-    "teamId": 64,
+    "rank": 164,
+    "fplCode": 460028,
+    "playerId": 170440,
+    "name": "Levi Samuels Colwill",
+    "displayName": "Colwill",
+    "teamId": 61,
     "teamIds": [
-      64
+      61
     ],
     "appearances": 12,
-    "minutes": 917,
+    "minutes": 960,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 1.27,
+    "xG": 0.55,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 158,
-    "fplCode": 146426,
-    "playerId": 6451,
-    "name": "Semi Ajayi",
-    "displayName": "Ajayi",
-    "teamId": 322,
+    "rank": 165,
+    "fplCode": 575458,
+    "playerId": 179782,
+    "name": "Jair Paula da Cunha Filho",
+    "displayName": "Jair Cunha",
+    "teamId": 351,
     "teamIds": [
-      322
+      351
     ],
-    "appearances": 12,
-    "minutes": 1031,
-    "goals": 1,
-    "assists": 0,
-    "penaltiesScored": 0,
-    "xG": 0.78,
-    "goalsFootballData": 1,
-    "goalsMatchFootballData": true
-  },
-  {
-    "season": 2026,
-    "rank": 159,
-    "fplCode": 499604,
-    "playerId": 203356,
-    "name": "Rayan Vitor Simplício Rocha",
-    "displayName": "Rayan",
-    "teamId": 1044,
-    "teamIds": [
-      1044
-    ],
-    "appearances": 12,
-    "minutes": 1039,
+    "appearances": 11,
+    "minutes": 984,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 3.33,
+    "xG": 0.65,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 160,
+    "rank": 166,
     "fplCode": 220627,
     "playerId": 5613,
     "name": "James Justin",
@@ -14229,38 +14349,58 @@
     "teamIds": [
       341
     ],
-    "appearances": 12,
-    "minutes": 1061,
+    "appearances": 13,
+    "minutes": 1106,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 0.69,
+    "xG": 0.83,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 161,
-    "fplCode": 226597,
-    "playerId": 23128,
-    "name": "Gabriel dos Santos Magalhães",
-    "displayName": "Gabriel",
-    "teamId": 57,
+    "rank": 167,
+    "fplCode": 499604,
+    "playerId": 203356,
+    "name": "Rayan Vitor Simplício Rocha",
+    "displayName": "Rayan",
+    "teamId": 1044,
     "teamIds": [
-      57
+      1044
     ],
-    "appearances": 12,
-    "minutes": 1080,
+    "appearances": 13,
+    "minutes": 1117,
     "goals": 1,
     "assists": 0,
     "penaltiesScored": null,
-    "xG": 1.47,
+    "xG": 3.37,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   },
   {
     "season": 2026,
-    "rank": 162,
+    "rank": 168,
+    "fplCode": 146426,
+    "playerId": 6451,
+    "name": "Semi Ajayi",
+    "displayName": "Ajayi",
+    "teamId": 322,
+    "teamIds": [
+      322
+    ],
+    "appearances": 13,
+    "minutes": 1121,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": 0,
+    "xG": 0.89,
+    "goalsFootballData": 1,
+    "goalsMatchFootballData": true
+  },
+  {
+    "season": 2026,
+    "rank": 169,
     "fplCode": 216616,
     "playerId": 25650,
     "name": "Dara O'Shea",
@@ -14275,6 +14415,26 @@
     "assists": 0,
     "penaltiesScored": null,
     "xG": 0.4,
+    "goalsFootballData": null,
+    "goalsMatchFootballData": null
+  },
+  {
+    "season": 2026,
+    "rank": 170,
+    "fplCode": 226597,
+    "playerId": 23128,
+    "name": "Gabriel dos Santos Magalhães",
+    "displayName": "Gabriel",
+    "teamId": 57,
+    "teamIds": [
+      57
+    ],
+    "appearances": 13,
+    "minutes": 1170,
+    "goals": 1,
+    "assists": 0,
+    "penaltiesScored": null,
+    "xG": 2.01,
     "goalsFootballData": null,
     "goalsMatchFootballData": null
   }
